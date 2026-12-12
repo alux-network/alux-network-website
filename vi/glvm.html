@@ -99,7 +99,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
 <link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
 <link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
-<link rel="stylesheet" href="/glvm-story.css?v=20260814-customer-vm2">
+<link rel="stylesheet" href="/glvm-story.css?v=20261213-execution">
 
 </head>
 <body data-page="glvm">
@@ -237,27 +237,23 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="glvm-continuity-frame">
         <div class="glvm-continuity-tabs" role="tablist" aria-label="Giao dịch có thể chờ qua nhiều block rồi được quyết toán như một thể thống nhất">
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-sequential" aria-controls="glvm-continuity-panel-sequential" aria-selected="false" tabindex="-1" data-glvm-continuity="sequential">
-      <span>01</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 12h20M5 9v6m7-6v6m7-6v6"/></svg>
       <strong>Tuần tự</strong>
-      <small>Nền tảng</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-parallel" aria-controls="glvm-continuity-panel-parallel" aria-selected="false" tabindex="-1" data-glvm-continuity="parallel">
-      <span>02</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       <strong>Song song</strong>
-      <small>Runtime cốt lõi</small>
     </button>
 
     <button class="glvm-continuity-tab is-active" type="button" role="tab" id="glvm-continuity-tab-concurrent" aria-controls="glvm-continuity-panel-concurrent" aria-selected="true" tabindex="0" data-glvm-continuity="concurrent">
-      <span>03</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 6h4c6 0 5 12 11 12h5M2 18h4c6 0 5-12 11-12h5"/></svg>
       <strong>Đồng thời</strong>
-      <small>Runtime cốt lõi</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-composite" aria-controls="glvm-continuity-panel-composite" aria-selected="false" tabindex="-1" data-glvm-continuity="composite">
-      <span>04</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 5h5c5 0 3 7 8 7h7M2 12h13M2 19h5c5 0 3-7 8-7"/></svg>
       <strong>Tổng hợp</strong>
-      <small>Lộ trình</small>
     </button>
   </div>
         <div class="glvm-continuity-panels">
@@ -287,8 +283,12 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="glvm-continuity-visual">
       <div class="glvm-continuity-scene glvm-continuity-scene--concurrent" aria-hidden="true">
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--blue"><bdi dir="auto">TIẾN TRÌNH A</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--muted"><bdi dir="auto">CHỜ</bdi></span></div>
-        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">TIẾN TRÌNH B</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">GỬI</bdi></span></div>
+        <svg class="glvm-join" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path vector-effect="non-scaling-stroke" d="M0 25 C55 25 45 50 100 50"/>
+          <path vector-effect="non-scaling-stroke" d="M0 75 C55 75 45 50 100 50"/>
+        </svg>
+        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-resume"><span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">TIẾP TỤC</bdi></span></div>
       </div>
     </div>
@@ -308,7 +308,6 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         </div>
         <div class="glvm-composite-gate"><span></span><small><bdi dir="auto">TẤT CẢ / KHÔNG GÌ CẢ</bdi></small></div>
         <span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">MỘT LẦN COMMIT</bdi></span>
-        <em><bdi dir="auto">LỘ TRÌNH</bdi></em>
       </div>
     </div>
       <div class="glvm-continuity-panel-copy"><span>Lộ trình</span><h3>Tổng hợp</h3><p>Nhiều giao dịch đồng thời cùng hướng tới một mục tiêu nguyên tử ở cấp cao hơn.</p></div>
@@ -318,31 +317,31 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <div class="glvm-atomicity-heading"><span>Tính nguyên tử theo chiều dọc · runtime cốt lõi</span><strong>Thực thi xuyên block giữ nguyên một ngữ cảnh giao dịch.</strong></div>
           <ol class="glvm-atomicity-rail">
     <li>
-      <span>01 · Bắt đầu</span>
+      <span><b>01</b>Bắt đầu</span>
       <strong>Chỉ bắt đầu một lần</strong>
       <p>Khởi chạy một giao dịch với một tập capability có phạm vi xác định.</p>
     </li>
 
     <li>
-      <span>02 · Tạm dừng</span>
+      <span><b>02</b>Tạm dừng</span>
       <strong>Chờ mà không quyết toán từng phần</strong>
       <p>Nếu chưa có câu trả lời hoặc chưa khớp channel, hãy giữ lại phần tiếp diễn thay vì hoàn tất quá sớm.</p>
     </li>
 
     <li>
-      <span>03 · Ghi lại</span>
+      <span><b>03</b>Ghi lại</span>
       <strong>Ghi nhận lựa chọn</strong>
       <p><span class="technical-token">ReplayTrie</span> ghi lại lựa chọn không xác định hoặc phản hồi đã xác thực cần thiết để tái tạo luồng thực thi.</p>
     </li>
 
     <li>
-      <span>04 · Tiếp tục</span>
+      <span><b>04</b>Tiếp tục</span>
       <strong>Tiếp tục cùng một giao dịch</strong>
       <p>Sự kiện <span class="technical-token">COMM</span> khớp hoặc phản hồi đã ghi sẽ đánh thức phần tiếp diễn được giữ lại trong một block sau.</p>
     </li>
 
     <li>
-      <span>05 · Hoàn tất</span>
+      <span><b>05</b>Hoàn tất</span>
       <strong>Commit hoặc loại bỏ</strong>
       <p>Tại ranh giới hoàn tất, trạng thái đủ điều kiện được commit; trạng thái tạm thời bị từ chối sẽ bị loại bỏ.</p>
     </li>
@@ -652,25 +651,24 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 
     <section class="glvm-next fade-in" aria-labelledby="glvm-next-title">
       <div class="glvm-next-copy">
-        <p class="eyebrow">Tìm hiểu tiếp</p>
         <h2 id="glvm-next-title">Khám phá runtime, khối lượng công việc của agent và phần so sánh giữa các hệ thống</h2>
         <p>Runtime Lab giải thích mô hình thực thi. Mục Dành cho AI Agent trình bày kiểu khối lượng công việc. Mục <span class="technical-token">ALUX</span> so với các nền tảng khác so sánh kiến trúc và khả năng giữa các hệ thống.</p>
       </div>
       <nav class="glvm-next-links" aria-labelledby="glvm-next-title">
         <a class="glvm-next-link glvm-next-link--primary" href="/vi/runtime-lab">
-          <span class="glvm-next-index" aria-hidden="true">01</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L4 19a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M8 13h8"/><circle cx="11" cy="17" r=".8"/></svg>
           <span class="glvm-next-label">Runtime Lab</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--secondary" href="/vi/for-ai-agents">
-          <span class="glvm-next-index" aria-hidden="true">02</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3M2 13h2m16 0h2M9 12v2m6-2v2M10 17h4"/><circle cx="12" cy="3" r="1"/></svg>
           <span class="glvm-next-label">Dành cho AI Agent</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--tertiary" href="/vi/alux-vs-others">
-          <span class="glvm-next-index" aria-hidden="true">03</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></svg>
           <span class="glvm-next-label"><span class="technical-token">ALUX</span> so với các nền tảng khác</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
@@ -684,6 +682,6 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     </footer>
   </div>
 <script defer src="/i18n/runtime/vi/glvm.js?v=d6d5097224d2"></script>
-<script defer src="/script.js?v=20261212-market-priority"></script>
+<script defer src="/script.js?v=20261213-execution"></script>
 </body>
 </html>

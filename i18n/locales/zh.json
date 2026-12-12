@@ -1534,7 +1534,7 @@
     "glvm.continuity.modes.3.label": {
       "source": "Composite",
       "sourceHash": "8e3588157fcf8d7c32058feba195c8dfa8c61248b12807b660562c1997d2ce6a",
-      "text": "复合式",
+      "text": "组合",
       "status": "ai-reviewed",
       "reviewedAt": "2026-11-03T08:28:03.607Z",
       "reviewerNotes": "Full English-source comparison and independent AI adjudication; bounded semantic/grammar correction. No human-native review claimed."
@@ -1742,7 +1742,7 @@
     "glvm.continuity.text": {
       "source": "Execution evolves from sequential and parallel work to concurrent processes that communicate, wait, and resume. Composite execution extends the model so multiple concurrent transactions can share a higher-level settlement boundary; cross-block continuity provides the vertical foundation for that direction.",
       "sourceHash": "31a40cb294ea110af5db98fa4ac991ecb8df1421211bc57d1ddb1cca4bb7ba37",
-      "text": "执行模型从顺序、并行工作，演进为可通信、可等待、可恢复的并发进程。复合式执行进一步扩展这一模型，让多笔并发交易共享更高层的结算边界；跨区块连续性则为这一方向提供纵向基础。",
+      "text": "执行模型从顺序、并行工作，演进为可通信、可等待、可恢复的并发进程。组合执行进一步扩展这一模型，让多笔并发交易共享更高层的结算边界；跨区块连续性则为这一方向提供纵向基础。",
       "status": "ai-reviewed",
       "reviewedAt": "2026-11-03T08:28:03.607Z",
       "reviewerNotes": "Full English-source comparison and independent AI adjudication; bounded semantic/grammar correction. No human-native review claimed."

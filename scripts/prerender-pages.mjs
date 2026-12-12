@@ -168,6 +168,10 @@ for(const file of files){
    const preloads=['assets/home/hero/alux-hero-3d-upper-brick.png','assets/home/hero/alux-hero-3d-lower-assembly.png'].map(name=>'<link rel="preload" as="image" type="image/webp" href="/'+media[name]+'" fetchpriority="high"'+' data-home-media>').join('\n');
    html=html.replace(/\s*<\/head>/,'\n'+preloads+'\n</head>');
   }
+  if(page==='glvm'){
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-execution')
+    .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution');
+  }
   html=html.trimEnd()+'\n';
   await emit(path.join(root,language==='en'?'':language,file),html);
  }
