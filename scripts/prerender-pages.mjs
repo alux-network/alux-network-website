@@ -170,7 +170,7 @@ for(const file of files){
   }
   if(page==='glvm'){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-execution')
-    .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution');
+    .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution-colors');
   }
   html=html.trimEnd()+'\n';
   await emit(path.join(root,language==='en'?'':language,file),html);
