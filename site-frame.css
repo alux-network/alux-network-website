@@ -454,6 +454,13 @@ html[dir="rtl"] body[data-page] .lang-button {
 .platform-icon svg { width: 26px; height: 26px; }
 .telegram-platform .platform-icon { background: transparent; }
 .platform-icon img, .social-link-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.discord-entries {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 16px;
+}
+.discord-entries .discord-title { overflow-wrap: anywhere; }
+.discord-entries .platform-action { flex-shrink: 0; }
 .discord-entry {
   min-height: 64px;
   display: flex;

@@ -462,6 +462,10 @@
       "source": "Official announcements",
       "sourceHash": "87bd30b41546715016c265b101a24e72dbf3a3ef8a7aa36fbc57f566b11b941e"
     },
+    "community.sections.0.developerCommunity": {
+      "source": "Developer community",
+      "sourceHash": "5c0d5a0cb63dd342ad476a563d0203b337d2119aa21e80be048f5f286b88bb37"
+    },
     "community.sections.0.discordServer": {
       "source": "Official server",
       "sourceHash": "491d5a9fd6f620b9169fde3f7000b6906abae7a4ff3b4372ca858c95b2dc6ce3"

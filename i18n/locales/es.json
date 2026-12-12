@@ -923,6 +923,12 @@
       "reviewedAt": "2026-12-12T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
     },
+    "community.sections.0.developerCommunity": {
+      "source": "Developer community",
+      "sourceHash": "5c0d5a0cb63dd342ad476a563d0203b337d2119aa21e80be048f5f286b88bb37",
+      "text": "Comunidad de desarrolladores",
+      "status": "ai-reviewed"
+    },
     "community.sections.0.discordServer": {
       "source": "Official server",
       "sourceHash": "491d5a9fd6f620b9169fde3f7000b6906abae7a4ff3b4372ca858c95b2dc6ce3",
