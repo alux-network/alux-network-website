@@ -1514,6 +1514,10 @@
       "source": "The core runtime is taking shape as GLVM expands across environments",
       "sourceHash": "2d5d543bc0b7f78bd7468608b6639e4fb3439b6388af22437db2ecbfbb365d5b"
     },
+    "home.hero.developerDiscordLabel": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124"
+    },
     "home.hero.eyebrow": {
       "source": "ALUX Network",
       "sourceHash": "5e3100ea2c1cd77ed74f2927a8c5225a3d0c9f7bf89622ef6345166f2238f18f"

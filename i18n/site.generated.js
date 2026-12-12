@@ -4,6 +4,7 @@ window.ALUX_SITE_I18N = {
   "qualityGate": "Each page is published only when every current entry on that page is ai-reviewed or human-reviewed.",
   "entries": {
     "ar": {
+      "home.hero.developerDiscordLabel": "Discord للمطوّرين",
       "home.hero.eyebrow": "شبكة ALUX",
       "home.hero.text": "تخيّل آلة افتراضية منطقية واحدة تعمل في كل مكان—عبر شبكات البلوكشين العامة، والعناقيد الخاصة، وبيئات العميل مثل الهواتف والمتصفحات—بينما تُخفي تحت تجريد موحّد تفاصيل الحالة وخيوط التنفيذ والنسخ المتماثل والإجماع. يكتب المطوّرون برنامجًا متزامنًا واحدًا؛ ويصبح مكان تشغيله خيارًا في الإعدادات بدلًا من أن يكون قيدًا معماريًا. وتظل أجزاؤه تُثبَّت معًا بوصفها نتيجة ذرّية واحدة. هذا هو تجريد الآلة الافتراضية، وهذا ما تبنيه ALUX.",
       "home.hero.title": "نبني الآلة الافتراضية العالمية",
@@ -1217,6 +1218,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "الأقدم"
     },
     "de": {
+      "home.hero.developerDiscordLabel": "Discord für Entwickler",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Stellen Sie sich eine logische virtuelle Maschine vor, die überall läuft – auf öffentlichen Blockchains, in privaten Clustern und in Client-Umgebungen wie Smartphones und Browsern – und dabei den zugrunde liegenden Zustand, Threads, die Replikation und den Konsens abstrahiert. Entwickler schreiben ein nebenläufiges Programm; der Ausführungsort wird zur Konfigurationsentscheidung statt zu einer architektonischen Einschränkung. Seine Bestandteile werden weiterhin gemeinsam als ein atomares Ergebnis übernommen. Das ist die Abstraktion virtueller Maschinen, und ALUX entwickelt sie.",
       "home.hero.title": "Die globale VM entsteht",
@@ -2430,6 +2432,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Älteste zuerst"
     },
     "es": {
+      "home.hero.developerDiscordLabel": "Discord para desarrolladores",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Imagina una máquina virtual lógica que se ejecuta en todas partes —en cadenas públicas, clústeres privados y entornos cliente como teléfonos y navegadores— y abstrae el estado, los hilos, la replicación y el consenso subyacentes. Los desarrolladores escriben un único programa concurrente; dónde se ejecuta pasa a ser una opción de configuración, no una limitación arquitectónica. Sus componentes siguen confirmándose juntos como un único resultado atómico. Eso es la abstracción de máquinas virtuales, y ALUX la está construyendo.",
       "home.hero.title": "Construyendo la VM global",
@@ -3643,6 +3646,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Más antiguos"
     },
     "fr": {
+      "home.hero.developerDiscordLabel": "Discord des développeurs",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Imaginez une machine virtuelle logique unique qui s’exécute partout, sur des blockchains publiques, des clusters privés et des environnements clients tels que les téléphones et les navigateurs, tout en faisant abstraction de l’état, des threads, de la réplication et du consensus sous-jacents. Les développeurs écrivent un seul programme concurrent ; son lieu d’exécution devient un choix de configuration plutôt qu’une contrainte d’architecture. Ses différentes parties sont toujours validées ensemble par commit pour former un seul résultat atomique. C’est l’abstraction des machines virtuelles, et ALUX est en train de la construire.",
       "home.hero.title": "Construire la machine virtuelle globale",
@@ -4856,6 +4860,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Les plus anciens"
     },
     "ja": {
+      "home.hero.developerDiscordLabel": "開発者向け Discord",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "パブリックブロックチェーン、プライベートクラスター、スマートフォンやブラウザなど、あらゆる環境で動くひとつの論理仮想マシンを想像してください。状態、スレッド、レプリケーション、コンセンサスといった基盤の違いは、共通の抽象化の下に隠されます。開発者が書く並行プログラムはひとつだけ。実行場所はアーキテクチャ上の制約ではなく、設定で選べます。各部分はひとつのアトミックな結果として、まとめてコミットされます。これが Virtual Machine Abstraction であり、ALUX が構築しているものです。",
       "home.hero.title": "グローバル VM を構築する",
@@ -6069,6 +6074,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "古い順"
     },
     "ko": {
+      "home.hero.developerDiscordLabel": "개발자 Discord",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "퍼블릭 블록체인, 프라이빗 클러스터, 휴대전화와 브라우저 같은 클라이언트 환경까지 어디서나 실행되는 하나의 논리 가상 머신을 상상해 보십시오. 상태, 스레드, 복제, 합의 같은 기반의 차이는 하나의 추상화 아래 감춰집니다. 개발자는 동시성 프로그램 하나만 작성하면 됩니다. 실행 위치는 아키텍처의 제약이 아니라 설정으로 선택합니다. 각 부분은 하나의 원자적 결과로 함께 커밋됩니다. 이것이 가상 머신 추상화이며, ALUX가 구축하고 있는 것입니다.",
       "home.hero.title": "전역 VM 구축",
@@ -7282,6 +7288,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "오래된순"
     },
     "ru": {
+      "home.hero.developerDiscordLabel": "Discord для разработчиков",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Представьте единую логическую виртуальную машину, работающую везде: в публичных блокчейнах, частных кластерах и клиентских средах, включая телефоны и браузеры, — и абстрагирующую состояние, потоки, репликацию и консенсус. Разработчики пишут одну конкурентную программу; место её запуска становится выбором конфигурации, а не архитектурным ограничением. Её части по-прежнему фиксируются вместе как единый атомарный результат. Это абстракция виртуальной машины, которую создаёт ALUX.",
       "home.hero.title": "Создаём глобальную VM",
@@ -8495,6 +8502,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Сначала старые"
     },
     "uk": {
+      "home.hero.developerDiscordLabel": "Discord для розробників",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Уявіть єдину логічну віртуальну машину, що працює всюди: у публічних блокчейнах, приватних кластерах і клієнтських середовищах, зокрема на телефонах і в браузерах, — та абстрагує стан, потоки, реплікацію й консенсус. Розробники пишуть одну конкурентну програму; місце її запуску стає вибором конфігурації, а не архітектурним обмеженням. Її частини й далі фіксуються разом як єдиний атомарний результат. Це абстракція віртуальної машини, яку створює ALUX.",
       "home.hero.title": "Створюємо глобальну VM",
@@ -9708,6 +9716,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Спочатку старі"
     },
     "vi": {
+      "home.hero.developerDiscordLabel": "Discord cho nhà phát triển",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "Hãy hình dung một máy ảo logic duy nhất có thể chạy ở mọi nơi — trên blockchain công khai, cụm máy riêng tư và môi trường người dùng như điện thoại hay trình duyệt — đồng thời trừu tượng hóa trạng thái, luồng, sao chép và đồng thuận bên dưới. Nhà phát triển chỉ viết một chương trình đồng thời; nơi chương trình chạy trở thành lựa chọn cấu hình thay vì ràng buộc kiến trúc. Các phần của chương trình vẫn được commit cùng nhau thành một kết quả nguyên tử. Đó là Trừu tượng hóa máy ảo, và ALUX đang xây dựng mô hình này.",
       "home.hero.title": "Xây dựng VM toàn cục",
@@ -10921,6 +10930,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "Cũ nhất"
     },
     "zh": {
+      "home.hero.developerDiscordLabel": "开发者 Discord",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "设想一个无处不在的逻辑虚拟机——它可以运行在公有区块链、私有集群，以及手机、浏览器等客户端环境中，而底层的状态、线程、复制与共识都封装在统一抽象之下。开发者只需编写一套并发程序；在哪里运行，只是配置选择，而不再受限于特定架构。各部分仍会共同提交，形成一个原子结果。这就是虚拟机抽象，也是 ALUX 正在构建的系统。",
       "home.hero.title": "构建全局虚拟机",
@@ -12134,6 +12144,7 @@ window.ALUX_SITE_I18N = {
       "ui.roadmapSort.oldest": "最早"
     },
     "zh-hant": {
+      "home.hero.developerDiscordLabel": "開發者 Discord",
       "home.hero.eyebrow": "ALUX Network",
       "home.hero.text": "設想一個無處不在的邏輯虛擬機——它可以執行在公有區塊鏈、私有叢集，以及手機、瀏覽器等客戶端環境中，而底層的狀態、執行緒、複製與共識都封裝在統一抽象之下。開發者只需編寫一套併發程式；在哪裡執行，只是設定選擇，而不再受限於特定架構。各部分仍會共同提交，形成一個原子結果。這就是虛擬機抽象，也是 ALUX 正在構建的系統。",
       "home.hero.title": "構建全域虛擬機",

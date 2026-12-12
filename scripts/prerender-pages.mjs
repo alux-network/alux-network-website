@@ -164,6 +164,8 @@ for(const file of files){
   html=html.replace(/styles\.css\?v=[^"\s]+/g,'styles.css?v=20261103-locale-flow').replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261212-market-priority').replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261212-market-priority').replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261015-hero-spacing').replace(/roadmap\.css\?v=[^"\s]+/g,'roadmap.css?v=20261014-details');
   html=html.replace(/home-mobile-nav\.css\?v=[^"\s]+/g,'home-mobile-nav.css?v=20261113-menu-toggle');
   if(page==='home'){
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-developer-discord')
+    .replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261213-developer-discord');
    html=html.replace(/\s*<link rel="preload"[^>]*data-home-media[^>]*>/g,'');
    const preloads=['assets/home/hero/alux-hero-3d-upper-brick.png','assets/home/hero/alux-hero-3d-lower-assembly.png'].map(name=>'<link rel="preload" as="image" type="image/webp" href="/'+media[name]+'" fetchpriority="high"'+' data-home-media>').join('\n');
    html=html.replace(/\s*<\/head>/,'\n'+preloads+'\n</head>');

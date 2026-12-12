@@ -109,6 +109,29 @@ body[data-page="home"] .hero-home-brand {
   filter: none;
 }
 
+body[data-page="home"] .home-hero-developer-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  justify-self: start;
+  gap: 0.3em;
+  min-height: 48px;
+  color: #495a69;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+body[data-page="home"] .home-hero-developer-link:hover {
+  color: #22394c;
+}
+
+body[data-page="home"] .home-hero-developer-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
 /* HTML buttons stay responsive/localizable. Their brick cue is deliberately quiet and inset. */
 body[data-page="home"] .home-hero-actions > .button.primary,
 body[data-page="home"] .home-hero-actions > .button.secondary {

@@ -3027,6 +3027,12 @@
       "reviewedAt": "2026-10-22T17:06:47.123Z",
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
+    "home.hero.developerDiscordLabel": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
+      "text": "Discord para desarrolladores",
+      "status": "ai-reviewed"
+    },
     "home.hero.eyebrow": {
       "source": "ALUX Network",
       "sourceHash": "5e3100ea2c1cd77ed74f2927a8c5225a3d0c9f7bf89622ef6345166f2238f18f",
