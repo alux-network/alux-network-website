@@ -915,6 +915,12 @@
       "reviewedAt": "2026-12-12T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
     },
+    "community.sections.0.aluxCommunity": {
+      "source": "ALUX community",
+      "sourceHash": "9ce2e96f3d258406ce5d885e08899e94a09018060a9d07166b41bf0097e875e9",
+      "text": "ALUX コミュニティ",
+      "status": "ai-reviewed"
+    },
     "community.sections.0.announcements": {
       "source": "Official announcements",
       "sourceHash": "87bd30b41546715016c265b101a24e72dbf3a3ef8a7aa36fbc57f566b11b941e",
@@ -927,6 +933,12 @@
       "source": "Developer community",
       "sourceHash": "5c0d5a0cb63dd342ad476a563d0203b337d2119aa21e80be048f5f286b88bb37",
       "text": "開発者コミュニティ",
+      "status": "ai-reviewed"
+    },
+    "community.sections.0.discordJoin": {
+      "source": "Join",
+      "sourceHash": "fd30fe681b4b2d9e55f851cb34641f907401aa43e9d80f5b1e14ce714ef00497",
+      "text": "参加",
       "status": "ai-reviewed"
     },
     "community.sections.0.discordServer": {

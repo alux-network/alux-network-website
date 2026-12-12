@@ -164,7 +164,7 @@ for(const file of files){
   html=html.replace(/styles\.css\?v=[^"\s]+/g,'styles.css?v=20261103-locale-flow').replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261212-market-priority').replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261212-market-priority').replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261015-hero-spacing').replace(/roadmap\.css\?v=[^"\s]+/g,'roadmap.css?v=20261014-details');
   html=html.replace(/home-mobile-nav\.css\?v=[^"\s]+/g,'home-mobile-nav.css?v=20261113-menu-toggle');
   if(page==='community'){
-   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-community-discord')
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-community-join')
     .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261213-community-discord');
   }
   if(page==='home'){
