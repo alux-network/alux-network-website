@@ -99,7 +99,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
 <link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
 <link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
-<link rel="stylesheet" href="/glvm-story.css?v=20260814-customer-vm2">
+<link rel="stylesheet" href="/glvm-story.css?v=20261213-execution-colors">
 
 </head>
 <body data-page="glvm">
@@ -232,32 +232,28 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     <section class="glvm-extension glvm-continuity fade-in" id="execution-continuity">
       <header class="glvm-extension-header">
         <div><p class="eyebrow">执行与原子性</p><h2 class="glvm-semantic-heading"><span class="glvm-semantic-line"><span class="glvm-keep">一笔交易</span>可以<span class="glvm-keep">跨区块等待，</span></span><span class="glvm-semantic-line">随后作为<span class="glvm-keep">一个整体</span>结算</span></h2></div>
-        <p class="glvm-continuity-intro">执行模型从<span class="glvm-keep">顺序、并行</span>工作，演进为<span class="glvm-keep">可通信、可等待、可恢复的并发进程。</span>复合式执行进一步扩展这一模型，让多笔并发交易共享更高层的结算边界；<span class="glvm-keep">跨区块连续性</span>则为这一方向提供纵向基础。</p>
+        <p class="glvm-continuity-intro">执行模型从<span class="glvm-keep">顺序、并行</span>工作，演进为<span class="glvm-keep">可通信、可等待、可恢复的并发进程。</span>组合执行进一步扩展这一模型，让多笔并发交易共享更高层的结算边界；<span class="glvm-keep">跨区块连续性</span>则为这一方向提供纵向基础。</p>
       </header>
       <div class="glvm-continuity-frame">
         <div class="glvm-continuity-tabs" role="tablist" aria-label="一笔交易可以跨区块等待，随后作为一个整体结算">
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-sequential" aria-controls="glvm-continuity-panel-sequential" aria-selected="false" tabindex="-1" data-glvm-continuity="sequential">
-      <span>01</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 12h20M5 9v6m7-6v6m7-6v6"/></svg>
       <strong>顺序</strong>
-      <small>基础模式</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-parallel" aria-controls="glvm-continuity-panel-parallel" aria-selected="false" tabindex="-1" data-glvm-continuity="parallel">
-      <span>02</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       <strong>并行</strong>
-      <small>核心运行时</small>
     </button>
 
     <button class="glvm-continuity-tab is-active" type="button" role="tab" id="glvm-continuity-tab-concurrent" aria-controls="glvm-continuity-panel-concurrent" aria-selected="true" tabindex="0" data-glvm-continuity="concurrent">
-      <span>03</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 6h4c6 0 5 12 11 12h5M2 18h4c6 0 5-12 11-12h5"/></svg>
       <strong>并发</strong>
-      <small>核心运行时</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-composite" aria-controls="glvm-continuity-panel-composite" aria-selected="false" tabindex="-1" data-glvm-continuity="composite">
-      <span>04</span>
-      <strong>复合式</strong>
-      <small>路线图</small>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 5h5c5 0 3 7 8 7h7M2 12h13M2 19h5c5 0 3-7 8-7"/></svg>
+      <strong>组合</strong>
     </button>
   </div>
         <div class="glvm-continuity-panels">
@@ -287,8 +283,12 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="glvm-continuity-visual">
       <div class="glvm-continuity-scene glvm-continuity-scene--concurrent" aria-hidden="true">
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--blue"><bdi dir="auto">进程 A</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--muted"><bdi dir="auto">等待</bdi></span></div>
-        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">进程 B</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">发送</bdi></span></div>
+        <svg class="glvm-join" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path vector-effect="non-scaling-stroke" d="M0 25 C55 25 45 50 100 50"/>
+          <path vector-effect="non-scaling-stroke" d="M0 75 C55 75 45 50 100 50"/>
+        </svg>
+        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-resume"><span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">恢复</bdi></span></div>
       </div>
     </div>
@@ -308,41 +308,40 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         </div>
         <div class="glvm-composite-gate"><span></span><small><bdi dir="auto">全部生效 / 全部不生效</bdi></small></div>
         <span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">统一提交</bdi></span>
-        <em><bdi dir="auto">路线图</bdi></em>
       </div>
     </div>
-      <div class="glvm-continuity-panel-copy"><span>路线图</span><h3>复合式</h3><p>多笔并发交易共享一个更高层的原子目标。</p></div>
+      <div class="glvm-continuity-panel-copy"><span>路线图</span><h3>组合</h3><p>多笔并发交易共享一个更高层的原子目标。</p></div>
     </article>
   </div>
         <div class="glvm-atomicity">
           <div class="glvm-atomicity-heading"><span>纵向原子性 · 核心运行时</span><strong>跨区块执行保留同一个交易上下文</strong></div>
           <ol class="glvm-atomicity-rail">
     <li>
-      <span>01 · 开始</span>
+      <span><b>01</b>开始</span>
       <strong>只开始一次</strong>
       <p>以一笔交易和一组范围明确的能力开始。</p>
     </li>
 
     <li>
-      <span>02 · 挂起</span>
+      <span><b>02</b>挂起</span>
       <strong>等待，但不局部结算</strong>
       <p>如果尚无答案或通道匹配，便<span class="technical-token">保留延续，</span>而不是<span class="technical-token">提前完成最终确认。</span></p>
     </li>
 
     <li>
-      <span>03 · 记录</span>
+      <span><b>03</b>记录</span>
       <strong>记录选择</strong>
       <p><span class="technical-token">ReplayTrie</span> 会记录<span class="technical-token">非确定性选择</span>或经过认证的响应，以便重放该执行路径。</p>
     </li>
 
     <li>
-      <span>04 · 恢复</span>
+      <span><b>04</b>恢复</span>
       <strong>继续同一笔交易</strong>
       <p>匹配的 <span class="technical-token">COMM</span> 事件或已记录的响应，会在后续区块中唤醒此前保留的延续。</p>
     </li>
 
     <li>
-      <span>05 · <span class="technical-token">最终确认</span></span>
+      <span><b>05</b><span class="technical-token">最终确认</span></span>
       <strong>提交或丢弃</strong>
       <p>在<span class="technical-token">最终确认</span>边界，符合条件的状态会被提交；被拒绝的暂定状态会被丢弃。</p>
     </li>
@@ -652,25 +651,24 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 
     <section class="glvm-next fade-in" aria-labelledby="glvm-next-title">
       <div class="glvm-next-copy">
-        <p class="eyebrow">继续学习</p>
         <h2 id="glvm-next-title">继续探索运行时、智能体<span class="technical-token">工作负载</span>与系统对比</h2>
         <p><span class="glvm-next-copy-line">Runtime Lab 详解执行模型；“面向 <span class="technical-token">AI 智能体</span>”展示<span class="technical-token">工作负载</span>模式；</span><span class="glvm-next-copy-line">“<span class="technical-token">ALUX</span> 与<span class="technical-token">其他系统</span>”对比不同系统的架构与能力。</span></p>
       </div>
       <nav class="glvm-next-links" aria-labelledby="glvm-next-title">
         <a class="glvm-next-link glvm-next-link--primary" href="/zh/runtime-lab">
-          <span class="glvm-next-index" aria-hidden="true">01</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L4 19a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M8 13h8"/><circle cx="11" cy="17" r=".8"/></svg>
           <span class="glvm-next-label">Runtime Lab</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--secondary" href="/zh/for-ai-agents">
-          <span class="glvm-next-index" aria-hidden="true">02</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3M2 13h2m16 0h2M9 12v2m6-2v2M10 17h4"/><circle cx="12" cy="3" r="1"/></svg>
           <span class="glvm-next-label">面向 <span class="technical-token">AI 智能体</span></span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--tertiary" href="/zh/alux-vs-others">
-          <span class="glvm-next-index" aria-hidden="true">03</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></svg>
           <span class="glvm-next-label"><span class="technical-token">ALUX</span> VS 其它</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
@@ -683,7 +681,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/zh/glvm.js?v=cca3fa6dbcb6"></script>
-<script defer src="/script.js?v=20261212-market-priority"></script>
+<script defer src="/i18n/runtime/zh/glvm.js?v=d097b9074ea8"></script>
+<script defer src="/script.js?v=20261213-execution"></script>
 </body>
 </html>

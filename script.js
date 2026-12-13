@@ -3359,8 +3359,12 @@ function renderGlvmContinuityScene(id, diagram = {}) {
     return `
       <div class="glvm-continuity-scene glvm-continuity-scene--concurrent" aria-hidden="true">
         <div class="glvm-continuity-process">${node(labels.processA, "blue")}<i></i>${node(labels.wait, "muted")}</div>
-        <span class="glvm-continuity-message">${label(labels.comm)}</span>
         <div class="glvm-continuity-process">${node(labels.processB, "green")}<i></i>${node(labels.send, "green")}</div>
+        <svg class="glvm-join" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path vector-effect="non-scaling-stroke" d="M0 25 C55 25 45 50 100 50"/>
+          <path vector-effect="non-scaling-stroke" d="M0 75 C55 75 45 50 100 50"/>
+        </svg>
+        <span class="glvm-continuity-message">${label(labels.comm)}</span>
         <div class="glvm-continuity-resume">${node(labels.resume, "commit")}</div>
       </div>
     `;
@@ -3379,7 +3383,6 @@ function renderGlvmContinuityScene(id, diagram = {}) {
         </div>
         <div class="glvm-composite-gate"><span></span><small>${label(labels.allOrNone)}</small></div>
         ${node(labels.oneCommit, "commit")}
-        <em>${label(labels.roadmap)}</em>
       </div>
     `;
   }
@@ -3416,11 +3419,16 @@ function renderGlvmContinuitySection(section = {}, lang = "en") {
         "后续区块"
       ])
     : (section.text || "");
-  const tabs = modes.map((item, index) => `
+  const modeIcons = {
+    sequential: "M2 12h20M5 9v6m7-6v6m7-6v6",
+    parallel: "M3 6h18M3 12h18M3 18h18",
+    concurrent: "M2 6h4c6 0 5 12 11 12h5M2 18h4c6 0 5-12 11-12h5",
+    composite: "M2 5h5c5 0 3 7 8 7h7M2 12h13M2 19h5c5 0 3-7 8-7"
+  };
+  const tabs = modes.map((item) => `
     <button class="glvm-continuity-tab${item.id === active.id ? " is-active" : ""}" type="button" role="tab" id="glvm-continuity-tab-${escapeAttribute(item.id)}" aria-controls="glvm-continuity-panel-${escapeAttribute(item.id)}" aria-selected="${item.id === active.id ? "true" : "false"}" tabindex="${item.id === active.id ? "0" : "-1"}" data-glvm-continuity="${escapeAttribute(item.id)}">
-      <span>${String(index + 1).padStart(2, "0")}</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="${modeIcons[item.id] || ""}"/></svg>
       <strong>${item.label}</strong>
-      <small>${item.status}</small>
     </button>
   `).join("");
   const panels = modes.map((item) => `
@@ -3431,7 +3439,7 @@ function renderGlvmContinuitySection(section = {}, lang = "en") {
   `).join("");
   const stepRail = steps.map((item, index) => `
     <li>
-      <span>${String(index + 1).padStart(2, "0")} · ${item.label}</span>
+      <span><b>${String(index + 1).padStart(2, "0")}</b>${item.label}</span>
       <strong>${item.title}</strong>
       <p>${item.text}</p>
     </li>
@@ -3630,12 +3638,17 @@ function renderGlvmPage(page, lang = "en") {
       </div>
     `)
     .join("");
+  const nextIcons = [
+    '<path d="M9 3h6m-5 0v6L4 19a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M8 13h8"/><circle cx="11" cy="17" r=".8"/>',
+    '<rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3M2 13h2m16 0h2M9 12v2m6-2v2M10 17h4"/><circle cx="12" cy="3" r="1"/>',
+    '<path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/>'
+  ];
   const closeLinks = page.close && Array.isArray(page.close.links)
     ? page.close.links
       .slice(0, 3)
       .map(([label, href], index) => `
         <a class="glvm-next-link glvm-next-link--${index === 0 ? "primary" : index === 1 ? "secondary" : "tertiary"}" href="${escapeAttribute(href)}">
-          <span class="glvm-next-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${nextIcons[index]}</svg>
           <span class="glvm-next-label">${label}</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
@@ -3675,7 +3688,6 @@ function renderGlvmPage(page, lang = "en") {
   const closeSection = page.close && closeLinks ? `
     <section class="glvm-next fade-in" aria-labelledby="glvm-next-title">
       <div class="glvm-next-copy">
-        <p class="eyebrow">${page.close.eyebrow}</p>
         <h2 id="glvm-next-title">${page.close.title}</h2>
         ${closeText ? `<p>${closeText}</p>` : ""}
       </div>

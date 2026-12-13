@@ -99,7 +99,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
 <link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
 <link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
-<link rel="stylesheet" href="/glvm-story.css?v=20260814-customer-vm2">
+<link rel="stylesheet" href="/glvm-story.css?v=20261213-execution-colors">
 
 </head>
 <body data-page="glvm">
@@ -237,27 +237,23 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="glvm-continuity-frame">
         <div class="glvm-continuity-tabs" role="tablist" aria-label="Una transacción puede esperar entre bloques y liquidarse como una sola">
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-sequential" aria-controls="glvm-continuity-panel-sequential" aria-selected="false" tabindex="-1" data-glvm-continuity="sequential">
-      <span>01</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 12h20M5 9v6m7-6v6m7-6v6"/></svg>
       <strong>Secuencial</strong>
-      <small>Base</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-parallel" aria-controls="glvm-continuity-panel-parallel" aria-selected="false" tabindex="-1" data-glvm-continuity="parallel">
-      <span>02</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       <strong>Paralela</strong>
-      <small>Runtime principal</small>
     </button>
 
     <button class="glvm-continuity-tab is-active" type="button" role="tab" id="glvm-continuity-tab-concurrent" aria-controls="glvm-continuity-panel-concurrent" aria-selected="true" tabindex="0" data-glvm-continuity="concurrent">
-      <span>03</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 6h4c6 0 5 12 11 12h5M2 18h4c6 0 5-12 11-12h5"/></svg>
       <strong>Concurrente</strong>
-      <small>Runtime principal</small>
     </button>
 
     <button class="glvm-continuity-tab" type="button" role="tab" id="glvm-continuity-tab-composite" aria-controls="glvm-continuity-panel-composite" aria-selected="false" tabindex="-1" data-glvm-continuity="composite">
-      <span>04</span>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M2 5h5c5 0 3 7 8 7h7M2 12h13M2 19h5c5 0 3-7 8-7"/></svg>
       <strong>Compuesta</strong>
-      <small>Hoja de ruta</small>
     </button>
   </div>
         <div class="glvm-continuity-panels">
@@ -287,8 +283,12 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="glvm-continuity-visual">
       <div class="glvm-continuity-scene glvm-continuity-scene--concurrent" aria-hidden="true">
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--blue"><bdi dir="auto">PROCESO A</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--muted"><bdi dir="auto">ESPERAR</bdi></span></div>
-        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-process"><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">PROCESO B</bdi></span><i></i><span class="glvm-continuity-node glvm-continuity-node--green"><bdi dir="auto">ENVIAR</bdi></span></div>
+        <svg class="glvm-join" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path vector-effect="non-scaling-stroke" d="M0 25 C55 25 45 50 100 50"/>
+          <path vector-effect="non-scaling-stroke" d="M0 75 C55 75 45 50 100 50"/>
+        </svg>
+        <span class="glvm-continuity-message"><bdi dir="auto">COMM</bdi></span>
         <div class="glvm-continuity-resume"><span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">REANUDAR</bdi></span></div>
       </div>
     </div>
@@ -308,7 +308,6 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         </div>
         <div class="glvm-composite-gate"><span></span><small><bdi dir="auto">TODO / NADA</bdi></small></div>
         <span class="glvm-continuity-node glvm-continuity-node--commit"><bdi dir="auto">UN ÚNICO COMMIT</bdi></span>
-        <em><bdi dir="auto">HOJA DE RUTA</bdi></em>
       </div>
     </div>
       <div class="glvm-continuity-panel-copy"><span>Hoja de ruta</span><h3>Compuesta</h3><p>Varias transacciones concurrentes comparten un objetivo atómico de nivel superior.</p></div>
@@ -318,31 +317,31 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <div class="glvm-atomicity-heading"><span>Atomicidad vertical · runtime principal</span><strong>La ejecución entre bloques conserva un único contexto de transacción.</strong></div>
           <ol class="glvm-atomicity-rail">
     <li>
-      <span>01 · Iniciar</span>
+      <span><b>01</b>Iniciar</span>
       <strong>Empezar una vez</strong>
       <p>Inicia una transacción con un conjunto de capacidades de alcance limitado.</p>
     </li>
 
     <li>
-      <span>02 · Suspender</span>
+      <span><b>02</b>Suspender</span>
       <strong>Esperar sin liquidación parcial</strong>
       <p>Si falta una respuesta o una coincidencia de canal, conserva la continuación en vez de finalizar antes de tiempo.</p>
     </li>
 
     <li>
-      <span>03 · Registrar</span>
+      <span><b>03</b>Registrar</span>
       <strong>Capturar la elección</strong>
       <p><span class="technical-token">ReplayTrie</span> registra la elección no determinista o la respuesta autenticada necesaria para reproducir la ruta.</p>
     </li>
 
     <li>
-      <span>04 · Reanudar</span>
+      <span><b>04</b>Reanudar</span>
       <strong>Continuar la misma transacción</strong>
       <p>Un evento <span class="technical-token">COMM</span> coincidente o una respuesta registrada reactiva la continuación conservada en un bloque posterior.</p>
     </li>
 
     <li>
-      <span>05 · Finalizar</span>
+      <span><b>05</b>Finalizar</span>
       <strong>Confirmar o descartar</strong>
       <p>En el límite de finalización, se confirma el estado apto y se descarta el estado provisional rechazado.</p>
     </li>
@@ -652,25 +651,24 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
 
     <section class="glvm-next fade-in" aria-labelledby="glvm-next-title">
       <div class="glvm-next-copy">
-        <p class="eyebrow">Seguir aprendiendo</p>
         <h2 id="glvm-next-title">Explora el runtime, las cargas de trabajo de agentes y las comparaciones entre sistemas</h2>
         <p>Runtime Lab explica el modelo de ejecución. Para agentes de IA muestra el patrón de carga de trabajo. <span class="technical-token">ALUX</span> frente a otros compara la arquitectura y las capacidades entre distintos sistemas.</p>
       </div>
       <nav class="glvm-next-links" aria-labelledby="glvm-next-title">
         <a class="glvm-next-link glvm-next-link--primary" href="/es/runtime-lab">
-          <span class="glvm-next-index" aria-hidden="true">01</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L4 19a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M8 13h8"/><circle cx="11" cy="17" r=".8"/></svg>
           <span class="glvm-next-label">Runtime Lab</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--secondary" href="/es/for-ai-agents">
-          <span class="glvm-next-index" aria-hidden="true">02</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3M2 13h2m16 0h2M9 12v2m6-2v2M10 17h4"/><circle cx="12" cy="3" r="1"/></svg>
           <span class="glvm-next-label">Para agentes de IA</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
 
         <a class="glvm-next-link glvm-next-link--tertiary" href="/es/alux-vs-others">
-          <span class="glvm-next-index" aria-hidden="true">03</span>
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></svg>
           <span class="glvm-next-label"><span class="technical-token">ALUX</span> frente a otros</span>
           <span class="glvm-next-arrow" aria-hidden="true"></span>
         </a>
@@ -684,6 +682,6 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     </footer>
   </div>
 <script defer src="/i18n/runtime/es/glvm.js?v=ba3978baf17e"></script>
-<script defer src="/script.js?v=20261212-market-priority"></script>
+<script defer src="/script.js?v=20261213-execution"></script>
 </body>
 </html>
