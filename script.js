@@ -1024,20 +1024,14 @@ const mediaPage = {
 };
 const devsPage = {
   metaTitle: "Devs | ALUX Network",
-  metaDescription: "Write and run Tolang in your browser, and find ALUX developer resources.",
+  metaDescription: "Learn Tolang and find ALUX developer resources.",
   sections: [{
     type: "devsDirectory",
     introTitle: "Build with Tolang",
     introText: "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
-    playgroundLabel: "Start here",
-    playgroundTitle: "Tolang Playground",
-    playgroundText: "Write a Tolang program and run it in your browser. The compiler and runtime load in the page, so there is nothing to install.",
-    playgroundAction: "Open playground",
     resourcesTitle: "Resources",
     guideTitle: "ALUX Programming",
     guideText: "How the ALUX codebase is designed: define what a program means first, then how it runs.",
-    explorerTitle: "Explorer",
-    explorerText: "Browse blocks, merges and transactions on the ALUX network.",
     discordTitle: "Developer Discord",
     discordText: "Ask questions and share what you build. Start in #getting-started.",
     githubTitle: "GitHub",
@@ -4187,11 +4181,10 @@ function renderSection(section, index = -1) {
   if (section.type === "devsDirectory") {
     const resources = [
       ["https://alux-network.github.io/alux-programming/", section.guideTitle, section.guideText],
-      ["https://explorer.alux.network/", section.explorerTitle, section.explorerText],
       [developerDiscordUrl, section.discordTitle, section.discordText],
       ["https://github.com/alux-network", section.githubTitle, section.githubText]
     ];
-    return `<div class="devs-directory"><header class="devs-intro"><h1>${escapeAttribute(section.introTitle)}</h1><p>${escapeAttribute(section.introText)}</p></header><a class="devs-featured" href="https://www.alux.network/playground"><span class="devs-featured-copy"><small>${escapeAttribute(section.playgroundLabel)}</small><strong>${escapeAttribute(section.playgroundTitle)}</strong><span>${escapeAttribute(section.playgroundText)}</span></span><span class="devs-featured-action">${escapeAttribute(section.playgroundAction)} <span class="devs-arrow" aria-hidden="true">→</span></span></a><section class="devs-resources"><h2>${escapeAttribute(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><strong>${escapeAttribute(title)}</strong><span>${escapeAttribute(text)}</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
+    return `<div class="devs-directory"><header class="devs-intro"><h1>${escapeAttribute(section.introTitle)}</h1><p>${escapeAttribute(section.introText)}</p></header><section class="devs-resources"><h2>${escapeAttribute(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><strong>${escapeAttribute(title)}</strong><span>${escapeAttribute(text)}</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
   }
   if (section.type === "mediaDirectory") {
     const channels = pageData.home.sections.find(item => item.type === "links");

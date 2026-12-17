@@ -982,9 +982,9 @@
       "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
     },
     "devs.metaDescription": {
-      "source": "Write and run Tolang in your browser, and find ALUX developer resources.",
-      "sourceHash": "19b5037e8a8c19ee308aa164d88ff39f1c38072188365170b54c6a516a6745f2",
-      "text": "Schreiben und starten Sie Tolang direkt im Browser und finden Sie Ressourcen für ALUX-Entwickler.",
+      "source": "Learn Tolang and find ALUX developer resources.",
+      "sourceHash": "96c2a1eccb1a0719f84ed404b942444aed02fa5d2564e55d9d54906891498ee2",
+      "text": "Lernen Sie Tolang kennen und finden Sie Ressourcen für ALUX-Entwickler.",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
@@ -1009,22 +1009,6 @@
       "source": "Developer Discord",
       "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
       "text": "Entwickler-Discord",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.explorerText": {
-      "source": "Browse blocks, merges and transactions on the ALUX network.",
-      "sourceHash": "0ccf464fe51308d23fbedcae6c12adf91d5779207b9033f1e237b134aeba4f01",
-      "text": "Blöcke, Merges und Transaktionen im ALUX-Netzwerk durchsuchen.",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.explorerTitle": {
-      "source": "Explorer",
-      "sourceHash": "c39d646f10769b078ae82be4da7a0079ca91182b241e749be4276e08c215c654",
-      "text": "Explorer",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
@@ -1073,38 +1057,6 @@
       "source": "Build with Tolang",
       "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de",
       "text": "Mit Tolang entwickeln",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.playgroundAction": {
-      "source": "Open playground",
-      "sourceHash": "c5f80ff7cca74ce85f83b60e5e938e790c82fd390b441434e20581c0de6fd4c2",
-      "text": "Playground öffnen",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.playgroundLabel": {
-      "source": "Start here",
-      "sourceHash": "2adc964c084749b1f2d8aef24030988b667dbda2e38a6a1699556c93e07c1cea",
-      "text": "Hier beginnen",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.playgroundText": {
-      "source": "Write a Tolang program and run it in your browser. The compiler and runtime load in the page, so there is nothing to install.",
-      "sourceHash": "6a9e387090cfeb4aaebac408ab3f77a2f5844228429fdfec1f85429fa6059ac3",
-      "text": "Schreiben Sie ein Tolang-Programm und führen Sie es direkt im Browser aus. Compiler und Laufzeitumgebung werden in der Seite geladen, Sie müssen also nichts installieren.",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.playgroundTitle": {
-      "source": "Tolang Playground",
-      "sourceHash": "99751ffe9e80eb0bb785335e78567e92e58dcd0580121ac1c10d1df7c603f58a",
-      "text": "Tolang Playground",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
