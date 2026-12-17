@@ -7278,50 +7278,50 @@
     "roadmapStatic.34": {
       "source": "Support for synchronous functions alongside the existing asynchronous functions, with closures and partial application (Completed)",
       "sourceHash": "3666f89fe12552c8c64a79006c151fa033e163b531531b154e6401f2b1197f9b",
-      "text": "既存の非同期関数に加え、クロージャと部分適用に対応する同期関数をサポート (完了)",
+      "text": "既存の非同期関数に加え、クロージャと部分適用に対応する同期関数をサポート（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.35": {
       "source": "Initial system registry, account abstraction, and capability claim and delegation contracts (Completed)",
       "sourceHash": "946e8092e896fcda2efe09690f2b7fd3aa8765edc664db54516d62bcaf70cc1b",
-      "text": "初期システムレジストリ、アカウント抽象化、ケイパビリティの請求・委譲コントラクト (完了)",
+      "text": "初期システムレジストリ、アカウント抽象化、ケイパビリティの請求・委譲コントラクト（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.36": {
       "source": "Simplified the TVM task scheduler and made concurrent execution easier to test (Completed)",
       "sourceHash": "b68c3cce586b368f77c3f89d31347f4cf807623210ccb769ac9e89f8ef48b4ce",
-      "text": "TVMタスクスケジューラを簡素化し、並行実行をテストしやすく改善 (完了)",
+      "text": "TVMタスクスケジューラを簡素化し、並行実行をテストしやすく改善（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.37": {
       "source": "Ledger-based execution context tracking for reliable revert across nested contexts (Completed)",
       "sourceHash": "5f7623efc68c7b95998acd7d6eed9b8bd6460f03402eae2aaf795be69cfe92e6",
-      "text": "ネストしたコンテキスト間で確実にロールバックできる、台帳ベースの実行コンテキスト追跡 (完了)",
+      "text": "ネストしたコンテキスト間で確実にロールバックできる、台帳ベースの実行コンテキスト追跡（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.38": {
       "source": "Tolang reference interpreter for verifying compiler output (Completed)",
       "sourceHash": "5aeeed6db408c2ffef6f964540b9587d7d17b0830376564aced08d2e5f9dafe2",
-      "text": "コンパイラ出力を検証するためのTolang参照インタプリタ (完了)",
+      "text": "コンパイラ出力を検証するためのTolang参照インタプリタ（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.39": {
       "source": "Tolang code formatter, tolang! Rust macro, and IDE go-to-definition and rename (Completed)",
       "sourceHash": "f20798504964ef2ad943fff986a2c5ac55a31b670ce98e8f4324c0d45b4889ac",
-      "text": "Tolangコードフォーマッタ、tolang! Rustマクロ、IDEの定義へ移動と名前変更 (完了)",
+      "text": "Tolangコードフォーマッタ、tolang! Rustマクロ、IDEの定義へ移動と名前変更（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.4": {
       "source": "Year 2027",
@@ -7334,18 +7334,18 @@
     "roadmapStatic.40": {
       "source": "TypeScript API client with typed bindings generated from the node's RPC interface (Completed)",
       "sourceHash": "18550d8417cb3a922dcb13f617f8f39a4463953e1d9e09ea52bb82e6cfc7e082",
-      "text": "ノードのRPCインターフェースから生成した型付きバインディングを備えるTypeScript APIクライアント (完了)",
+      "text": "ノードのRPCインターフェースから生成した型付きバインディングを備えるTypeScript APIクライアント（完了）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.41": {
       "source": "New TVM interpreter with nested collections, loops, closures and initial gas metering (In Review)",
       "sourceHash": "a195bdf6c6f55c4c9e95baeabb4101d4919097f828b10d4f95785b1f92d46339",
-      "text": "ネストしたコレクション、ループ、クロージャ、初期段階のガスメータリングを備えた新しいTVMインタプリタ (レビュー中)",
+      "text": "ネストしたコレクション、ループ、クロージャ、初期段階のガスメータリングを備えた新しいTVMインタプリタ（レビュー中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.42": {
       "source": "New trap-based EVM sandbox (In Progress)",
@@ -7374,34 +7374,34 @@
     "roadmapStatic.45": {
       "source": "Implement logical clock and isolation-level enforcement mechanisms (WIP)",
       "sourceHash": "b2363cb46f870bb7ff12df9908a67e3745335a43f7b87bb6508693fcfc6e5105",
-      "text": "論理クロックと分離レベル強制メカニズムを実装（WIP）",
+      "text": "論理クロックと分離レベル強制メカニズムを実装（開発中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:43:16.874Z",
-      "reviewerNotes": "Full native-Japanese review against the current English source; terminology, implementation status, and HTML structure verified."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.46": {
       "source": "A \"GDB\"-like TVM debug and observability tool (WIP)",
       "sourceHash": "fd176f7b07e685ea8d388255d336e71dd6fd281bb7021d8ec9a0971f8ed26d06",
-      "text": "「GDB」ライクな TVM デバッグ・可観測性ツール（WIP）",
+      "text": "「GDB」ライクな TVM デバッグ・可観測性ツール（開発中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-11-03T08:28:03.607Z",
-      "reviewerNotes": "English grammar/punctuation copyedit reviewed; existing translation meaning remains aligned. Full native-Japanese review against the current English source; terminology, implementation status, and HTML structure verified."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.47": {
       "source": "Complete the cost accounting model (WIP)",
       "sourceHash": "0f4970c1c69c35b385ccc7116f9b8164dd0d1a778df1eeaf13b783a3775b6369",
-      "text": "コスト会計モデルを完成 （WIP）",
+      "text": "コスト会計モデルを完成（開発中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.48": {
       "source": "Integrate with Ethereum toolchain (WIP)",
       "sourceHash": "fde57c3317cc01900fcf9068d5a48e647556fde6064b1e5f9e796d79fa8de293",
-      "text": "Ethereumツールチェーンと統合 （WIP）",
+      "text": "Ethereumツールチェーンと統合（開発中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.49": {
       "source": "Implement and test proof-of-stake (PoS) contract (Planned)",
@@ -7422,18 +7422,18 @@
     "roadmapStatic.50": {
       "source": "Implement synchronization and fault recovery mechanisms (Planned)",
       "sourceHash": "c141491ae584f01af18bba96042782ebe571ca4c2b8fc3dde7b9509d0c75e809",
-      "text": "同期および障害復旧メカニズムを実装 (予定)",
+      "text": "同期および障害復旧メカニズムを実装（計画中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.51": {
       "source": "Implement garbage collection (Planned)",
       "sourceHash": "7ee9064d20bc406cb1b72be4d6556432b584d8034ef82a7c63ad469ae65196c4",
-      "text": "ガベージコレクションを実装 (予定)",
+      "text": "ガベージコレクションを実装（計画中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.52": {
       "source": "Deliver Solidity examples demonstrating smart contract / agent orchestration",
@@ -7678,10 +7678,10 @@
     "roadmapStatic.8": {
       "source": "Formal proofs in Lean of key system properties (Planned)",
       "sourceHash": "0b789bccdeb185afceda5908be2bc565c3abf926ba4072e61dac268cc8971f6a",
-      "text": "システムの主要な性質をLeanで形式証明 (予定)",
+      "text": "システムの主要な性質をLeanで形式証明（計画中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.80": {
       "source": "2024",
@@ -7766,10 +7766,10 @@
     "roadmapStatic.9": {
       "source": "Testnet launch (Planned)",
       "sourceHash": "64122b17c0ba6ebfd49afae4bdb84c87e1e1bc4e03387191dfc7a54f7d8b8176",
-      "text": "テストネットをローンチ (予定)",
+      "text": "テストネットをローンチ（計画中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.90": {
       "source": "Refactored code & performed comprehensive testing of correctness and replayability in TVM (Completed)",

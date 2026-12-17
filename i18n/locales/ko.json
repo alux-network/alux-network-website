@@ -7374,42 +7374,42 @@
     "roadmapStatic.45": {
       "source": "Implement logical clock and isolation-level enforcement mechanisms (WIP)",
       "sourceHash": "b2363cb46f870bb7ff12df9908a67e3745335a43f7b87bb6508693fcfc6e5105",
-      "text": "논리 시계와 격리 수준 강제 메커니즘 구현 (WIP)",
+      "text": "논리 시계와 격리 수준 강제 메커니즘 구현 (개발 중)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.46": {
       "source": "A \"GDB\"-like TVM debug and observability tool (WIP)",
       "sourceHash": "fd176f7b07e685ea8d388255d336e71dd6fd281bb7021d8ec9a0971f8ed26d06",
-      "text": "\"GDB\" 스타일의 TVM 디버깅 및 관측성 도구 (WIP)",
+      "text": "\"GDB\" 스타일의 TVM 디버깅 및 관측성 도구 (개발 중)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-11-03T08:28:03.607Z",
-      "reviewerNotes": "English grammar/punctuation copyedit reviewed; existing translation meaning remains aligned. Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.47": {
       "source": "Complete the cost accounting model (WIP)",
       "sourceHash": "0f4970c1c69c35b385ccc7116f9b8164dd0d1a778df1eeaf13b783a3775b6369",
-      "text": "비용 회계 모델 완성 (WIP)",
+      "text": "비용 회계 모델 완성 (개발 중)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.48": {
       "source": "Integrate with Ethereum toolchain (WIP)",
       "sourceHash": "fde57c3317cc01900fcf9068d5a48e647556fde6064b1e5f9e796d79fa8de293",
-      "text": "Ethereum 툴체인 통합 (WIP)",
+      "text": "Ethereum 툴체인 통합 (개발 중)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.49": {
       "source": "Implement and test proof-of-stake (PoS) contract (Planned)",
       "sourceHash": "3250cd112ed42f303c204bdacf30bd89601d693b8281f823827ea691cc1e3a2c",
-      "text": "Proof-of-Stake(PoS) 컨트랙트 구현 및 테스트 (계획됨)",
+      "text": "Proof-of-Stake(PoS) 컨트랙트 구현 및 테스트 (예정)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.5": {
       "source": "2027",
@@ -7446,10 +7446,10 @@
     "roadmapStatic.53": {
       "source": "(async/await, join, select) (Planned)",
       "sourceHash": "fc9c020d2e3ce12c2445e33b5c1ea2a5a9f944f871808f7503a58de7daf2754a",
-      "text": "(async/await, join, select) (계획됨)",
+      "text": "(async/await, join, select) (예정)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.54": {
       "source": "2025",

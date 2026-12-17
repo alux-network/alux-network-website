@@ -15,6 +15,11 @@ const selectedArg=process.argv.find(arg=>arg.startsWith('--lang='));
 const renderLanguages=selectedArg?selectedArg.slice(7).split(','):languages;
 if(renderLanguages.some(language=>!languages.includes(language)))throw Error('Unknown language filter');
 const media=JSON.parse(await fs.readFile(path.join(root,'scripts/optimized-media.json'),'utf8'));
+// Bump a card here when its image is replaced, so share caches fetch the new one.
+const shareVersions=JSON.parse(await fs.readFile(path.join(root,'scripts/share-card-versions.json'),'utf8'));
+// Team names use Latin Extended letters such as ć. With font-display: optional the
+// subset must be ready at first paint, or Chrome draws c and the accent separately.
+const latinExtFont=(await fs.readFile(path.join(root,'fonts.css'),'utf8')).match(/font-family: 'Inter';[^}]*?url\((\/assets\/fonts\/[^)]+\.woff2)\)[^}]*?unicode-range: U\+0100-02BA/)[1];
 async function emit(target,content){
  const existing=await fs.readFile(target,'utf8').catch(()=>null);
  if(existing!==content){if(checkOnly)stale.push(path.relative(root,target));else{await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,content,'utf8');}}
@@ -125,7 +130,7 @@ for(const file of files){
   html=html.replace(/(<meta property="og:locale" content=")[^"]*/,'$1'+ogLocale);
   // Share crawlers read the static head without running the language/runtime JS.
   const shareSlug=file==='index.html'?'home':file.replace(/\.html$/,'');
-  const shareImage='https://www.alux.network/assets/social/pages/'+language+'/'+shareSlug+'.jpg?v='+(page==='home'?'20261113':'20261103');
+  const shareImage='https://www.alux.network/assets/social/pages/'+language+'/'+shareSlug+'.jpg?v='+(shareVersions.cards[language+'/'+shareSlug]||(page==='home'?shareVersions.home:shareVersions.default));
   const shareMeta={
    'og:type':'website','og:site_name':'ALUX Network','og:locale':ogLocale,
    'og:url':canonical,'og:title':result.page.metaTitle,'og:description':result.page.metaDescription,
@@ -181,6 +186,8 @@ for(const file of files){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-devs')
     .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs');
   }
+  html=html.replace(/\s*<link rel="preload"[^>]*data-team-font[^>]*>/g,'');
+  if(page==='team')html=html.replace(/\s*<\/head>/,'\n<link rel="preload" as="font" type="font/woff2" href="'+latinExtFont+'" crossorigin data-team-font>\n</head>');
   if(page==='glvm'){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-execution')
     .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution-colors');

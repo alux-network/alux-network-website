@@ -3454,10 +3454,10 @@
     "home.sections.2.clusters.0.detailTechnical": {
       "source": "TVM bytecode processes communicate through typed tuple-space channels. They can wait on input, resume later, and keep their execution context.",
       "sourceHash": "98d132da0aac307030f3f530b2d268574a6e6a83dee4f55bdbeb568da236722c",
-      "text": "TVM 字节码进程通过类型化元组空间通道通信。服务可以等待外部输入、稍后恢复，并保留自己的执行上下文。",
+      "text": "TVM 字节码进程通过类型化元组空间通道通信。它们可以等待输入、稍后恢复，并保留自己的执行上下文。",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-13T13:03:29.193Z",
-      "reviewerNotes": "Imported from the existing in-script localized copy."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.2.clusters.0.detailTitle": {
       "source": "Services pause and resume",
@@ -7374,34 +7374,34 @@
     "roadmapStatic.45": {
       "source": "Implement logical clock and isolation-level enforcement mechanisms (WIP)",
       "sourceHash": "b2363cb46f870bb7ff12df9908a67e3745335a43f7b87bb6508693fcfc6e5105",
-      "text": "实现逻辑时钟和隔离级别强制机制（WIP）",
+      "text": "实现逻辑时钟和隔离级别强制机制（开发中）",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-06T16:26:22.000Z",
-      "reviewerNotes": "Re-keyed after DOM order reversal (2026 first)."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.46": {
       "source": "A \"GDB\"-like TVM debug and observability tool (WIP)",
       "sourceHash": "fd176f7b07e685ea8d388255d336e71dd6fd281bb7021d8ec9a0971f8ed26d06",
-      "text": "类 GDB 的 TVM 调试与可观测性工具（WIP）",
+      "text": "类 GDB 的 TVM 调试与可观测性工具（开发中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-11-03T08:28:03.607Z",
-      "reviewerNotes": "English grammar/punctuation copyedit reviewed; existing translation meaning remains aligned. Re-keyed after DOM order reversal (2026 first)."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.47": {
       "source": "Complete the cost accounting model (WIP)",
       "sourceHash": "0f4970c1c69c35b385ccc7116f9b8164dd0d1a778df1eeaf13b783a3775b6369",
-      "text": "完成成本核算模型（WIP）",
+      "text": "完成成本核算模型（开发中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.48": {
       "source": "Integrate with Ethereum toolchain (WIP)",
       "sourceHash": "fde57c3317cc01900fcf9068d5a48e647556fde6064b1e5f9e796d79fa8de293",
-      "text": "集成以太坊工具链（WIP）",
+      "text": "集成以太坊工具链（开发中）",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-04T17:17:33.177599Z",
-      "reviewerNotes": "Reviewed against the supplied October 2026 roadmap update; technical terms and per-item status preserved."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "roadmapStatic.49": {
       "source": "Implement and test proof-of-stake (PoS) contract (Planned)",

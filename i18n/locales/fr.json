@@ -5142,10 +5142,10 @@
     "home.sections.6.demos.3.label": {
       "source": "Purse containing 1 ALUX",
       "sourceHash": "a2cb24bc1e098e08fcb1a896727caa0cec28d80fbc0da4c6648a08a0c825d9e2",
-      "text": "Bourse contenant 1 ALUX",
+      "text": "Porte-monnaie contenant 1 ALUX",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-11-03T07:49:40.815Z",
-      "reviewerNotes": "AI translation, independent source comparison, terminology and structural checks; no human-native review claimed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.6.demos.3.rows.0.0": {
       "source": "Alice",
@@ -5270,10 +5270,10 @@
     "home.sections.6.items.3.1": {
       "source": "Alice gives Bob a purse containing 1 ALUX and adds a rule: the funds must be used within 10 days. When Bob gives the same purse to Carole, he adds a second rule: it may be used only to buy books. Carole must satisfy both rules, and passing the purse does not duplicate the funds. The time limit and spending rule are enforced by application logic.",
       "sourceHash": "fa845cda7faef4b9037d602fc2d28f55e201e01d95806c8581011c2083653cae",
-      "text": "Alice donne à Bob une bourse contenant 1 ALUX et ajoute une règle : les fonds doivent être utilisés sous 10 jours. Lorsque Bob donne cette même bourse à Carole, il ajoute une seconde règle : elle ne peut servir qu’à acheter des livres. Carole doit respecter les deux règles, et la transmission de la bourse ne duplique pas les fonds. Le délai et la règle de dépense sont appliqués par la logique applicative.",
+      "text": "Alice donne à Bob un porte-monnaie contenant 1 ALUX et ajoute une règle : les fonds doivent être utilisés sous 10 jours. Lorsque Bob donne ce même porte-monnaie à Carole, il ajoute une seconde règle : ce porte-monnaie ne peut servir qu’à acheter des livres. Carole doit respecter les deux règles, et la transmission du porte-monnaie ne duplique pas les fonds. Le délai et la règle de dépense sont appliqués par la logique applicative.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-11-03T07:49:40.815Z",
-      "reviewerNotes": "AI translation, independent source comparison, terminology and structural checks; no human-native review claimed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.6.text": {
       "source": "Build workflows that keep their context while they wait, coordinate parallel work, and settle as one result. Current capabilities and roadmap targets are labeled separately.",

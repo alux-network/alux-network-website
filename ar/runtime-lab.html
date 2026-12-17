@@ -192,7 +192,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <h3>البحث عن الرحلات والفنادق والنقل والتأمين<br>في الوقت نفسه</h3>
         <dl class="pcc-mode-facts">
           <div><dt>ماذا يعني</dt><dd>يعني التنفيذ المتوازي تشغيل أعمال مستقلة في الوقت نفسه. يستطيع وكيل السفر البحث عن الرحلات والغرف والنقل والتأمين من دون أن ينتظر بحث واحد اكتمال الآخر.</dd></div>
-          <div><dt>كيف يفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>التنفيذ المتوازي أصيل في حساب العمليات (process calculus) لدى <bdi class="technical-token" dir="ltr">ALUX</bdi>: لا تشترك المعاملات في الذاكرة، ويقتصر أي تفاعل على قنوات فضاء الصفوف. لذلك تتقدم المعاملات المستقلة في مسارات <bdi class="technical-token" dir="ltr">TVM</bdi> منفصلة، ويحسم <bdi class="technical-token" dir="ltr">Block Merge</bdi> أي تداخل في الحالة عند التثبيت.</dd></div>
+          <div><dt>كيف تفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>التنفيذ المتوازي أصيل في حساب العمليات (process calculus) لدى <bdi class="technical-token" dir="ltr">ALUX</bdi>: لا تشترك المعاملات في الذاكرة، ويقتصر أي تفاعل على قنوات فضاء الصفوف. لذلك تتقدم المعاملات المستقلة في مسارات <bdi class="technical-token" dir="ltr">TVM</bdi> منفصلة، ويحسم <bdi class="technical-token" dir="ltr">Block Merge</bdi> أي تداخل في الحالة عند التثبيت.</dd></div>
           <div class="pcc-mode-fact--transfer"><dt>ماذا يتيح</dt><dd>ينجز التوازي مزيدًا من العمل المستقل في الوقت نفسه. لكنه وحده لا يمكّن تلك الأعمال من تبادل الرسائل، ولا يتيح انتظار المعاملة طويلة الأمد ثم استئنافها.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">يجد التوازي عدة إجابات في وقت واحد، لكنه لا يجعل تلك الأعمال تتفاعل.</p>
@@ -203,7 +203,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <h3>ينتظر الحجز توفر الغرفة<br>ويتابع عند وصول الرد</h3>
         <dl class="pcc-mode-facts">
           <div><dt>ماذا يعني</dt><dd>يبدأ التزامن عندما تتفاعل الأعمال. يترك الحجز شرط انتظار في قناة، ثم ترسل خدمة الفندق لاحقًا رسالة مطابقة عن توفر الغرفة فتستوفي الشرط.</dd></div>
-          <div><dt>كيف يفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>يُخزَّن طلب الاستهلاك المنتظر (consume) موردًا في فضاء الصفوف. وتطابقه عملية إنتاج (produce) من معاملة أخرى، فتطلق حدث <bdi class="technical-token" dir="ltr">COMM</bdi> يولّد الاستمرارية وينقل سياق التنفيذ (Execution Context) من Inactive إلى Running. وإذا أمكن أكثر من تطابق، يسجل <bdi class="technical-token" dir="ltr">ReplayTrie</bdi> حدث <bdi class="technical-token" dir="ltr">COMM</bdi> المختار لإعادة تشغيل حتمية.</dd></div>
+          <div><dt>كيف تفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>يُخزَّن طلب الاستهلاك المنتظر (consume) موردًا في فضاء الصفوف. وتطابقه عملية إنتاج (produce) من معاملة أخرى، فتطلق حدث <bdi class="technical-token" dir="ltr">COMM</bdi> يولّد الاستمرارية وينقل سياق التنفيذ (Execution Context) من Inactive إلى Running. وإذا أمكن أكثر من تطابق، يسجل <bdi class="technical-token" dir="ltr">ReplayTrie</bdi> حدث <bdi class="technical-token" dir="ltr">COMM</bdi> المختار لإعادة تشغيل حتمية.</dd></div>
           <div class="pcc-mode-fact--transfer"><dt>ماذا يتيح</dt><dd>يمكن لوكيل السفر إبقاء المعاملة طويلة الأمد نشطة عبر عدة كتل: تنتظر توافر الغرفة أو استجابة API أو قرار المستخدم، ثم تتابع من دون تعطيل الأعمال غير المرتبطة.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">يحوّل التزامن الرد إلى خطوة تنفيذ تالية؛ فمطابقة الرسالة تنشئ استمرارية جديدة بدلًا من إعادة تشغيل مسار متوقف في مكانه.</p>
@@ -214,7 +214,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <h3>تأكيد حجز الغرفة<br>والدفع معًا</h3>
         <dl class="pcc-mode-facts">
           <div><dt>ماذا يعني</dt><dd>التركيب ليس تجميعًا عاديًا. والهدف في هذا المثال أن يُثبت حجز الغرفة وتفويض الدفع معًا، أو ألا يُثبت أي منهما.</dd></div>
-          <div><dt>كيف يفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>توفر بيئة التشغيل الحالية التنسيق عبر فضاء الصفوف، ومراجع <bdi class="technical-token" dir="ltr">OCAP</bdi> محددة النطاق، والاستمرار عبر الكتل، و<bdi class="technical-token" dir="ltr">ReplayTrie</bdi>، و<bdi class="technical-token" dir="ltr">Block Merge</bdi>. أما التركيب الذري من طرف إلى طرف بين أنظمة خارجية مستقلة، فيظل هدفًا تصميميًا يُبنى على هذه البدائيات.</dd></div>
+          <div><dt>كيف تفعله <bdi class="technical-token" dir="ltr">ALUX</bdi></dt><dd>توفر بيئة التشغيل الحالية التنسيق عبر فضاء الصفوف، ومراجع <bdi class="technical-token" dir="ltr">OCAP</bdi> محددة النطاق، والاستمرار عبر الكتل، و<bdi class="technical-token" dir="ltr">ReplayTrie</bdi>، و<bdi class="technical-token" dir="ltr">Block Merge</bdi>. أما التركيب الذري من طرف إلى طرف بين أنظمة خارجية مستقلة، فيظل هدفًا تصميميًا يُبنى على هذه البدائيات.</dd></div>
           <div class="pcc-mode-fact--transfer"><dt>ماذا يتيح</dt><dd>النتيجة المقصودة هي تجنب حجز ناقص، كأن يُخصم المال من دون غرفة أو تُحجز الغرفة من دون دفع.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">يمنح نموذج التركيب المستهدف الأنظمة المختلفة نتيجة واحدة إما أن تكتمل كلها أو لا تكتمل؛ ويحمل التزامن الرسائل التي تسبق هذا التثبيت المشترك.</p>
@@ -313,7 +313,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">حقوق النشر © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/ar/parallelConcurrentComposable.js?v=b3242aa7f3ae"></script>
+<script defer src="/i18n/runtime/ar/parallelConcurrentComposable.js?v=220fba6873a2"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>
