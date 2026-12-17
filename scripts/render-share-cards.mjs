@@ -6,7 +6,7 @@ import {shareCardTemplate} from './share-card-template.mjs';
 import {languages} from './locales.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const slugs=['home','for-ai-agents','glvm','alux-vs-others','runtime-lab','team','roadmap'];
+const slugs=['home','for-ai-agents','glvm','alux-vs-others','runtime-lab','team','roadmap','devs'];
 const args=process.argv.slice(2),arg=name=>args[args.indexOf(name)+1];
 const masters=path.resolve(root,args.includes('--masters')?arg('--masters'):'../output/share-cards');
 const only=args.includes('--only')?arg('--only'):null;

@@ -981,6 +981,142 @@
       "reviewedAt": "2026-12-12T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
     },
+    "devs.metaDescription": {
+      "source": "Write and run Tolang in your browser, and find ALUX developer resources.",
+      "sourceHash": "19b5037e8a8c19ee308aa164d88ff39f1c38072188365170b54c6a516a6745f2",
+      "text": "ブラウザで Tolang を書いて実行し、ALUX の開発者向けリソースを見つけられます。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.metaTitle": {
+      "source": "Devs | ALUX Network",
+      "sourceHash": "9498fb71e88e3d5b96616c0dbf563dd0bce254e7632b710ef1b62305926d9e4f",
+      "text": "開発者 | ALUX Network",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordText": {
+      "source": "Ask questions and share what you build. Start in #getting-started.",
+      "sourceHash": "2c943d1eb017b7742fdcbd3fbcebb095a79094da7e5fa80b83fb4ec574266be3",
+      "text": "質問したり、作ったものを共有したりできます。まずは #getting-started から。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordTitle": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
+      "text": "開発者 Discord",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.explorerText": {
+      "source": "Browse blocks, merges and transactions on the ALUX network.",
+      "sourceHash": "0ccf464fe51308d23fbedcae6c12adf91d5779207b9033f1e237b134aeba4f01",
+      "text": "ALUX ネットワーク上のブロック、マージ、トランザクションを閲覧できます。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.explorerTitle": {
+      "source": "Explorer",
+      "sourceHash": "c39d646f10769b078ae82be4da7a0079ca91182b241e749be4276e08c215c654",
+      "text": "エクスプローラー",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubText": {
+      "source": "Public repositories, specifications and examples from the ALUX team.",
+      "sourceHash": "25b85186d7f778fd18838d69f9b5a80448cd14c6b7a0f4f7fa3fc82f463af5a9",
+      "text": "ALUX チームが公開しているリポジトリ、仕様、サンプル。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubTitle": {
+      "source": "GitHub",
+      "sourceHash": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb",
+      "text": "GitHub",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideText": {
+      "source": "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+      "sourceHash": "a9eba64026eb9faf73cf12e0ff5f58fbf18be99c34fc193014319bc9dcdb194f",
+      "text": "ALUX のコードベースの設計方法。まずプログラムの意味を定義し、次にどう動かすかを決めます。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideTitle": {
+      "source": "ALUX Programming",
+      "sourceHash": "9ce4a7a1cebeedf814e6ac8170030f03636c010dafe72ff6c8f0d0fee5215ab5",
+      "text": "ALUX Programming",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.introText": {
+      "source": "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "5c24dfa2cbf4aa5835dc540f790cf47dd5feb4e1382d98157fe3ddba6ae4d52c",
+      "text": "Tolang はエージェントネイティブなプログラミング言語です。AI エージェントが長時間実行するワークフローのために設計され、エージェント自身が書くのにも適しています。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.introTitle": {
+      "source": "Build with Tolang",
+      "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de",
+      "text": "Tolang で開発する",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.playgroundAction": {
+      "source": "Open playground",
+      "sourceHash": "c5f80ff7cca74ce85f83b60e5e938e790c82fd390b441434e20581c0de6fd4c2",
+      "text": "Playground を開く",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.playgroundLabel": {
+      "source": "Start here",
+      "sourceHash": "2adc964c084749b1f2d8aef24030988b667dbda2e38a6a1699556c93e07c1cea",
+      "text": "ここから始める",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.playgroundText": {
+      "source": "Write a Tolang program and run it in your browser. The compiler and runtime load in the page, so there is nothing to install.",
+      "sourceHash": "6a9e387090cfeb4aaebac408ab3f77a2f5844228429fdfec1f85429fa6059ac3",
+      "text": "Tolang のプログラムを書いて、そのままブラウザで実行できます。コンパイラとランタイムはページ内で読み込まれるため、インストールは不要です。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.playgroundTitle": {
+      "source": "Tolang Playground",
+      "sourceHash": "99751ffe9e80eb0bb785335e78567e92e58dcd0580121ac1c10d1df7c603f58a",
+      "text": "Tolang Playground",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.resourcesTitle": {
+      "source": "Resources",
+      "sourceHash": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735",
+      "text": "リソース",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
     "glvm.architecture.eyebrow": {
       "source": "Three-layer architecture",
       "sourceHash": "1feb888e6b627770ff3869c9697e3a5a5f12070d9e08b99e1e6eb5370e5692cb",
@@ -8234,6 +8370,14 @@
       "status": "ai-reviewed",
       "reviewedAt": "2026-07-13T13:43:16.874Z",
       "reviewerNotes": "Full native-Japanese review against the current English source; terminology, implementation status, and HTML structure verified."
+    },
+    "ui.nav.devs": {
+      "source": "Devs",
+      "sourceHash": "b168fc2babd96aa258ce72ee524846cad44e1a635574e8ecb1dc80437d0e54ea",
+      "text": "開発者",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
     },
     "ui.nav.explorer": {
       "source": "Explorer",

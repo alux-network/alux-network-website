@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"ç®€ä½
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "devs"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -117,6 +117,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"ç®€ä½
             <a href="/de/alux-vs-others" data-nav="learnAlux">ALUX im Vergleich</a>
           </div>
         </div>
+        <a href="/de/devs" data-nav="devs">Entwickler</a>
         <a href="/de/team" data-nav="team">Team</a>
         <a href="/de/roadmap" data-nav="roadmap">Roadmap</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Mehr</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorer</a><a href="/de/community" data-nav="community" class="active-link" aria-current="page">Community</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/de/media" data-nav="media">Medien</a></div></div>
@@ -132,7 +133,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"ç®€ä½
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright Â© 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/de/community.js?v=832110a6b131"></script>
+<script defer src="/i18n/runtime/de/community.js?v=cdebbb44f0af"></script>
 <script defer src="/script.js?v=20261213-community-join"></script>
 </body>
 </html>

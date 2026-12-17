@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+<script data-language-routing>
+window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简体中文"},{"code":"zh-hant","name":"繁體中文"},{"code":"ko","name":"한국어"},{"code":"ja","name":"日本語"},{"code":"es","name":"Español"},{"code":"ar","name":"العربية"},{"code":"ru","name":"Русский"},{"code":"de","name":"Deutsch"},{"code":"fr","name":"Français"},{"code":"uk","name":"Українська"},{"code":"vi","name":"Tiếng Việt"}];
+// Inlined at the start of each generated head; no runtime download is needed.
+(function () {
+  const languages = window.ALUX_LOCALES.map(locale => locale.code);
+  function browserLanguage(value) {
+    const normalized = String(value).toLowerCase().replace(/_/g, "-");
+    if (/^zh(?:-|$)/.test(normalized)) {
+      if (/-hans(?:-|$)/.test(normalized)) return "zh";
+      if (/-hant(?:-|$)|-(?:tw|hk|mo)(?:-|$)/.test(normalized)) return "zh-hant";
+      return "zh";
+    }
+    return languages.includes(normalized) ? normalized : normalized.split("-")[0];
+  }
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "devs"];
+  const current = new URL(window.location.href);
+  function languageUrl(value, language) {
+    const url = new URL(value, current);
+    if (url.origin !== current.origin) return url.href;
+    const parts = url.pathname.replace(/\.html$/, "").split("/").filter(Boolean);
+    if (languages.includes(parts[0])) parts.shift();
+    const slug = parts.join("/") === "index" ? "" : parts.join("/");
+    if (!slugs.includes(slug)) return url.href;
+    url.pathname = (language === "en" ? "" : "/" + language) + (slug ? "/" + slug : language === "en" ? "/" : "");
+    url.searchParams.delete("lang");
+    return url.href;
+  }
+  const prefix = current.pathname.split("/")[1];
+  const queryLanguage = current.searchParams.get("lang");
+  const explicit = languages.includes(queryLanguage) ? queryLanguage : languages.includes(prefix) ? prefix : null;
+  let language = explicit || "en";
+  const homeEntry = current.pathname === "/" || current.pathname === "/index" || current.pathname === "/index.html";
+  if (!explicit && homeEntry) {
+    let saved;
+    try { saved = localStorage.getItem("alux-lang"); } catch {}
+    if (!languages.includes(saved)) {
+      try { saved = sessionStorage.getItem("alux-lang"); } catch {}
+      if (languages.includes(saved)) {
+        try { localStorage.setItem("alux-lang", saved); } catch {}
+      }
+    }
+    const preferred = (navigator.languages || [navigator.language || "en"])
+      .map(browserLanguage).find(value => languages.includes(value));
+    language = languages.includes(saved) ? saved : preferred || "en";
+  }
+  window.ALUX_LANGUAGE = { language, urlFor: languageUrl };
+  const destination = languageUrl(current.href, language);
+  if ((homeEntry || explicit) && destination !== current.href) {
+    // Keep the wrong-language document from painting during entry negotiation.
+    document.documentElement.style.visibility = "hidden";
+    window.location.replace(destination);
+  }
+})();
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrolladores | ALUX Network</title>
+<link rel="canonical" href="https://www.alux.network/es/devs">
+<link rel="alternate" hreflang="en" href="https://www.alux.network/devs">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.alux.network/zh/devs">
+<link rel="alternate" hreflang="zh-Hant" href="https://www.alux.network/zh-hant/devs">
+<link rel="alternate" hreflang="ko" href="https://www.alux.network/ko/devs">
+<link rel="alternate" hreflang="ja" href="https://www.alux.network/ja/devs">
+<link rel="alternate" hreflang="es" href="https://www.alux.network/es/devs">
+<link rel="alternate" hreflang="ar" href="https://www.alux.network/ar/devs">
+<link rel="alternate" hreflang="ru" href="https://www.alux.network/ru/devs">
+<link rel="alternate" hreflang="de" href="https://www.alux.network/de/devs">
+<link rel="alternate" hreflang="fr" href="https://www.alux.network/fr/devs">
+<link rel="alternate" hreflang="uk" href="https://www.alux.network/uk/devs">
+<link rel="alternate" hreflang="vi" href="https://www.alux.network/vi/devs">
+<link rel="alternate" hreflang="x-default" href="https://www.alux.network/devs">
+  <link rel="icon" href="/assets/alux-favicon.png?v=20260714-logo4" type="image/png" sizes="512x512">
+  <meta name="description" content="Escribe y ejecuta Tolang en tu navegador y encuentra recursos para desarrolladores de ALUX.">
+<link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
+<link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-devs">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALUX Network">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.alux.network/es/devs">
+<meta property="og:title" content="Desarrolladores | ALUX Network">
+<meta property="og:description" content="Escribe y ejecuta Tolang en tu navegador y encuentra recursos para desarrolladores de ALUX.">
+<meta property="og:image" content="https://www.alux.network/assets/social/pages/es/devs.jpg?v=20261103">
+<meta property="og:image:secure_url" content="https://www.alux.network/assets/social/pages/es/devs.jpg?v=20261103">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Desarrolladores | ALUX Network">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Desarrolladores | ALUX Network">
+<meta name="twitter:description" content="Escribe y ejecuta Tolang en tu navegador y encuentra recursos para desarrolladores de ALUX.">
+<meta name="twitter:image" content="https://www.alux.network/assets/social/pages/es/devs.jpg?v=20261103">
+<meta name="twitter:image:alt" content="Desarrolladores | ALUX Network">
+</head>
+<body data-page="devs">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-one" aria-hidden="true"></div>
+  <div class="bg-glow glow-two" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="/es" aria-label="ALUX Network home"><img class="brand-logo" src="/assets/optimized/alux-logo.0ddab7cca545.webp" alt="ALUX logo"></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/es" data-nav="home">Inicio</a>
+        <a href="/es/for-ai-agents" data-nav="vs">Para agentes de IA</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+            <span data-nav="learn">Aprender</span><span class="nav-caret" aria-hidden="true"></span>
+          </button>
+          <div class="nav-dropdown-menu" id="learn-menu">
+            <a href="/es/glvm" data-nav="learnGlvm">GLVM</a>
+            <a href="/es/runtime-lab" data-nav="learnPcc">Runtime Lab</a>
+            <a href="/es/alux-vs-others" data-nav="learnAlux">ALUX frente a otros</a>
+          </div>
+        </div>
+        <a href="/es/devs" data-nav="devs" class="active-link" aria-current="page">Desarrolladores</a>
+        <a href="/es/team" data-nav="team">Equipo</a>
+        <a href="/es/roadmap" data-nav="roadmap">Hoja de ruta</a>
+        <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Más</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorador</a><a href="/es/community" data-nav="community">Comunidad</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/es/media" data-nav="media">Medios</a></div></div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>Idioma</span><span class="lang-current" data-lang-current>Español</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/devs" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/devs" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/devs" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/devs" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/devs" hreflang="ja">日本語</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/devs" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/devs" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/devs" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/devs" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/devs" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/devs" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/devs" hreflang="vi">Tiếng Việt</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="button ghost desktop-only">Contáctanos</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Alternar menú de navegación"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+    <main id="page-content" data-prerendered="es"><div class="devs-directory"><header class="devs-intro"><h1>Construye con Tolang</h1><p>Tolang es un lenguaje de programación nativo para agentes: diseñado para los flujos de trabajo de larga duración que ejecutan los agentes de IA y muy adecuado para que lo escriban los propios agentes.</p></header><a class="devs-featured" href="https://www.alux.network/playground"><span class="devs-featured-copy"><small>Empieza aquí</small><strong>Tolang Playground</strong><span>Escribe un programa en Tolang y ejecútalo en tu navegador. El compilador y el entorno de ejecución se cargan en la página, así que no hay nada que instalar.</span></span><span class="devs-featured-action">Abrir Playground <span class="devs-arrow" aria-hidden="true">→</span></span></a><section class="devs-resources"><h2>Recursos</h2><div class="devs-grid"><a class="devs-card" href="https://alux-network.github.io/alux-programming/" target="_blank" rel="noreferrer"><strong><span class="technical-token">ALUX</span> Programming</strong><span>Cómo se diseña el código de <span class="technical-token">ALUX</span>: primero se define qué significa un programa y después cómo se ejecuta.</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a><a class="devs-card" href="https://explorer.alux.network/" target="_blank" rel="noreferrer"><strong>Explorador</strong><span>Consulta bloques, fusiones y transacciones de la red <span class="technical-token">ALUX</span>.</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a><a class="devs-card" href="https://discord.gg/6RRUKmfBCm" target="_blank" rel="noreferrer"><strong>Discord para desarrolladores</strong><span>Haz preguntas y comparte lo que construyes. Empieza en #getting-started.</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a><a class="devs-card" href="https://github.com/alux-network" target="_blank" rel="noreferrer"><strong>GitHub</strong><span>Repositorios públicos, especificaciones y ejemplos del equipo de <span class="technical-token">ALUX</span>.</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a></div></section></div></main>
+    <footer class="site-footer">
+      <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
+    </footer>
+  </div>
+<script defer src="/i18n/runtime/es/devs.js?v=6315cb857066"></script>
+<script defer src="/script.js?v=20261218-devs"></script>
+</body>
+</html>

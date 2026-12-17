@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "devs"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -118,6 +118,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
             <a href="/ja/alux-vs-others" data-nav="learnAlux">ALUX と他方式の比較</a>
           </div>
         </div>
+        <a href="/ja/devs" data-nav="devs">開発者</a>
         <a href="/ja/team" data-nav="team">チーム</a>
         <a href="/ja/roadmap" data-nav="roadmap" class="active-link" aria-current="page">ロードマップ</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">その他</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">エクスプローラー</a><a href="/ja/community" data-nav="community">コミュニティ</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">ブログ</a><a href="/ja/media" data-nav="media">メディア</a></div></div>
@@ -417,7 +418,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/ja/roadmap.js?v=50237b2b0802"></script>
+<script defer src="/i18n/runtime/ja/roadmap.js?v=649ca6db782c"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

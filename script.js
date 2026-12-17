@@ -27,6 +27,7 @@ const ui = {
       home: "Home",
       vs: "For AI Agents",
       learn: "Learn",
+      devs: "Devs",
       tools: "Tools",
       more: "More",
       community: "Community",
@@ -1021,8 +1022,31 @@ const mediaPage = {
   hero: { title: "Media" },
   sections: [{ type: "mediaDirectory" }]
 };
+const devsPage = {
+  metaTitle: "Devs | ALUX Network",
+  metaDescription: "Write and run Tolang in your browser, and find ALUX developer resources.",
+  sections: [{
+    type: "devsDirectory",
+    introTitle: "Build with Tolang",
+    introText: "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+    playgroundLabel: "Start here",
+    playgroundTitle: "Tolang Playground",
+    playgroundText: "Write a Tolang program and run it in your browser. The compiler and runtime load in the page, so there is nothing to install.",
+    playgroundAction: "Open playground",
+    resourcesTitle: "Resources",
+    guideTitle: "ALUX Programming",
+    guideText: "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+    explorerTitle: "Explorer",
+    explorerText: "Browse blocks, merges and transactions on the ALUX network.",
+    discordTitle: "Developer Discord",
+    discordText: "Ask questions and share what you build. Start in #getting-started.",
+    githubTitle: "GitHub",
+    githubText: "Public repositories, specifications and examples from the ALUX team."
+  }]
+};
 const pages = {
   media: { en: mediaPage },
+  devs: { en: devsPage },
   community: { en: communityPage },
   home: { en: pageData.home },
   vs: {},
@@ -1863,7 +1887,7 @@ function applyGeneratedSiteI18n() {
       "parallelConcurrentComposable",
       "glvm",
       "team",
-      "roadmap", "community", "media"
+      "roadmap", "community", "media", "devs"
     ].forEach((pageKey) => {
       const pageSet = pages[pageKey];
       if (!pageSet || !pageSet.en) return;
@@ -2301,6 +2325,7 @@ function renderHomeHeroText(value = "", lang = "en") {
 function renderHero(hero, lang) {
   if (currentPage === "media") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
   if (currentPage === "community") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
+  if (currentPage === "devs") return "";
   if (!hero || hero.hidden) return "";
   const renderHeroCopy = (value = "") => escapeAttribute(value).split(/\n+/).join("<br>");
   const loop = hero.loop ? `<p class="hero-loop">${renderHeroCopy(hero.loop)}</p>` : "";
@@ -4159,6 +4184,15 @@ function renderSocialChannelIcon(label) {
 }
 
 function renderSection(section, index = -1) {
+  if (section.type === "devsDirectory") {
+    const resources = [
+      ["https://alux-network.github.io/alux-programming/", section.guideTitle, section.guideText],
+      ["https://explorer.alux.network/", section.explorerTitle, section.explorerText],
+      [developerDiscordUrl, section.discordTitle, section.discordText],
+      ["https://github.com/alux-network", section.githubTitle, section.githubText]
+    ];
+    return `<div class="devs-directory"><header class="devs-intro"><h1>${escapeAttribute(section.introTitle)}</h1><p>${escapeAttribute(section.introText)}</p></header><a class="devs-featured" href="https://www.alux.network/playground"><span class="devs-featured-copy"><small>${escapeAttribute(section.playgroundLabel)}</small><strong>${escapeAttribute(section.playgroundTitle)}</strong><span>${escapeAttribute(section.playgroundText)}</span></span><span class="devs-featured-action">${escapeAttribute(section.playgroundAction)} <span class="devs-arrow" aria-hidden="true">→</span></span></a><section class="devs-resources"><h2>${escapeAttribute(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><strong>${escapeAttribute(title)}</strong><span>${escapeAttribute(text)}</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
+  }
   if (section.type === "mediaDirectory") {
     const channels = pageData.home.sections.find(item => item.type === "links");
     const names = ["X", "YouTube", "WeChat Channels", "Instagram", "Facebook", "LinkedIn"];
@@ -4749,7 +4783,7 @@ function updateActiveNavigation() {
     glvm: "glvm.html",
     team: "team.html",
     roadmap: "roadmap.html",
-    community: "community.html", media: "media.html"
+    community: "community.html", media: "media.html", devs: "devs.html"
   };
   const activeHref = activeHrefByPage[currentPage];
   const learnPages = new Set(["glvm", "aluxVsOthers", "parallelConcurrentComposable"]);

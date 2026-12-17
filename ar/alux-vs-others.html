@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "devs"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -117,6 +117,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
             <a href="/ar/alux-vs-others" data-nav="learnAlux" class="active-link" aria-current="page">ALUX مقارنةً بالحلول الأخرى</a>
           </div>
         </div>
+        <a href="/ar/devs" data-nav="devs">المطورون</a>
         <a href="/ar/team" data-nav="team">الفريق</a>
         <a href="/ar/roadmap" data-nav="roadmap">خارطة الطريق</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">المزيد</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">مستكشف السلسلة</a><a href="/ar/community" data-nav="community">المجتمع</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">المدونة</a><a href="/ar/media" data-nav="media">الإعلام</a></div></div>
@@ -200,7 +201,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">حقوق النشر © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/ar/aluxVsOthers.js?v=d43b470aa5a2"></script>
+<script defer src="/i18n/runtime/ar/aluxVsOthers.js?v=97c0873158db"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>
