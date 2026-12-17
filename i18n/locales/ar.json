@@ -6,10 +6,10 @@
     "aluxVsOthers.article.closingText": {
       "source": "In short, ALUX does not force every workflow into a short transaction. It makes long transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
       "sourceHash": "b6294e9856063ae79639fc4bd92ee21f4da9f8b0af3ec6442be075fecd9e04e4",
-      "text": "باختصار، لا تحصر ALUX كل سير عمل في معاملة قصيرة. فهي تتيح اليوم إعادة تشغيل المعاملات طويلة الأمد (Long Transactions) الممتدة عبر الكتل والمتصلة بخدمات Web 2، بينما يظل التركيب عبر الشظايا وبين بيئات تشغيل أوسع جزءًا من المعمارية وخارطة الطريق.",
+      "text": "باختصار، لا تحصر ALUX كل سير عمل في معاملة قصيرة. فهي تتيح اليوم إعادة تشغيل المعاملات طويلة الأمد (Long Transactions) الممتدة عبر الكتل والمتصلة بخدمات Web 2، بينما يظل التركيب عبر الشاردات وبين بيئات تشغيل أوسع جزءًا من المعمارية وخارطة الطريق.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.article.compatibilityTitle": {
       "source": "Composite Transitions and Compatibility",
@@ -38,10 +38,10 @@
     "aluxVsOthers.article.figures.compositeTakeaway": {
       "source": "<strong>Takeaway:</strong> ALUX supports cross-block execution and replayable Web 2 I/O today; cross-shard composition remains planned.",
       "sourceHash": "0f06a65655d786b5f9e74b02454640ad10e9786333a0fb09c89ddf15f7b0d8a3",
-      "text": "<strong>الخلاصة:</strong> تدعم ALUX اليوم التنفيذ عبر الكتل وعمليات الإدخال والإخراج القابلة لإعادة التشغيل مع Web 2؛ أما التركيب عبر الشظايا فلا يزال مخططًا له.",
+      "text": "<strong>الخلاصة:</strong> تدعم ALUX اليوم التنفيذ عبر الكتل وعمليات الإدخال والإخراج القابلة لإعادة التشغيل مع Web 2؛ أما التركيب عبر الشاردات فلا يزال مخططًا له.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.article.figures.stateTakeaway": {
       "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable long transactions.",
@@ -62,10 +62,10 @@
     "aluxVsOthers.article.figureThreeCaption": {
       "source": "Figure 3. The composite-transition architecture connects on-chain work with Web 2 services; cross-shard composition remains on the roadmap.",
       "sourceHash": "140529f7a94602a8fa12d407609e86ffd5aa16c07712a5deac4020acdc8154f2",
-      "text": "الشكل 3. تصل معمارية الانتقالات المركبة بين العمل على السلسلة وخدمات Web 2؛ أما التركيب عبر الشظايا فلا يزال ضمن خارطة الطريق.",
+      "text": "الشكل 3. تصل معمارية الانتقالات المركبة بين العمل على السلسلة وخدمات Web 2؛ أما التركيب عبر الشاردات فلا يزال ضمن خارطة الطريق.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.article.figureTwoCaption": {
       "source": "Figure 2. ALUX supports parallel and concurrent state transitions today and models composite transitions as the target architecture.",
@@ -254,10 +254,10 @@
     "aluxVsOthers.article.text": {
       "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable long transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
       "sourceHash": "2dc695662013bc9439570e039789d6cc3be5a780e9c7fb8382adb2f2df39d1ec",
-      "text": "شبكات البلوكشين هي في جوهرها آلات لانتقال الحالة. توسّع ALUX النموذج من استدعاءات قصيرة ومعزولة للآلة الافتراضية إلى المعاملات طويلة الأمد القابلة لإعادة التشغيل: تنفيذ عبر الكتل وعمليات إدخال وإخراج قابلة للتحقق مع Web 2 اليوم، فيما يندرج التركيب بين بيئات التشغيل وعبر الشظايا ضمن المعمارية الأوسع.",
+      "text": "شبكات البلوكشين هي في جوهرها آلات لانتقال الحالة. توسّع ALUX النموذج من استدعاءات قصيرة ومعزولة للآلة الافتراضية إلى المعاملات طويلة الأمد القابلة لإعادة التشغيل: تنفيذ عبر الكتل وعمليات إدخال وإخراج قابلة للتحقق مع Web 2 اليوم، فيما يندرج التركيب بين بيئات التشغيل وعبر الشاردات ضمن المعمارية الأوسع.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:53:26.079Z",
-      "reviewerNotes": "Native final review against the current English source, ALUX knowledge base, and official terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.article.title": {
       "source": "A Distributed Runtime to Unify Web 2 & 3",
@@ -270,10 +270,10 @@
     "aluxVsOthers.article.universalText": {
       "source": "Instead of treating every transaction as a short isolated state update, ALUX models execution as a runtime that can coordinate parallel, concurrent, and composite transitions.",
       "sourceHash": "fcc73dce64eaa8d0eb77de9e3f0f57e111eee4b7e37e2cc1ae276a63daddaad6",
-      "text": "بدلًا من التعامل مع كل معاملة كتحديث حالة قصير ومعزول، يصوغ ALUX التنفيذ كبيئة تشغيل قادرة على تنسيق الانتقالات المتوازية والمتزامنة والمركبة.",
+      "text": "بدلًا من التعامل مع كل معاملة كتحديث حالة قصير ومعزول، تصوغ ALUX التنفيذ كبيئة تشغيل قادرة على تنسيق الانتقالات المتوازية والمتزامنة والمركبة.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.article.universalTitle": {
       "source": "ALUX as a Distributed Runtime for Long Transactions",
@@ -318,10 +318,10 @@
     "aluxVsOthers.composite.text": {
       "source": "TXs can span block heights and coordinate on-chain work with replayable HTTPS effects while preserving isolation and <span class=\"alux-vs-accent\">atomic settlement</span> inside the ALUX transaction boundary. Cross-shard composition remains part of the architecture and roadmap.",
       "sourceHash": "01475bbd3cebbd70498494f7062c2cbdc646f83d5ae57dd5008103fe1ade76ee",
-      "text": "يمكن للمعاملات أن تمتد عبر ارتفاعات كتل متعددة وتنسّق العمل على السلسلة مع آثار HTTPS قابلة لإعادة التشغيل، مع الحفاظ على العزل و<span class=\"alux-vs-accent\">التسوية الذرية</span> داخل نطاق المعاملة في ALUX. ويظل التركيب عبر الشظايا جزءًا من المعمارية وخارطة الطريق.",
+      "text": "يمكن للمعاملات أن تمتد عبر ارتفاعات كتل متعددة وتنسّق العمل على السلسلة مع آثار HTTPS قابلة لإعادة التشغيل، مع الحفاظ على العزل و<span class=\"alux-vs-accent\">التسوية الذرية</span> داخل نطاق المعاملة في ALUX. ويظل التركيب عبر الشاردات جزءًا من المعمارية وخارطة الطريق.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.diagrams.composite.acidGuarantee": {
       "source": "Target ACID boundary",
@@ -342,10 +342,10 @@
     "aluxVsOthers.diagrams.composite.crossShardTx": {
       "source": "Cross-shard TX",
       "sourceHash": "63e778c06c61c8a3cd48ec5292ce48742b21679693bffd093522ec1225b81e2b",
-      "text": "معاملة عابرة للشظايا",
+      "text": "معاملة عابرة للشاردات",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.diagrams.composite.httpGet": {
       "source": "HTTP GET",
@@ -374,18 +374,18 @@
     "aluxVsOthers.diagrams.composite.shardOne": {
       "source": "Shard 1",
       "sourceHash": "6cf7966f1f802a9ba63f14cbd0bd44b82ec6b4dfa2e3341b019353100a759309",
-      "text": "الشظية 1",
+      "text": "الشاردة 1",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.diagrams.composite.shardTwo": {
       "source": "Shard 2",
       "sourceHash": "ac783f24c05662fa35a9e055bf5208468b20610e4de673c9aa9d939e7bae59c4",
-      "text": "الشظية 2",
+      "text": "الشاردة 2",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.diagrams.composite.txA": {
       "source": "TX 2.a",
@@ -574,10 +574,10 @@
     "aluxVsOthers.diagrams.types.items.2.text": {
       "source": "One workflow can coordinate several execution contexts or external systems; cross-shard composition is planned.",
       "sourceHash": "344f43c92cedf69f8b04239c77a817200d4f85f09b9677f5995a012ddbc0f8e1",
-      "text": "يمكن لمسار عمل واحد تنسيق عدة سياقات تنفيذ أو أنظمة خارجية؛ أما التركيب عبر الشظايا فلا يزال مخططًا له.",
+      "text": "يمكن لمسار عمل واحد تنسيق عدة سياقات تنفيذ أو أنظمة خارجية؛ أما التركيب عبر الشاردات فلا يزال مخططًا له.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.diagrams.types.items.2.title": {
       "source": "Composite transition",
@@ -702,10 +702,10 @@
     "aluxVsOthers.what.eyebrow": {
       "source": "What is ALUX?",
       "sourceHash": "a59d66a7d2ef32bee56acda0c91e0a8010330ed0928c4c5b8b4e09d30337f1a3",
-      "text": "ما هو ALUX؟",
+      "text": "ما هي ALUX؟",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "aluxVsOthers.what.items.0.0": {
       "source": "Not a faster database",
@@ -1632,10 +1632,10 @@
     "glvm.continuity.notes.3.text": {
       "source": "Cross-shard atomic execution and composition with independent external systems define the next expansion of the model.",
       "sourceHash": "ba181665400ce05f1a11bfde5085efa86f48a324ce63bd8a9accac9368bc5d81",
-      "text": "يمثّل التنفيذ الذري عبر الشظايا، والتركيب مع أنظمة خارجية مستقلة، المرحلة التالية في توسيع النموذج.",
+      "text": "يمثّل التنفيذ الذري عبر الشاردات، والتركيب مع أنظمة خارجية مستقلة، المرحلة التالية في توسيع النموذج.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-26T11:48:41.792Z",
-      "reviewerNotes": "AI-assisted native Arabic review for official-site copy, terminology, and RTL."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "glvm.continuity.steps.0.label": {
       "source": "Start",
@@ -2976,10 +2976,10 @@
     "glvm.status.groups.2.items.0": {
       "source": "Cross-shard horizontal atomicity",
       "sourceHash": "5f76ed30ca6d400cd2c706d803cea143d9da47e56bc4a900af02e713be89ba04",
-      "text": "الذرّية الأفقية عبر الشظايا",
+      "text": "الذرّية الأفقية عبر الشاردات",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-26T08:35:06.203Z",
-      "reviewerNotes": "native and precise"
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "glvm.status.groups.2.items.1": {
       "source": "WASM guest VM",
@@ -3032,10 +3032,10 @@
     "glvm.status.text": {
       "source": "GLVM grows outward from ALUX’s concurrent chain runtime. Private cloud is the next integration surface; client-device and cross-shard execution remain on the roadmap. The map below separates the core runtime, the surfaces now being extended, and the next architectural horizon.",
       "sourceHash": "af831bcaa9e833f017c4d9d06ed1ebf1e6c669fe8e7482a0eec4b74803a192de",
-      "text": "تنمو ⁦GLVM⁩ انطلاقًا من بيئة تشغيل ⁦ALUX⁩ المتزامنة للسلسلة. وتمثّل السحابة الخاصة واجهة التكامل التالية؛ أما التنفيذ على أجهزة العملاء وعبر الشظايا فيظل ضمن خارطة الطريق. وتفصل الخريطة أدناه بين نواة التشغيل، والبيئات التي يجري توسيعها الآن، والأفق المعماري التالي.",
+      "text": "تنمو ⁦GLVM⁩ انطلاقًا من بيئة تشغيل ⁦ALUX⁩ المتزامنة للسلسلة. وتمثّل السحابة الخاصة واجهة التكامل التالية؛ أما التنفيذ على أجهزة العملاء وعبر الشاردات فيظل ضمن خارطة الطريق. وتفصل الخريطة أدناه بين نواة التشغيل، والبيئات التي يجري توسيعها الآن، والأفق المعماري التالي.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-26T12:42:17.608Z",
-      "reviewerNotes": "AI-assisted native Arabic review for official-site copy, terminology, and RTL."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "glvm.status.title": {
       "source": "The core runtime is taking shape as GLVM expands across environments",
@@ -5150,10 +5150,10 @@
     "home.sections.6.items.1.1": {
       "source": "A contract starts three parallel processes through configured external-I/O adapters to read BTC prices from Binance, Coinbase, and Kraken. A fourth process waits for all three, joins their results, normalizes the quotes, computes the median, and then continues. ALUX makes the execution reproducible; the selected endpoints still determine source truth.",
       "sourceHash": "33580b07be3aa7bc77b0df6c6bcb5c0f51ef672b05829f255741066f691f57ab",
-      "text": "يبدأ العقد ثلاث عمليات متوازية عبر مهايئات إدخال/إخراج خارجية مهيّأة لقراءة أسعار BTC من Binance وCoinbase وKraken. وتنتظر عملية رابعة اكتمال العمليات الثلاث، ثم تضمّ نتائجها وتوحّد صيغ الأسعار وتحسب الوسيط قبل متابعة التنفيذ. يجعل ALUX التنفيذ قابلًا لإعادة الإنتاج، بينما تظل نقاط النهاية المختارة هي مصدر الحقيقة.",
+      "text": "يبدأ العقد ثلاث عمليات متوازية عبر مهايئات إدخال/إخراج خارجية مهيّأة لقراءة أسعار BTC من Binance وCoinbase وKraken. وتنتظر عملية رابعة اكتمال العمليات الثلاث، ثم تضمّ نتائجها وتوحّد صيغ الأسعار وتحسب الوسيط قبل متابعة التنفيذ. تجعل ALUX التنفيذ قابلًا لإعادة الإنتاج، بينما تظل نقاط النهاية المختارة هي مصدر الحقيقة.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-11T14:49:11.059Z",
-      "reviewerNotes": "Reviewed for Frank's homepage revision, technical maturity, and responsive multilingual typography."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.6.items.2.0": {
       "source": "Cross-Shard Atomic Execution",
@@ -5230,10 +5230,10 @@
     "home.sections.9.items.0.1": {
       "source": "No. Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
       "sourceHash": "11adb65fa335cf45d8242c52f7bb560d93a05f7a0f4d63dd3d3386b667980ae3",
-      "text": "لا. تسرّع شبكات L1 الأسرع التجريد نفسه: تحديثات حالة أحادية الخطوة تحدث داخل كتلة واحدة. أما ALUX فهي بيئة تشغيل متزامنة ولا مركزية للمعاملات طويلة الأمد (Long Transactions)، التي يمكنها الانتظار والاستئناف وجمع النتائج من قنوات متعددة أو اختيار القناة التي تصبح جاهزة أولًا؛ ولم تعد تحديثات حالتها مقيّدة بحدود كتلة واحدة. ومن خلال معمارية GLVM لديها—أي تجريد الآلة الافتراضية—صُممت المعاملة المنطقية نفسها لتمتد إلى ما بعد حدود الكتل، وصولًا إلى حدود الشظايا والأنظمة.",
+      "text": "لا. تسرّع شبكات L1 الأسرع التجريد نفسه: تحديثات حالة أحادية الخطوة تحدث داخل كتلة واحدة. أما ALUX فهي بيئة تشغيل متزامنة ولا مركزية للمعاملات طويلة الأمد (Long Transactions)، التي يمكنها الانتظار والاستئناف وجمع النتائج من قنوات متعددة أو اختيار القناة التي تصبح جاهزة أولًا؛ ولم تعد تحديثات حالتها مقيّدة بحدود كتلة واحدة. ومن خلال معمارية GLVM لديها—أي تجريد الآلة الافتراضية—صُممت المعاملة المنطقية نفسها لتمتد إلى ما بعد حدود الكتل، وصولًا إلى حدود الشاردات والأنظمة.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-16T02:53:05.677Z",
-      "reviewerNotes": "Reviewed against the current English homepage source."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.9.items.1.0": {
       "source": "What becomes possible on ALUX that ordinary smart contracts cannot do?",
@@ -5254,18 +5254,18 @@
     "home.sections.9.items.2.0": {
       "source": "Why is ALUX built for AI agents?",
       "sourceHash": "54aca62bf2bd1f27b7631051f3d6c441ed4220ef9b47066edf1391d22a58b6c4",
-      "text": "لماذا يناسب ALUX وكلاء الذكاء الاصطناعي؟",
+      "text": "لماذا تناسب ALUX وكلاء الذكاء الاصطناعي؟",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.9.items.2.1": {
       "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution.",
       "sourceHash": "df333f66345d61258048f65cb633e52a05c3b00d8e55af7e07e078de81515eb5",
-      "text": "الوكيل العامل على السلسلة هو بطبيعته معاملة طويلة الأمد (Long Transaction). يستغرق استدعاء نموذج لغوي كبير (LLM) أو أداة وقتًا، كما يستغرق انتظار ردّ بشري وقتًا أيضًا. لذلك لا يمكن اختزال مسار العمل في استدعاء فوري ضمن كتلة واحدة. يتيح ALUX له الاحتفاظ بسياق التنفيذ، والتعليق، والاستئناف عند وصول المدخلات، وتنسيق وكلاء متزامنين، والإتمام عبر تنفيذ قابل لإعادة التشغيل.",
+      "text": "الوكيل العامل على السلسلة هو بطبيعته معاملة طويلة الأمد (Long Transaction). يستغرق استدعاء نموذج لغوي كبير (LLM) أو أداة وقتًا، كما يستغرق انتظار ردّ بشري وقتًا أيضًا. لذلك لا يمكن اختزال مسار العمل في استدعاء فوري ضمن كتلة واحدة. تتيح ALUX له الاحتفاظ بسياق التنفيذ، والتعليق، والاستئناف عند وصول المدخلات، وتنسيق وكلاء متزامنين، والإتمام عبر تنفيذ قابل لإعادة التشغيل.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-11T08:47:31.738Z",
-      "reviewerNotes": "Human-reviewed Arabic copy aligned with the current English homepage source and ALUX maturity boundaries."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.9.items.3.0": {
       "source": "What is Object Capability (OCAP)?",
@@ -5374,18 +5374,18 @@
     "homeHeroActions.0.label": {
       "source": "Read the Thesis →",
       "sourceHash": "aa4a09cc0d0e69234050a493ac853401bb6e6c6b65f5ab98781a8e76f969794b",
-      "text": "اقرأ الأطروحة →",
+      "text": "اقرأ الأطروحة ←",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "homeHeroActions.1.label": {
       "source": "Start Building →",
       "sourceHash": "e88690d30b33fd4aed6caaacd7006f8997e03dd79595e71dddd0dfb23ed9b9ee",
-      "text": "ابدأ التطوير →",
+      "text": "ابدأ التطوير ←",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "inlineUiLabels.after": {
       "source": "After",
@@ -5782,10 +5782,10 @@
     "parallelConcurrentComposable.factLabels.how": {
       "source": "How ALUX does it",
       "sourceHash": "99ab3ad187ae95c61cf179c66168c323faa6a9828531240e1247d00cf77ffe9e",
-      "text": "كيف يفعله ALUX",
+      "text": "كيف تفعله ALUX",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T16:18:23.2662592Z",
-      "reviewerNotes": "Full native Arabic review against current English source; terminology, implementation-status, HTML-tag, and RTL checks completed."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "parallelConcurrentComposable.factLabels.what": {
       "source": "What it means",

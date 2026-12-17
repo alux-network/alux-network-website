@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { translatedLocales } from './locales.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const shareVersions = JSON.parse(await fs.readFile(path.join(rootDir, "scripts/share-card-versions.json"), "utf8"));
 const activePages = [
   "index.html",
   "for-ai-agents.html",
@@ -88,7 +89,7 @@ for (const page of allPages) {
     const lang = page.includes('/') ? page.split('/')[0] : 'en';
     const slug = path.basename(page,'.html').replace(/^index$/,'home');
     const relative = `assets/social/pages/${lang}/${slug}.jpg`;
-    const image = `https://www.alux.network/${relative}?v=${slug === 'home' ? '20261113' : '20261103'}`;
+    const image = `https://www.alux.network/${relative}?v=${shareVersions.cards[`${lang}/${slug}`] || (slug === 'home' ? shareVersions.home : shareVersions.default)}`;
     for(const key of ['og:image','og:image:secure_url','twitter:image']) {
       if(meta(key)!==image) errors.push(`${page}: incorrect ${key} language/page mapping`);
     }

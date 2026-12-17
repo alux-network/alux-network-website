@@ -9166,10 +9166,10 @@
     "vs.sections.3.closing": {
       "source": "Together, they keep continuity, coordination, and authority inside the runtime instead of rebuilding them in application code.",
       "sourceHash": "96c31a1d76d36e55256da1b3dca3c5aade3cd782dc364ae67cf09d9206fbf753",
-      "text": "Вместе они сохраняют непрерывность, координацию и полномочия внутри среды выполнения, избавляя от их повторной реализации в коде приложения.",
+      "text": "Вместе они сохраняют непрерывность, координацию и полномочия внутри среды выполнения, избавляя разработчиков от необходимости реализовывать всё это заново в коде приложения.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:11:15.314Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "vs.sections.3.features.0.flow.0": {
       "source": "Block N",

@@ -886,10 +886,10 @@
     "community.hero.text": {
       "source": "Find ALUX official channels and connect with the community.",
       "sourceHash": "94e53796d016ea45063450fe85af522b167918dfc688ac7aab8a66f4d608218c",
-      "text": "Entdecke die offiziellen Kanäle von ALUX und vernetze dich mit der Community.",
+      "text": "Entdecken Sie die offiziellen Kanäle von ALUX und vernetzen Sie sich mit der Community.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-12-12T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "community.hero.title": {
       "source": "Community",
@@ -902,10 +902,10 @@
     "community.metaDescription": {
       "source": "Find ALUX official channels and connect with the community.",
       "sourceHash": "94e53796d016ea45063450fe85af522b167918dfc688ac7aab8a66f4d608218c",
-      "text": "Entdecke die offiziellen Kanäle von ALUX und vernetze dich mit der Community.",
+      "text": "Entdecken Sie die offiziellen Kanäle von ALUX und vernetzen Sie sich mit der Community.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-12-12T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "community.metaTitle": {
       "source": "Community | ALUX Network",
@@ -5670,10 +5670,10 @@
     "media.metaDescription": {
       "source": "Find ALUX official media channels.",
       "sourceHash": "7a81fd06c56b8e71e8f86c8d00403cd9a0c9b26c6a790e387a32f9f82ba231b1",
-      "text": "Entdecke die offiziellen Medienkanäle von ALUX.",
+      "text": "Entdecken Sie die offiziellen Medienkanäle von ALUX.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-12-12T00:00:00Z",
-      "reviewerNotes": "Reviewed localized media navigation and metadata."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "media.metaTitle": {
       "source": "Media | ALUX Network",
