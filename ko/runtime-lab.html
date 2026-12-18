@@ -76,8 +76,8 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
   <meta name="description" content="ALUX의 현재 병렬 실행과 메시지 기반 동시성, 그리고 시스템 경계를 넘는 원자적 조합의 목표 모델을 시각적으로 살펴보세요.">
 <link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
-<link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
-<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-layout-pass">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261218-layout-pass">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALUX Network">
@@ -108,7 +108,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/ko" data-nav="home">홈</a>
         <a href="/ko/for-ai-agents" data-nav="vs">AI 에이전트용</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+          <button class="nav-dropdown-trigger active-link" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
             <span data-nav="learn">알아보기</span><span class="nav-caret" aria-hidden="true"></span>
           </button>
           <div class="nav-dropdown-menu" id="learn-menu">
@@ -121,6 +121,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/ko/team" data-nav="team">팀</a>
         <a href="/ko/roadmap" data-nav="roadmap">로드맵</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">더보기</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">블록 탐색기</a><a href="/ko/community" data-nav="community">커뮤니티</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">블로그</a><a href="/ko/media" data-nav="media">미디어</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">문의하기</a>
       </nav>
       <div class="header-actions">
         <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>언어</span><span class="lang-current" data-lang-current>한국어</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/runtime-lab" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/runtime-lab" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/runtime-lab" hreflang="zh-Hant">繁體中文</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/runtime-lab" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/runtime-lab" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/runtime-lab" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/runtime-lab" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/runtime-lab" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/runtime-lab" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/runtime-lab" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/runtime-lab" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/runtime-lab" hreflang="vi">Tiếng Việt</a></div></div>
@@ -183,7 +184,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">객실 예약과 결제 승인이 서로 다른 시스템에서 도착합니다. 둘 다 준비된 뒤에만 하나의 예약 확인 결과가 원자적 경계를 나옵니다.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>조합</span><strong>객실 예약과 결제가 모두 성공해야 예약이 확정됩니다</strong></figcaption>
-        <div class="pcc-mode-impact"><span>무엇을 가능하게 하나</span><p>목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다.</p><strong>목표 조합 모델은 서로 다른 시스템에 전부 성공하거나 전부 취소되는 하나의 결과를 제공하고, 동시성은 공동 커밋에 이르기까지의 메시지 교환을 담당합니다.</strong></div>
+        <div class="pcc-mode-impact"><span>무엇을 가능하게 하나</span><p>목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다. 결제 서비스 제공업체 같은 외부 시스템에 미친 효과는 롤백되지 않으며, 전부 아니면 전무는 <span class="technical-token">ALUX</span> 상태에만 적용됩니다.</p><strong>목표 조합 모델은 서로 다른 시스템에 전부 성공하거나 전부 취소되는 하나의 결과를 제공하고, 동시성은 공동 커밋에 이르기까지의 메시지 교환을 담당합니다.</strong></div>
       </figure>
     </div>
           <div class="pcc-mode-copy" aria-live="polite">
@@ -215,7 +216,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>무엇을 뜻하나</dt><dd>조합은 단순히 여러 작업을 묶는 것이 아닙니다. 이 예의 목표는 객실 확보와 결제 승인을 함께 커밋하거나 둘 다 커밋하지 않는 것입니다.</dd></div>
           <div><dt><span class="technical-token">ALUX</span>는 어떻게 하나</dt><dd>현재 런타임은 튜플 공간 조율, 범위가 제한된 <span class="technical-token">OCAP</span> 참조, 블록 간 후속 실행, <span class="technical-token">ReplayTrie</span>, <span class="technical-token">Block Merge</span>를 제공합니다. 서로 독립된 외부 시스템을 끝까지 원자적으로 조합하는 기능은 이 기본 요소를 바탕으로 한 설계 목표입니다.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>무엇을 가능하게 하나</dt><dd>목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>무엇을 가능하게 하나</dt><dd>목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다. 결제 서비스 제공업체 같은 외부 시스템에 미친 효과는 롤백되지 않으며, 전부 아니면 전무는 <span class="technical-token">ALUX</span> 상태에만 적용됩니다.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">목표 조합 모델은 서로 다른 시스템에 전부 성공하거나 전부 취소되는 하나의 결과를 제공하고, 동시성은 공동 커밋에 이르기까지의 메시지 교환을 담당합니다.</p>
       </article>
@@ -313,7 +314,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/ko/parallelConcurrentComposable.js?v=b3e6ed72b5e6"></script>
+<script defer src="/i18n/runtime/ko/parallelConcurrentComposable.js?v=bcd5d128d9b8"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

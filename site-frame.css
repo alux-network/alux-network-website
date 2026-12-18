@@ -318,8 +318,13 @@ body[data-page] .header-actions .button.ghost {
 }
 
 @media (max-width: 720px) {
+  /* 29. One 20px side margin on phones (was 12px, with article pages drifting to 39px). */
   body[data-page] .site-shell {
-    width: min(var(--container), calc(100% - 24px)) !important;
+    width: min(var(--container), calc(100% - 42px)) !important;
+  }
+
+  body[data-page="aluxVsOthers"] .alux-vs-article {
+    width: 100% !important;
   }
 
   body[data-page] .site-header {
@@ -765,4 +770,229 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   .devs-code figcaption { padding-inline: 18px; }
   .devs-actions { width: 100%; }
   .devs-btn { flex: 1 1 100%; justify-content: center; }
+}
+
+/* ---- Layout and aesthetics pass (items 19-31) ---- */
+
+/* 19. Runtime Lab: the pale teal eyebrow was 1.6:1 on the light background; reuse the GLVM dark teal. */
+body[data-page="parallelConcurrentComposable"] .eyebrow {
+  color: #216b68 !important;
+}
+
+/* 20. Team: page title plus a tighter gap so the first member appears sooner. */
+body[data-page="team"] .team-page-hero {
+  padding-top: 40px !important;
+  padding-bottom: 0 !important;
+}
+
+body[data-page="team"] .team-page-hero .hero-copy {
+  padding-block: 32px 28px !important;
+}
+
+body[data-page="team"] .team-grid-section {
+  padding-top: 32px !important;
+}
+
+@media (max-width: 720px) {
+  body[data-page="team"] .team-page-hero {
+    padding-top: 20px !important;
+  }
+
+  body[data-page="team"] .team-page-hero .hero-copy {
+    padding-block: 22px 20px !important;
+  }
+
+  body[data-page="team"] .team-page-hero h1 {
+    font-size: clamp(2.4rem, 12vw, 3rem) !important;
+    margin-bottom: 10px !important;
+  }
+
+  body[data-page="team"] .team-grid-section {
+    padding-top: 20px !important;
+  }
+}
+
+/* 21. ALUX VS Others: these diagrams are raster images with small lettering, so on phones they scroll sideways at a legible size. */
+@media (max-width: 720px) {
+  body[data-page="aluxVsOthers"] .alux-vs-native-surface:has(.alux-vs-original-image) {
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  body[data-page="aluxVsOthers"] .alux-vs-original-image {
+    justify-content: flex-start !important;
+    overflow: visible !important;
+    width: max-content !important;
+    max-width: none !important;
+  }
+
+  body[data-page="aluxVsOthers"] .alux-vs-original-image--state img {
+    width: 620px !important;
+    max-width: none !important;
+  }
+
+  body[data-page="aluxVsOthers"] .alux-vs-original-image--types img {
+    width: 820px !important;
+    max-width: none !important;
+  }
+
+  body[data-page="aluxVsOthers"] .alux-vs-original-image--composite img {
+    width: 520px !important;
+    max-width: none !important;
+  }
+}
+
+/* 22. Card titles share one baseline: rows start at the top instead of stretching with the tallest card. */
+body[data-page="vs"] .agent-workflow-detail,
+body[data-page="vs"] .agent-workflow-detail-head,
+body[data-page="vs"] .agent-infra-card,
+body[data-page="vs"] .agent-infra-head {
+  align-content: start !important;
+}
+
+/* 22. Home use-case cards 02-04: fixed demo row so the chip and title start at the same height. */
+@media (min-width: 1000px) {
+  body[data-page="home"] .showcase-card--2,
+  body[data-page="home"] .showcase-card--3,
+  body[data-page="home"] .showcase-card--4 {
+    grid-template-rows: 192px minmax(0, 1fr) !important;
+  }
+}
+
+/* 23. Home background bricks read as soft colour wash, not half-hidden shapes at card edges; FAQ cards no longer show them through. */
+body[data-page="home"] .lego-defs {
+  opacity: 0.2 !important;
+  filter: blur(5px) saturate(0.9) !important;
+}
+
+body[data-page="home"] .faq-item {
+  background: #fffcf7 !important;
+}
+
+/* 24. Current page marker: a restrained amber underline on desktop, a soft tint in the compact menu. Learn counts for GLVM, Runtime Lab and ALUX VS Others; Devs for /developers. */
+@media (min-width: 1181px) {
+  body[data-page] .site-nav > a.active-link,
+  body[data-page] .site-nav > .nav-dropdown > .nav-dropdown-trigger.active-link {
+    color: #3a2c20 !important;
+    box-shadow: inset 0 -2px 0 #be8d61;
+  }
+}
+
+@media (max-width: 1180px) {
+  body[data-page] .site-nav > a.active-link,
+  body[data-page] .site-nav > .nav-dropdown > .nav-dropdown-trigger.active-link {
+    color: #3a2c20 !important;
+    background: rgba(190, 141, 97, 0.16) !important;
+    border-radius: 14px;
+  }
+
+  /* 25. Contact Us inside the compact menu, same target as the desktop button. */
+  body[data-page] .site-nav > .mobile-nav-cta {
+    display: flex !important;
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(76, 76, 74, 0.12);
+    border-radius: 0 !important;
+    color: #6b4f35 !important;
+    font-weight: 700;
+  }
+}
+
+/* 26. Arabic: mirror the home hero (text on the right, art on the left) and use system Arabic type at a slightly larger size. */
+@media (min-width: 961px) {
+  html[dir="rtl"] body[data-page="home"] .hero-home-copy {
+    margin-left: auto;
+    background: linear-gradient(270deg, rgba(255, 249, 241, 0.66) 0%, rgba(255, 249, 241, 0.24) 48%, rgba(255, 249, 241, 0.01) 100%) !important;
+  }
+
+  html[dir="rtl"] body[data-page="home"] .hero-home .lego-skyline {
+    transform: scaleX(-1);
+  }
+}
+
+html:lang(ar) {
+  font-size: 105%;
+}
+
+html:lang(ar) body[data-page] :is(h1, h2, h3, h4, h5, h6, p, li, a, button, span, small, strong, em, summary, label, figcaption, blockquote, dt, dd, td, th, div):not(.technical-token):not(code):not(pre):not(svg *) {
+  font-family: "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif !important;
+}
+
+html:lang(ar) body[data-page] :is(code, pre, .technical-token) {
+  font-family: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace !important;
+}
+
+/* 27. CJK display headings: 1.0 line height pressed two-line titles together. The first decorative stud triplet is hidden here: beside a short CJK title it read as an ellipsis. */
+html:is(:lang(zh), :lang(ja), :lang(ko)) body[data-page] main :is(h1, h2) {
+  line-height: 1.2 !important;
+}
+
+@media (min-width: 961px) {
+  html:is(:lang(zh), :lang(ja), :lang(ko)) body[data-page="home"] .cloud-a {
+    display: none;
+  }
+}
+
+/* 28. FAQ answers: about 70 characters per line instead of 150+. */
+body[data-page] .faq-body {
+  max-width: 70ch;
+}
+
+html:is(:lang(zh), :lang(ja), :lang(ko)) body[data-page] .faq-body {
+  max-width: 40em;
+}
+
+/* 30. Things that looked clickable but are not: the FAQ hint is plain text, and highlighted terms on ALUX VS Others are emphasis rather than link-blue. */
+body[data-page="home"] .faq-hint {
+  min-height: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  color: #53687b !important;
+  font-size: 0.92rem !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  white-space: normal !important;
+}
+
+body[data-page="home"] .faq-hint::after,
+html[dir="rtl"] body[data-page="home"] .faq-hint::after {
+  content: none !important;
+}
+
+body[data-page="aluxVsOthers"] .alux-vs-accent {
+  color: #213245 !important;
+  font-weight: 700 !important;
+  background: linear-gradient(transparent 62%, rgba(190, 141, 97, 0.24) 62%) !important;
+  text-decoration: none !important;
+}
+
+/* 31. Longer French, Ukrainian and Russian labels: keep one row with breathing room between 1181px and 1300px (the compact menu takes over at 1180px). */
+@media (min-width: 1181px) and (max-width: 1300px) {
+  html:is(:lang(fr), :lang(uk), :lang(ru)) body[data-page] .site-nav {
+    gap: 12px !important;
+  }
+
+  html:is(:lang(fr), :lang(uk), :lang(ru)) body[data-page] .header-actions {
+    gap: 8px !important;
+  }
+
+  html:is(:lang(fr), :lang(uk), :lang(ru)) body[data-page] .site-header {
+    padding-inline: 12px !important;
+  }
+
+  html:is(:lang(fr), :lang(uk), :lang(ru)) body[data-page] .header-actions .button {
+    padding-inline: 12px !important;
+  }
+}
+
+/* 31. The rotated caret on the last dropdown poked 2-3px past the nav box in every language; give the desktop nav that much room. */
+@media (min-width: 1181px) {
+  body[data-page] .site-nav {
+    padding-inline: 3px !important;
+  }
 }

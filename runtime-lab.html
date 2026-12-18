@@ -76,8 +76,8 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
   <meta name="description" content="A visual guide to ALUX's current parallel and message-driven execution, plus its target model for atomic composition across system boundaries.">
 <link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
-<link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
-<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-layout-pass">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261218-layout-pass">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALUX Network">
@@ -108,7 +108,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/" data-nav="home">Home</a>
         <a href="/for-ai-agents" data-nav="vs">For AI Agents</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+          <button class="nav-dropdown-trigger active-link" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
             <span data-nav="learn">Learn</span><span class="nav-caret" aria-hidden="true"></span>
           </button>
           <div class="nav-dropdown-menu" id="learn-menu">
@@ -121,6 +121,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/team" data-nav="team">Team</a>
         <a href="/roadmap" data-nav="roadmap">Roadmap</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">More</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorer</a><a href="/community" data-nav="community">Community</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/media" data-nav="media">Media</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">Contact Us</a>
       </nav>
       <div class="header-actions">
         <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>Language</span><span class="lang-current" data-lang-current>English</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/runtime-lab" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/runtime-lab" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/runtime-lab" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/runtime-lab" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/runtime-lab" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/runtime-lab" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/runtime-lab" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/runtime-lab" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/runtime-lab" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/runtime-lab" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/runtime-lab" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/runtime-lab" hreflang="vi">Tiếng Việt</a></div></div>
@@ -135,7 +136,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <p class="eyebrow">Learn / Runtime Lab</p>
           <h1>Runtime Lab</h1>
           <p class="pcc-hero-subtitle">Parallel / Concurrent / Composable</p>
-          <p class="pcc-hero-text">ALUX supports replayable long transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.</p>
+          <p class="pcc-hero-text">ALUX supports replayable Long Transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.</p>
           <div class="pcc-hero-signals" aria-label="Runtime signals"><div class="pcc-signal"><span>Positioning</span><strong>Decentralized concurrent runtime</strong></div><div class="pcc-signal"><span>Execution</span><strong>Run, interact, wait, settle</strong></div><div class="pcc-signal"><span>Boundary</span><strong>Capability-scoped workflows</strong></div></div>
         </div>
         <figure class="pcc-hero-visual">
@@ -165,7 +166,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">Multiple isolated execution rails moving forward at the same time.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>Parallel</span><strong>Four travel searches finish independently</strong></figcaption>
-        <div class="pcc-mode-impact"><span>What it enables</span><p>More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.</p><strong>Parallelism finds several answers at once. It does not make those jobs interact.</strong></div>
+        <div class="pcc-mode-impact"><span>What it enables</span><p>More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.</p><strong>Parallelism finds several answers at once. It does not make those jobs interact.</strong></div>
       </figure>
 
       <figure class="pcc-mode-visual" data-pcc-visual="concurrent" aria-hidden="true">
@@ -174,7 +175,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">Two transactions interact through a tuple-space channel: one waits for a matching message, the other sends it, and the waiting continuation resumes while unrelated work keeps moving.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>Concurrent</span><strong>The booking waits; a hotel agent replies; the next step begins</strong></figcaption>
-        <div class="pcc-mode-impact"><span>What it enables</span><p>A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.</p><strong>Concurrency turns a reply into the next step: the match creates a new continuation instead of merely restarting a stopped lane.</strong></div>
+        <div class="pcc-mode-impact"><span>What it enables</span><p>A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.</p><strong>Concurrency turns a reply into the next step: the match creates a new continuation instead of merely restarting a stopped lane.</strong></div>
       </figure>
 
       <figure class="pcc-mode-visual" data-pcc-visual="composable" aria-hidden="true">
@@ -183,7 +184,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">A room reservation and payment authorization arrive from different systems. Only after both are ready does one booking confirmation leave the atomic boundary.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>Composable</span><strong>The booking confirms only when reservation and payment both succeed</strong></figcaption>
-        <div class="pcc-mode-impact"><span>What it enables</span><p>The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.</p><strong>The target composition model gives different systems one all-or-nothing result; concurrency carries the messages that lead up to that shared commit.</strong></div>
+        <div class="pcc-mode-impact"><span>What it enables</span><p>The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.</p><strong>The target composition model gives different systems one all-or-nothing result; concurrency carries the messages that lead up to that shared commit.</strong></div>
       </figure>
     </div>
           <div class="pcc-mode-copy" aria-live="polite">
@@ -193,7 +194,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>What it means</dt><dd>Parallel execution means independent jobs run at the same time. A travel agent can search flights, rooms, transfers, and insurance without making one search wait behind another.</dd></div>
           <div><dt>How ALUX does it</dt><dd>Parallel execution is native to ALUX's process calculus: transactions share no memory, and any interaction is confined to tuple-space channels. Independent transactions therefore advance in separate TVM lanes, while Block Merge resolves state overlap at commit time.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">Parallelism finds several answers at once. It does not make those jobs interact.</p>
       </article>
@@ -204,7 +205,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>What it means</dt><dd>Concurrency begins when jobs interact. A booking can leave a waiting condition in a channel, and a hotel service can satisfy it later by sending the matching availability message.</dd></div>
           <div><dt>How ALUX does it</dt><dd>The waiting consume is stored as a resource in tuple space. A produce from another transaction matches it, triggering a COMM event that spawns the continuation and moves the Execution Context from Inactive back to Running. If more than one match is possible, ReplayTrie records the chosen COMM for deterministic replay.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">Concurrency turns a reply into the next step: the match creates a new continuation instead of merely restarting a stopped lane.</p>
       </article>
@@ -215,7 +216,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>What it means</dt><dd>Composition is not ordinary bundling. The target in this example is to commit the room hold and payment authorization together, or commit neither one.</dd></div>
           <div><dt>How ALUX does it</dt><dd>The current runtime provides tuple-space coordination, scoped OCAP references, cross-block continuation, ReplayTrie, and Block Merge. End-to-end atomic composition across independent external systems remains a design target built from those primitives.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>What it enables</dt><dd>The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">The target composition model gives different systems one all-or-nothing result; concurrency carries the messages that lead up to that shared commit.</p>
       </article>

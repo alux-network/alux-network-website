@@ -4,12 +4,12 @@
   "updatedAt": "2026-12-11T19:20:03.519Z",
   "entries": {
     "aluxVsOthers.article.closingText": {
-      "source": "In short, ALUX does not force every workflow into a short transaction. It makes long transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
-      "sourceHash": "b6294e9856063ae79639fc4bd92ee21f4da9f8b0af3ec6442be075fecd9e04e4",
+      "source": "In short, ALUX does not force every workflow into a short transaction. It makes Long Transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
+      "sourceHash": "36ff5fb3f3061558f3d168bbbb6f8fec4a087cdd8b99646cea5009a492d52e98",
       "text": "En resumen, ALUX no obliga a que todos los flujos de trabajo se conviertan en transacciones cortas. Hoy permite volver a ejecutar transacciones de larga duración que atraviesan bloques y se conectan con Web 2; la composición entre shards y entre distintos runtimes sigue formando parte de la arquitectura y la hoja de ruta.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.compatibilityTitle": {
       "source": "Composite Transitions and Compatibility",
@@ -28,12 +28,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.figureOneCaption": {
-      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable long transactions.",
-      "sourceHash": "9a89fc1700059ba6436ac52190ff0ac05ce7d280e32a66c588c14db36e57b0aa",
+      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable Long Transactions.",
+      "sourceHash": "8b0fcc6b2c7c7af321fafea4b08ec75c926af75d0d4320ac1c8f9695b393acc0",
       "text": "Figura 1. ALUX amplía el modelo de ejecución de Web3: pasa de actualizaciones breves a transacciones de larga duración que pueden volver a ejecutarse.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.compositeTakeaway": {
       "source": "<strong>Takeaway:</strong> ALUX supports cross-block execution and replayable Web 2 I/O today; cross-shard composition remains planned.",
@@ -44,12 +44,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.figures.stateTakeaway": {
-      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable long transactions.",
-      "sourceHash": "dba6361d031f3ebfc1f8def591ba95d6317754f385654e11a05d1110bcd1d628",
+      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable Long Transactions.",
+      "sourceHash": "1f469608f23da5be87be7fea31aed689b7b128ffb4c742924f2787f91aa1bc41",
       "text": "<strong>Idea clave:</strong> muchas cadenas se centran en actualizaciones breves del estado; ALUX añade transacciones de larga duración que pueden volver a ejecutarse.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.typesTakeaway": {
       "source": "<strong>Takeaway:</strong> parallelism advances independent work, concurrency enables wait and resume, and composition defines how related effects should settle together.",
@@ -196,12 +196,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.summary.1.1": {
-      "source": "Replayable long transactions",
-      "sourceHash": "96b05aa1db7bf153b37ec26d663e3ab18ff8074016c4c2ddfad20af8565e03e2",
+      "source": "Replayable Long Transactions",
+      "sourceHash": "89477cd5774efca497fc469477c50c52ee58c40ba4ec5bb331c45a3af9987e22",
       "text": "Transacciones de larga duración que pueden volver a ejecutarse",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summary.2.0": {
       "source": "Execution",
@@ -228,12 +228,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.summary.3.1": {
-      "source": "ACID-style semantics for long transactions",
-      "sourceHash": "eef3226c4b2b14175b768591541ba21061733b4ed3879d0096771880b3dc39f2",
+      "source": "ACID-style semantics for Long Transactions",
+      "sourceHash": "727f27bb3492f2f2bee5345063316229682b438cf1b96eeb7461d7efd54e3b33",
       "text": "Semántica de tipo ACID para transacciones de larga duración",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summaryAria": {
       "source": "Article summary",
@@ -252,12 +252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.text": {
-      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable long transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
-      "sourceHash": "2dc695662013bc9439570e039789d6cc3be5a780e9c7fb8382adb2f2df39d1ec",
+      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable Long Transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
+      "sourceHash": "b79ed2fec0c480d9ac483fe9776e9da5c5d3a0fd75c72e248d65aa98aadd702a",
       "text": "Las blockchains son, en esencia, máquinas de transición de estado. ALUX amplía el modelo: pasa de llamadas breves y aisladas a la VM a transacciones de larga duración que pueden volver a ejecutarse. Hoy ofrece ejecución entre bloques y operaciones de E/S verificables de Web 2; la composición entre runtimes y shards forma parte de la arquitectura más amplia.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.title": {
       "source": "A Distributed Runtime to Unify Web 2 & 3",
@@ -476,12 +476,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.diagrams.state.supportedLabel": {
-      "source": "long-transaction model",
-      "sourceHash": "2ef60ffc564c23877fdeae5e07c3fd6eac65dcc79f7baebd70d448a3c6ccafe0",
+      "source": "Long Transaction model",
+      "sourceHash": "5e6bbe817b8a9fbd78d9038c0220a1f3545229583cfed74e10187b9c99252bef",
       "text": "Modelo de transacciones de larga duración",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.diagrams.state.unsupportedLabel": {
       "source": "short, bounded transitions",
@@ -636,12 +636,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.metaDescription": {
-      "source": "How ALUX extends short VM calls into replayable long transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
-      "sourceHash": "22b072a8d6cdab3d91f092b81a43b5879eba6d3779e06ca540b57c3e8275d3d5",
+      "source": "How ALUX extends short VM calls into replayable Long Transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
+      "sourceHash": "e552bca41d7bdf33531a203aebc3f22ac4e1c583e19e898e7df0f77700501489",
       "text": "Cómo ALUX amplía las llamadas breves a la VM para convertirlas en transacciones de larga duración reproducibles; ofrece compatibilidad con EVM hoy y prevé una composición más amplia entre runtimes en la hoja de ruta.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.metaTitle": {
       "source": "ALUX VS Others | ALUX Network",
@@ -3252,12 +3252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.hero.text": {
-      "source": "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it.",
-      "sourceHash": "52262ea8a3e006a4d7c6f3c00dabf38502dd62a82b132244b3d6354c93d57c1c",
-      "text": "Imagina una máquina virtual lógica que se ejecuta en todas partes —en cadenas públicas, clústeres privados y entornos cliente como teléfonos y navegadores— y abstrae el estado, los hilos, la replicación y el consenso subyacentes. Los desarrolladores escriben un único programa concurrente; dónde se ejecuta pasa a ser una opción de configuración, no una limitación arquitectónica. Sus componentes siguen confirmándose juntos como un único resultado atómico. Eso es la abstracción de máquinas virtuales, y ALUX la está construyendo.",
+      "source": "Imagine one logical virtual machine that runs everywhere: on public blockchains, private clusters, phones and browsers. You write one concurrent program, and its parts commit together as one atomic result.",
+      "sourceHash": "110d2894de007d8e7a3a6ee4c8a125776fa4bfb77660eae418a93019ae4f11ea",
+      "text": "Imagina una máquina virtual lógica que se ejecuta en todas partes: en cadenas públicas, clústeres privados, teléfonos y navegadores. Escribes un único programa concurrente y sus componentes se confirman juntos como un único resultado atómico.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.hero.title": {
       "source": "Building the global VM",
@@ -4556,12 +4556,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.2.combinations.3.technical": {
-      "source": "BlockGit DAG finality and block merge select a coherent result while long transactions remain replayable and verifiable.",
-      "sourceHash": "61550c5093ad930b88f7f6443650c0e0a2db11084ab9e9fa6c77664eda7f6ae1",
+      "source": "BlockGit DAG finality and block merge select a coherent result while Long Transactions remain replayable and verifiable.",
+      "sourceHash": "108bfec290f7d43b82752d906ad485c6caddc257f05f4938d272b952746da6c3",
       "text": "La finalidad del DAG de BlockGit y Block Merge seleccionan un resultado coherente mientras las transacciones de larga duración siguen siendo reproducibles y verificables.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.2.combinations.3.title": {
       "source": "More work, bounded conflicts",
@@ -5324,12 +5324,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.6.items.0.1": {
-      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, even when the workflow runs for about 30 minutes. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
-      "sourceHash": "755f159b851633ea58ab36b0e302056d3fda460086aa70c69341ce85ba15a2b0",
-      "text": "Un flujo de trabajo inicia varios agentes en paralelo. Algunos llaman a la API de Claude, mientras otros pasos esperan la intervención del usuario. El agente principal continúa solo cuando terminan todas las ramas, aunque el flujo dure unos 30 minutos. Claude y la intervención del usuario se conectan en la capa de aplicación; ALUX proporciona operaciones duraderas de fork, wait y join, transferencia de capacidades y ejecución reproducible.",
+      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, however long the workflow runs. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
+      "sourceHash": "442fcd2107e6f44f7b630846ec8991f54498d729b83715072ccc1fe4dbea7aa6",
+      "text": "Un flujo de trabajo inicia varios agentes en paralelo. Algunos llaman a la API de Claude, mientras otros pasos esperan la intervención del usuario. El agente principal continúa solo cuando terminan todas las ramas, sin importar cuánto dure el flujo. Claude y la intervención del usuario se conectan en la capa de aplicación; ALUX proporciona operaciones duraderas de fork, wait y join, transferencia de capacidades y ejecución reproducible.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.6.items.1.0": {
       "source": "BTC Price Aggregation from Three Exchanges",
@@ -5412,20 +5412,20 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.0.0": {
-      "source": "Is ALUX just another faster L1?",
-      "sourceHash": "799f9ee5cdbb27ed66466bd6b2a870cb3ab16fcbff06e86eb658f43ef0ba9b93",
-      "text": "¿ALUX es solo otra L1 más rápida?",
+      "source": "How is ALUX different from a faster L1?",
+      "sourceHash": "12af58320e77ef086dc903b1049c21ec2149287572df07423fa934e349eac580",
+      "text": "¿En qué se diferencia ALUX de una L1 más rápida?",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.0.1": {
-      "source": "No. Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
-      "sourceHash": "11adb65fa335cf45d8242c52f7bb560d93a05f7a0f4d63dd3d3386b667980ae3",
-      "text": "No. Las L1 más rápidas aceleran la misma abstracción: actualizaciones de estado de una sola ejecución dentro de un bloque. ALUX es un runtime concurrente descentralizado para transacciones de larga duración que pueden esperar, reanudarse, unirse a través de varios canales o seleccionar el canal que esté listo primero; sus actualizaciones de estado ya no están limitadas por los límites de bloque. Mediante su arquitectura GLVM —abstracción de máquinas virtuales—, la misma transacción lógica está diseñada para extenderse más allá de los límites de bloque, hacia los límites entre shards y sistemas.",
+      "source": "Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
+      "sourceHash": "b013b31a100009fa3042783c70cc9623c5e801a11055c2c12db3ed21a4b1ea5c",
+      "text": "Las L1 más rápidas aceleran la misma abstracción: actualizaciones de estado de una sola ejecución dentro de un bloque. ALUX es un runtime concurrente descentralizado para transacciones de larga duración que pueden esperar, reanudarse, unirse a través de varios canales o seleccionar el canal que esté listo primero; sus actualizaciones de estado ya no están limitadas por los límites de bloque. Mediante su arquitectura GLVM —abstracción de máquinas virtuales—, la misma transacción lógica está diseñada para extenderse más allá de los límites de bloque, hacia los límites entre shards y sistemas.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.1.0": {
       "source": "What becomes possible on ALUX that ordinary smart contracts cannot do?",
@@ -5436,12 +5436,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.1.1": {
-      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for long-running jobs. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
-      "sourceHash": "d413c6111b1227eb5d9b78ea95f26f8dd09a3ce70967550fbd2a13c0d8b1f0e7",
-      "text": "ALUX amplía el modelo de los contratos inteligentes con un motor descentralizado de ejecución duradera para tareas de larga duración. Un flujo de trabajo puede ejecutar procesos concurrentes, suspenderse entre bloques, esperar herramientas externas o personas, reanudarse y unir resultados sin exponer estados a medio completar. Los canales externos mediados por el runtime pueden interactuar con servicios off-chain compatibles sin coordinar por separado oráculos y relayers. La arquitectura está diseñada para extender horizontalmente el mismo modelo atómico, de modo que los efectos entre shards se confirmen o aborten juntos; la ejecución entre shards sigue en la hoja de ruta.",
+      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for Long Transactions. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
+      "sourceHash": "9bf848756a69cf2774b7722ef61e4d8a9119d2a1fe7b978e5cb7934e056e9592",
+      "text": "ALUX amplía el modelo de los contratos inteligentes con un motor descentralizado de ejecución duradera para transacciones de larga duración. Un flujo de trabajo puede ejecutar procesos concurrentes, suspenderse entre bloques, esperar herramientas externas o personas, reanudarse y unir resultados sin exponer estados a medio completar. Los canales externos mediados por el runtime pueden interactuar con servicios off-chain compatibles sin coordinar por separado oráculos y relayers. La arquitectura está diseñada para extender horizontalmente el mismo modelo atómico, de modo que los efectos entre shards se confirmen o aborten juntos; la ejecución entre shards sigue en la hoja de ruta.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.2.0": {
       "source": "Why is ALUX built for AI agents?",
@@ -5452,12 +5452,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.2.1": {
-      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution.",
-      "sourceHash": "df333f66345d61258048f65cb633e52a05c3b00d8e55af7e07e078de81515eb5",
-      "text": "Un agente on-chain es, por naturaleza, una transacción de larga duración. Llamar a un LLM o a una herramienta lleva tiempo; esperar la respuesta de una persona también. No se puede obligar al flujo a ejecutarse como una llamada instantánea de un solo bloque. ALUX le permite conservar el contexto de ejecución, suspenderse, reanudarse cuando llegan datos, coordinar agentes concurrentes y finalizar mediante una ejecución reproducible.",
+      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "60e7a5967a8f4420d574ed99fe25b26da91d6232bad31f47565b092d0bf78dd6",
+      "text": "Un agente on-chain es, por naturaleza, una transacción de larga duración. Llamar a un LLM o a una herramienta lleva tiempo; esperar la respuesta de una persona también. No se puede obligar al flujo a ejecutarse como una llamada instantánea de un solo bloque. ALUX le permite conservar el contexto de ejecución, suspenderse, reanudarse cuando llegan datos, coordinar agentes concurrentes y finalizar mediante una ejecución reproducible. Los programas en ALUX se escriben en Tolang, un lenguaje de programación nativo para agentes: diseñado para los flujos de trabajo de larga duración que ejecutan los agentes de IA y muy adecuado para que lo escriban los propios agentes.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.3.0": {
       "source": "What is Object Capability (OCAP)?",
@@ -5500,12 +5500,12 @@
       "reviewerNotes": "Full English-source comparison and independent AI adjudication; bounded semantic/grammar correction. No human-native review claimed."
     },
     "home.sections.9.items.5.1": {
-      "source": "TVM runs EVM bytecode inside isolated sandboxes, so most EVM contracts can be migrated to ALUX with minimal changes. ALUX also presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
-      "sourceHash": "49ae7c5406ea4b32ea374ef2354de314b26f4ec2a9857ee052e1c3560c2b0a99",
-      "text": "TVM ejecuta bytecode EVM dentro de sandboxes aislados, por lo que la mayoría de los contratos EVM pueden migrarse a ALUX con cambios mínimos. ALUX también ofrece una vista compatible con Ethereum mediante un conjunto de métodos JSON-RPC eth_* de uso común.",
+      "source": "TVM runs EVM bytecode inside isolated sandboxes, and ALUX presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
+      "sourceHash": "de39c7a7ede8946b787e8b3314876d9786a1c772ae4015be4c8e95a3d971518c",
+      "text": "TVM ejecuta bytecode EVM dentro de sandboxes aislados, y ALUX ofrece una vista compatible con Ethereum mediante un conjunto de métodos JSON-RPC eth_* de uso común.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.6.0": {
       "source": "Some other chains also claim to support cross-block transactions. How is ALUX different?",
@@ -5516,12 +5516,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.6.1": {
-      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. Some asynchronous chains, including ICP and Rialo, lean on this model. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is true ACID atomicity across block heights.",
-      "sourceHash": "0b903c35ac399aec4fcbbaef8979f7d72f530e7b6bce101ffb21e39da45b9e96",
-      "text": "<strong>La clave es la atomicidad.</strong><br><br><strong>Compensación / Saga:</strong> <code>commit → commit → ✗ fallo → ejecutar deshacer compensatorio</code><br>Cada paso se confirma localmente, los estados intermedios son visibles, la compensación también puede fallar y los efectos externos no siempre se pueden revertir. Esto es consistencia eventual. Algunas cadenas asíncronas, incluidas ICP y Rialo, se basan en este modelo. Es más fácil de implementar, pero no sirve para aplicaciones que requieren garantías ACID más sólidas.<br><br><strong>ALUX todo o nada:</strong> <code>stage → stage → ✗ fallo → descartar todo</code><br>Nada se confirma hasta que se confirma la transacción completa. Si se aborta, se descartan los efectos no confirmados y ningún estado parcial llega a ser observable. Eso es verdadera atomicidad ACID entre alturas de bloque.",
+      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is atomicity across block heights.",
+      "sourceHash": "69a6fec63973c69e4baa77570d30053b68fb8e2515816d68dd0d3d121f46c3f6",
+      "text": "<strong>La clave es la atomicidad.</strong><br><br><strong>Compensación / Saga:</strong> <code>commit → commit → ✗ fallo → ejecutar deshacer compensatorio</code><br>Cada paso se confirma localmente, los estados intermedios son visibles, la compensación también puede fallar y los efectos externos no siempre se pueden revertir. Esto es consistencia eventual. Es más fácil de implementar, pero no sirve para aplicaciones que requieren garantías ACID más sólidas.<br><br><strong>ALUX todo o nada:</strong> <code>stage → stage → ✗ fallo → descartar todo</code><br>Nada se confirma hasta que se confirma la transacción completa. Si se aborta, se descartan los efectos no confirmados y ningún estado parcial llega a ser observable. Eso es atomicidad entre alturas de bloque.",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.7.0": {
       "source": "Why is OCAP a stronger and composable security model?",
@@ -6252,12 +6252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.hero.text": {
-      "source": "ALUX supports replayable long transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
-      "sourceHash": "05ee6e0f15d90c62d887620f8feb0cd27431a2e680e4618b34082998d2dc27a6",
+      "source": "ALUX supports replayable Long Transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
+      "sourceHash": "1e76a8cf387b873c50164546206f040730c3e4618cfc4245e96f6919770aae68",
       "text": "ALUX admite transacciones de larga duración reproducibles: las tareas independientes se ejecutan a la vez y las transacciones se coordinan mediante mensajes. El escenario de reserva ilustra el modelo objetivo para liquidar efectos relacionados entre sistemas en un único resultado atómico.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.hero.title": {
       "source": "Runtime Lab",
@@ -6716,12 +6716,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.0.enables": {
-      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.",
-      "sourceHash": "2c87ad99cf37878498062d1242a2bb00dec93c110a9df48deba261d1cd963b6d",
+      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.",
+      "sourceHash": "1eefe36f53511d184e60129be59a487b5f8dd5037375adc017ba6e43f0bca175",
       "text": "Se completa más trabajo independiente en el mismo tiempo. Pero el paralelismo por sí solo no permite que esos trabajos intercambien mensajes ni que una transacción de larga duración espere y continúe.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.0.how": {
       "source": "Parallel execution is native to ALUX's process calculus: transactions share no memory, and any interaction is confined to tuple-space channels. Independent transactions therefore advance in separate TVM lanes, while Block Merge resolves state overlap at commit time.",
@@ -6780,12 +6780,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.1.enables": {
-      "source": "A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
-      "sourceHash": "5327fc1321a85ad865a955553fd59a65216bcc55c2e26cc149f7599c1b7d4140",
+      "source": "A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
+      "sourceHash": "89b2c68754598b56208962749d092b1d3e7e2c519e714c0c65c7386b17ed7045",
       "text": "Un agente de viajes puede mantener viva una transacción de larga duración entre bloques: espera la disponibilidad de una habitación, una respuesta de API o una decisión del usuario y después continúa sin bloquear el trabajo no relacionado.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.1.how": {
       "source": "The waiting consume is stored as a resource in tuple space. A produce from another transaction matches it, triggering a COMM event that spawns the continuation and moves the Execution Context from Inactive back to Running. If more than one match is possible, ReplayTrie records the chosen COMM for deterministic replay.",
@@ -6844,12 +6844,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.2.enables": {
-      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.",
-      "sourceHash": "0f580b7881d2756edb08297e6b74ae39e89ffd04b5030ac16fb1bbcdab3d01ff",
-      "text": "El resultado previsto evita reservas a medio completar, como cobrar sin asignar una habitación o retener una habitación sin recibir el pago.",
+      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.",
+      "sourceHash": "c231c19074560cc39fd3557598992c24d06c14482bdfe2c4d14937059b024c57",
+      "text": "El resultado previsto evita reservas a medio completar, como cobrar sin asignar una habitación o retener una habitación sin recibir el pago. Los efectos en sistemas externos, como un proveedor de pagos, no se revierten; el todo o nada se aplica al estado de ALUX.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.2.how": {
       "source": "The current runtime provides tuple-space coordination, scoped OCAP references, cross-block continuation, ReplayTrie, and Block Merge. End-to-end atomic composition across independent external systems remains a design target built from those primitives.",
@@ -7708,12 +7708,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "roadmapStatic.71": {
-      "source": "Implemented a mechanism to execute, wake up, pack, and replay long transactions spanning multiple blocks and finalization fringes (Completed)",
-      "sourceHash": "4cb56fe2ef6fa895ae19e0446443d4dfcd0f8af12e82b4ddbbe82d4da23d54d4",
+      "source": "Implemented a mechanism to execute, wake up, pack, and replay Long Transactions spanning multiple blocks and finalization fringes (Completed)",
+      "sourceHash": "34bf44efff86bd7e1c82ea1bbdcba478a6878016ef120380956b8e4ae4cb65ef",
       "text": "Implementación de un mecanismo para ejecutar, reactivar, empaquetar y reproducir transacciones de larga duración que abarcan varios bloques y fringes de finalización (Completado)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "roadmapStatic.72": {
       "source": "Refactored the database module to improve performance and efficiency (In Progress)",
@@ -7988,12 +7988,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "team.sections.0.items.0.bio.1": {
-      "source": "That career left him with one conviction: the synchronous execution model has reached its end. ALUX is his answer. He led the design of its core stack:",
-      "sourceHash": "c95d232c645012573d536bc512a71ff8a901894ce4ef7da84a3a7ec50e5023c1",
-      "text": "Esa trayectoria le dejó una convicción: el modelo de ejecución síncrona ha llegado a su fin. ALUX es su respuesta. Lideró el diseño de su pila central:",
+      "source": "That career convinced him that the synchronous execution model had reached its limits. At ALUX he led the design of the core stack:",
+      "sourceHash": "35c6ec2dada2665beb64481caf3b12b0078af3c27e656168dc0af41b72cc9d9a",
+      "text": "Esa trayectoria lo convenció de que el modelo de ejecución síncrona había llegado a su límite. En ALUX lideró el diseño de la pila central:",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "team.sections.0.items.0.closing.0": {
       "source": "Virtual machine, language, and consensus interlock into one system where concurrent execution and composability finally hold together — a protocol layer built for an open, composable economy of AI agents.",
@@ -8756,12 +8756,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "vs.sections.0.text": {
-      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime.",
-      "sourceHash": "bc5e280e8bd1663d18bae62e370fb1835e73baac7d6e59a3df5e90706c4fc826",
-      "text": "Los agentes de IA dejan de ser simples llamadas cuando pasan a producción. Esperan a APIs y personas, se coordinan con otros agentes, transportan autoridad limitada por ámbito y necesitan un registro de lo sucedido. ALUX ofrece a ese trabajo un runtime de servicios descentralizado.",
+      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "25d10e3e8bf13868e37864218e1d33a29863883f2b23adef674e165e13128a4f",
+      "text": "Los agentes de IA dejan de ser simples llamadas cuando pasan a producción. Esperan a APIs y personas, se coordinan con otros agentes, transportan autoridad limitada por ámbito y necesitan un registro de lo sucedido. ALUX ofrece a ese trabajo un runtime de servicios descentralizado. Los programas en ALUX se escriben en Tolang, un lenguaje de programación nativo para agentes: diseñado para los flujos de trabajo de larga duración que ejecutan los agentes de IA y muy adecuado para que lo escriban los propios agentes.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.0.title": {
       "source": "<span class=\"title-line\">The Runtime Platform for</span><span class=\"title-line\">Persistent AI Agents</span>",
@@ -9036,12 +9036,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "vs.sections.1.outro": {
-      "source": "ALUX is not just AI on-chain. It is infrastructure for agent permissions, coordination, and traceable accountability.",
-      "sourceHash": "fc3f108ffd2b1e31aaa02c35c04593de8debece6f22f2c682f7be88c8ac360f6",
-      "text": "ALUX no es solo IA on-chain. Es infraestructura para permisos, coordinación y rendición de cuentas trazable de los agentes.",
+      "source": "ALUX is infrastructure for agent permissions, coordination, and traceable accountability.",
+      "sourceHash": "f37e111985e9275779cf8630228451f63b9d553ddc2554e48da79e15a4c36696",
+      "text": "ALUX es infraestructura para permisos, coordinación y rendición de cuentas trazable de los agentes.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.1.text": {
       "source": "Once agent work can actually stay alive, ALUX gives it three platform layers: permissions, coordination, and accountability.",

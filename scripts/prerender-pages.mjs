@@ -105,6 +105,10 @@ for(const file of files){
   html=html.replace(/\s*<a\b[^>]*data-nav="blog"[^>]*>[^<]*<\/a>/g,'');
   const moreMenu='<div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">More</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorer</a><a href="/community" data-nav="community">Community</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/media" data-nav="media">Media</a></div></div>';
   html=html.replace(/(<a\b[^>]*data-nav="roadmap"[^>]*>[^<]*<\/a>)/,'$1\n        '+moreMenu);
+  // Mobile menu carries the same Contact Us link as the desktop button.
+  html=html.replace(/\s*<a\b[^>]*class="mobile-nav-cta"[^>]*>[^<]*<\/a>/g,'').replace(/(\s*)<\/nav>/,'$1  <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">Contact Us</a>$1</nav>');
+  // Learn stays highlighted on its three child pages.
+  html=html.replace(/(<button class=")(nav-dropdown-trigger)(?: active-link)?(" type="button"[^>]*aria-controls="learn-menu")/,(_,a,b,c)=>a+b+(['glvm','aluxVsOthers','parallelConcurrentComposable'].includes(page)?' active-link':'')+c);
   // Devs sits at the top level, after Learn.
   html=html.replace(/\s*<a\b[^>]*data-nav="devs"[^>]*>[^<]*<\/a>/g,'');
   html=html.replace(/(\n\s*)(<a\b[^>]*data-nav="team")/,'$1<a href="/developers" data-nav="devs">Devs</a>$1$2');
@@ -192,6 +196,8 @@ for(const file of files){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-execution')
     .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution-colors');
   }
+  // Layout pass: one cache-busting version for the shared stylesheets edited in it.
+  html=html.replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-layout-pass').replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261218-layout-pass').replace(/home-mobile-nav\.css\?v=[^"\s]+/g,'home-mobile-nav.css?v=20261218-layout-pass');
   html=html.trimEnd()+'\n';
   await emit(path.join(root,language==='en'?'':language,file),html);
  }

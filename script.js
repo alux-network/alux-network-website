@@ -65,13 +65,13 @@ const homeHeroActions = {
 
 const homeFaqItems = {
   en: [
-    ["Is ALUX just another faster L1?", "No. Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries."],
-    ["What becomes possible on ALUX that ordinary smart contracts cannot do?", "ALUX extends the smart-contract model into a decentralized durable execution engine for long-running jobs. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap."],
-    ["Why is ALUX built for AI agents?", "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution."],
+    ["How is ALUX different from a faster L1?", "Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries."],
+    ["What becomes possible on ALUX that ordinary smart contracts cannot do?", "ALUX extends the smart-contract model into a decentralized durable execution engine for Long Transactions. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap."],
+    ["Why is ALUX built for AI agents?", "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents."],
     ["What is Object Capability (OCAP)?", "Object Capability (OCAP) is a security model where the only way a piece of code can access a resource is by being explicitly given a reference (a capability) to that resource. In an OCAP system, the same object reference both identifies a resource (designation) and grants permission to use it (authorization)."],
     ["How does ALUX keep Long Transactions deterministic?", "ReplayTrie records the non-deterministic COMM choices that affect execution, enabling bit-exact deterministic replay inside the ALUX runtime so validators can reproduce the same execution outcome."],
-    ["Can existing smart contract developers use it?", "TVM runs EVM bytecode inside isolated sandboxes, so most EVM contracts can be migrated to ALUX with minimal changes. ALUX also presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods."],
-    ["Some other chains also claim to support cross-block transactions. How is ALUX different?", "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. Some asynchronous chains, including ICP and Rialo, lean on this model. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is true ACID atomicity across block heights."],
+    ["Can existing smart contract developers use it?", "TVM runs EVM bytecode inside isolated sandboxes, and ALUX presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods."],
+    ["Some other chains also claim to support cross-block transactions. How is ALUX different?", "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is atomicity across block heights."],
     ["Why is OCAP a stronger and composable security model?", "Object Capability (OCAP) is a stronger security model because authority is represented by explicit, unforgeable capabilities rather than global identities or access control lists. It follows the principle that designation is authorization: possessing a capability both identifies a resource and grants permission to use it, eliminating ambient authority and reducing the attack surface. Because capabilities can be safely delegated, attenuated, and revoked, security policies become local to the objects involved instead of being scattered across a centralized permission system. This makes OCAP naturally composable, allowing complex applications, smart contracts, and AI agent workflows to be built from independently secure components while preserving the principle of least privilege."],
     ["What does it mean for OCAP to be natively supported in ALUX?", "ALUX’s Tuple-Space Virtual Machine (TVM) implements the Object Capability (OCAP) model directly at the bytecode level. The instruction set contains no operations for forging or constructing arbitrary object references, ensuring that capabilities can only be acquired through explicit delegation. This guarantees that all authority is both unforgeable and explicitly transferred."]
   ]
@@ -88,7 +88,7 @@ const pageData = {
       title: "Building the global VM",
       developerDiscordLabel: "Developer Discord",
       loop: "",
-      text: "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it."
+      text: "Imagine one logical virtual machine that runs everywhere: on public blockchains, private clusters, phones and browsers. You write one concurrent program, and its parts commit together as one atomic result."
     },
     sections: [
       {
@@ -295,7 +295,7 @@ const pageData = {
             nodes: ["transaction", "consensus"],
             label: "Concurrent Finality",
             title: "More work, bounded conflicts",
-            technical: "BlockGit DAG finality and block merge select a coherent result while long transactions remain replayable and verifiable.",
+            technical: "BlockGit DAG finality and block merge select a coherent result while Long Transactions remain replayable and verifiable.",
             business: "Makes high-throughput service execution practical without forcing every workflow into a synchronous queue."
           },
           {
@@ -370,7 +370,7 @@ const pageData = {
         title: "What You Can\nBuild on ALUX",
         text: "Build workflows that keep their context while they wait, coordinate parallel work, and settle as one result. Current capabilities and roadmap targets are labeled separately.",
         items: [
-          ["Long-Running AI Agents on Chain", "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, even when the workflow runs for about 30 minutes. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution."],
+          ["Long-Running AI Agents on Chain", "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, however long the workflow runs. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution."],
           ["BTC Price Aggregation from Three Exchanges", "A contract starts three parallel processes through configured external-I/O adapters to read BTC prices from Binance, Coinbase, and Kraken. A fourth process waits for all three, joins their results, normalizes the quotes, computes the median, and then continues. ALUX makes the execution reproducible; the selected endpoints still determine source truth."],
           ["Cross-Shard Atomic Execution", "Contract a on Shard A stages payment for a ticket managed by contract b on Shard B. If b fails because the ticket is already sold, a's payment is rolled back. Only when both steps succeed do payment and ticket ownership commit together; other transactions see neither partial state. Cross-shard atomic execution is a roadmap target, not a live capability today."],
           ["Programmable Money with Composable Rules", "Alice gives Bob a purse containing 1 ALUX and adds a rule: the funds must be used within 10 days. When Bob gives the same purse to Carole, he adds a second rule: it may be used only to buy books. Carole must satisfy both rules, and passing the purse does not duplicate the funds. The time limit and spending rule are enforced by application logic."]
@@ -422,20 +422,20 @@ const pageData = {
   },
   aluxVsOthers: {
     metaTitle: "ALUX VS Others | ALUX Network",
-    metaDescription: "How ALUX extends short VM calls into replayable long transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
+    metaDescription: "How ALUX extends short VM calls into replayable Long Transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
     brandLetters: ["a", "l", "u", "x", ".", "n", "e", "t", "w", "o", "r", "k"],
     title: "ALUX Network - A Distributed Runtime<br>to Unify Web 2 &amp; 3",
     article: {
       kicker: "ALUX Network",
       title: "A Distributed Runtime to Unify Web 2 & 3",
-      text: "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable long transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
+      text: "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable Long Transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
       summaryLabel: "Core difference",
       summaryAria: "Article summary",
       summary: [
         ["Most chains", "Short, isolated VM calls"],
-        ["ALUX", "Replayable long transactions"],
+        ["ALUX", "Replayable Long Transactions"],
         ["Execution", "Parallel and concurrent today; composite is the target model"],
-        ["Transaction semantics", "ACID-style semantics for long transactions"]
+        ["Transaction semantics", "ACID-style semantics for Long Transactions"]
       ],
       navLabel: "In this article",
       navTitle: "In this article",
@@ -450,11 +450,11 @@ const pageData = {
         "ALUX Runtime",
         "ALUX target execution model"
       ],
-      figureOneCaption: "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable long transactions.",
+      figureOneCaption: "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable Long Transactions.",
       figureTwoCaption: "Figure 2. ALUX supports parallel and concurrent state transitions today and models composite transitions as the target architecture.",
       figureThreeCaption: "Figure 3. The composite-transition architecture connects on-chain work with Web 2 services; cross-shard composition remains on the roadmap.",
       figures: {
-        stateTakeaway: "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable long transactions.",
+        stateTakeaway: "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable Long Transactions.",
         typesTakeaway: "<strong>Takeaway:</strong> parallelism advances independent work, concurrency enables wait and resume, and composition defines how related effects should settle together.",
         compositeTakeaway: "<strong>Takeaway:</strong> ALUX supports cross-block execution and replayable Web 2 I/O today; cross-shard composition remains planned."
       },
@@ -464,7 +464,7 @@ const pageData = {
       universalText: "Instead of treating every transaction as a short isolated state update, ALUX models execution as a runtime that can coordinate parallel, concurrent, and composite transitions.",
       executionTitle: "Execution Model",
       compatibilityTitle: "Composite Transitions and Compatibility",
-      closingText: "In short, ALUX does not force every workflow into a short transaction. It makes long transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap."
+      closingText: "In short, ALUX does not force every workflow into a short transaction. It makes Long Transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap."
     },
     diagrams: {
       state: {
@@ -477,7 +477,7 @@ const pageData = {
         longLabel: "Long transitions",
         longDetail: "Composite transitions",
         unsupportedLabel: "short, bounded transitions",
-        supportedLabel: "long-transaction model"
+        supportedLabel: "Long Transaction model"
       },
       types: {
         aria: "Parallel, concurrent, and composite transition diagram",
@@ -565,7 +565,7 @@ const pageData = {
       eyebrow: "Learn / Runtime Lab",
       title: "Runtime Lab",
       subtitle: "Parallel / Concurrent / Composable",
-      text: "ALUX supports replayable long transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
+      text: "ALUX supports replayable Long Transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
       visual: {
         src: "assets/parallel-concurrent-composable/alux-runtime.webp?v=20260708-heroimg1",
         alt: "A premium technical illustration of the ALUX runtime connecting nodes, cloud services, devices, agents, capability tokens, and commit rails."
@@ -639,7 +639,7 @@ const pageData = {
         alt: "Multiple isolated execution rails moving forward at the same time.",
         what: "Parallel execution means independent jobs run at the same time. A travel agent can search flights, rooms, transfers, and insurance without making one search wait behind another.",
         how: "Parallel execution is native to ALUX's process calculus: transactions share no memory, and any interaction is confined to tuple-space channels. Independent transactions therefore advance in separate TVM lanes, while Block Merge resolves state overlap at commit time.",
-        enables: "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.",
+        enables: "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.",
         conclusion: "Parallelism finds several answers at once. It does not make those jobs interact."
       },
       {
@@ -651,7 +651,7 @@ const pageData = {
         alt: "Two transactions interact through a tuple-space channel: one waits for a matching message, the other sends it, and the waiting continuation resumes while unrelated work keeps moving.",
         what: "Concurrency begins when jobs interact. A booking can leave a waiting condition in a channel, and a hotel service can satisfy it later by sending the matching availability message.",
         how: "The waiting consume is stored as a resource in tuple space. A produce from another transaction matches it, triggering a COMM event that spawns the continuation and moves the Execution Context from Inactive back to Running. If more than one match is possible, ReplayTrie records the chosen COMM for deterministic replay.",
-        enables: "A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
+        enables: "A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
         conclusion: "Concurrency turns a reply into the next step: the match creates a new continuation instead of merely restarting a stopped lane."
       },
       {
@@ -663,7 +663,7 @@ const pageData = {
         alt: "A room reservation and payment authorization arrive from different systems. Only after both are ready does one booking confirmation leave the atomic boundary.",
         what: "Composition is not ordinary bundling. The target in this example is to commit the room hold and payment authorization together, or commit neither one.",
         how: "The current runtime provides tuple-space coordination, scoped OCAP references, cross-block continuation, ReplayTrie, and Block Merge. End-to-end atomic composition across independent external systems remains a design target built from those primitives.",
-        enables: "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.",
+        enables: "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.",
         conclusion: "The target composition model gives different systems one all-or-nothing result; concurrency carries the messages that lead up to that shared commit."
       }
     ],
@@ -1963,7 +1963,7 @@ const forAiAgentsPage = {
       showDemands: false,
       eyebrow: "For AI Agents",
       title: "<span class=\"title-line\">The Runtime Platform for</span><span class=\"title-line\">Persistent AI Agents</span>",
-      text: "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime.",
+      text: "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
       statement: "The capability runtime for production AI agents.",
       signals: [
         {
@@ -2060,7 +2060,7 @@ const forAiAgentsPage = {
           ]
         }
       ],
-      outro: "ALUX is not just AI on-chain. It is infrastructure for agent permissions, coordination, and traceable accountability."
+      outro: "ALUX is infrastructure for agent permissions, coordination, and traceable accountability."
     },
     {
       type: "agentWorkflow",
@@ -2237,7 +2237,7 @@ const teamPageEn = {
           featured: true,
           bio: [
             "Frank is a concurrent systems architect. Before ALUX, he spent nearly 20 years at Lehman Brothers, Barclays Capital, and Bloomberg as a senior quant and derivatives engineer, building Wall Street-grade risk systems that had to stay correct under concurrency — across time zones, organizations, and milliseconds.",
-            "That career left him with one conviction: the synchronous execution model has reached its end. ALUX is his answer. He led the design of its core stack:"
+            "That career convinced him that the synchronous execution model had reached its limits. At ALUX he led the design of the core stack:"
           ],
           highlights: [
             ["TVM tuple-space virtual machine", "Processes interact concurrently through channels; pattern matching is scheduling; capability credentials are authorization."],
@@ -2333,6 +2333,7 @@ function renderHero(hero, lang) {
   if (currentPage === "media") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
   if (currentPage === "community") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
   if (currentPage === "devs") return "";
+  if (currentPage === "team") return `<section class="hero hero-simple team-page-hero fade-in"><div class="hero-copy"><h1>${escapeAttribute((ui[lang] || ui.en).nav.team)}</h1><p class="hero-text">${escapeAttribute(((pages.team && pages.team[lang]) || teamPageEn).metaDescription)}</p></div></section>`;
   if (!hero || hero.hidden) return "";
   const renderHeroCopy = (value = "") => escapeAttribute(value).split(/\n+/).join("<br>");
   const loop = hero.loop ? `<p class="hero-loop">${renderHeroCopy(hero.loop)}</p>` : "";

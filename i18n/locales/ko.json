@@ -4,12 +4,12 @@
   "updatedAt": "2026-12-11T19:20:03.519Z",
   "entries": {
     "aluxVsOthers.article.closingText": {
-      "source": "In short, ALUX does not force every workflow into a short transaction. It makes long transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
-      "sourceHash": "b6294e9856063ae79639fc4bd92ee21f4da9f8b0af3ec6442be075fecd9e04e4",
+      "source": "In short, ALUX does not force every workflow into a short transaction. It makes Long Transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
+      "sourceHash": "36ff5fb3f3061558f3d168bbbb6f8fec4a087cdd8b99646cea5009a492d52e98",
       "text": "요약하면 ALUX는 모든 워크플로를 짧은 트랜잭션에 억지로 맞추지 않습니다. 현재는 블록 경계를 넘고 Web 2와 연결되는 장기 트랜잭션을 재실행할 수 있으며, 샤드 간 조합과 더 폭넓은 런타임 간 조합은 아키텍처와 로드맵에 포함되어 있습니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.compatibilityTitle": {
       "source": "Composite Transitions and Compatibility",
@@ -28,12 +28,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "aluxVsOthers.article.figureOneCaption": {
-      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable long transactions.",
-      "sourceHash": "9a89fc1700059ba6436ac52190ff0ac05ce7d280e32a66c588c14db36e57b0aa",
+      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable Long Transactions.",
+      "sourceHash": "8b0fcc6b2c7c7af321fafea4b08ec75c926af75d0d4320ac1c8f9695b393acc0",
       "text": "그림 1. ALUX는 Web3 실행 모델을 짧은 업데이트에서 재실행 가능한 장기 트랜잭션으로 확장합니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.compositeTakeaway": {
       "source": "<strong>Takeaway:</strong> ALUX supports cross-block execution and replayable Web 2 I/O today; cross-shard composition remains planned.",
@@ -44,12 +44,12 @@
       "reviewerNotes": "Native Korean spacing and UI phrasing review against the current English source; ALUX terminology preserved."
     },
     "aluxVsOthers.article.figures.stateTakeaway": {
-      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable long transactions.",
-      "sourceHash": "dba6361d031f3ebfc1f8def591ba95d6317754f385654e11a05d1110bcd1d628",
+      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable Long Transactions.",
+      "sourceHash": "1f469608f23da5be87be7fea31aed689b7b128ffb4c742924f2787f91aa1bc41",
       "text": "<strong>핵심:</strong> 많은 체인은 짧은 상태 업데이트에 초점을 맞추지만, ALUX는 재실행 가능한 장기 트랜잭션을 더합니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.typesTakeaway": {
       "source": "<strong>Takeaway:</strong> parallelism advances independent work, concurrency enables wait and resume, and composition defines how related effects should settle together.",
@@ -196,12 +196,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "aluxVsOthers.article.summary.1.1": {
-      "source": "Replayable long transactions",
-      "sourceHash": "96b05aa1db7bf153b37ec26d663e3ab18ff8074016c4c2ddfad20af8565e03e2",
+      "source": "Replayable Long Transactions",
+      "sourceHash": "89477cd5774efca497fc469477c50c52ee58c40ba4ec5bb331c45a3af9987e22",
       "text": "재실행 가능한 장기 트랜잭션",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summary.2.0": {
       "source": "Execution",
@@ -228,12 +228,12 @@
       "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
     },
     "aluxVsOthers.article.summary.3.1": {
-      "source": "ACID-style semantics for long transactions",
-      "sourceHash": "eef3226c4b2b14175b768591541ba21061733b4ed3879d0096771880b3dc39f2",
+      "source": "ACID-style semantics for Long Transactions",
+      "sourceHash": "727f27bb3492f2f2bee5345063316229682b438cf1b96eeb7461d7efd54e3b33",
       "text": "장기 트랜잭션을 위한 ACID식 의미론",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summaryAria": {
       "source": "Article summary",
@@ -252,12 +252,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "aluxVsOthers.article.text": {
-      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable long transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
-      "sourceHash": "2dc695662013bc9439570e039789d6cc3be5a780e9c7fb8382adb2f2df39d1ec",
+      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable Long Transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
+      "sourceHash": "b79ed2fec0c480d9ac483fe9776e9da5c5d3a0fd75c72e248d65aa98aadd702a",
       "text": "블록체인은 본질적으로 상태 전환 기계입니다. ALUX는 짧고 고립된 VM 호출을 재실행 가능한 장기 트랜잭션(Long Transaction)으로 확장합니다. 현재는 블록 간 실행과 검증 가능한 Web 2 I/O를 지원하며, 런타임 간·샤드 간 조합은 더 큰 아키텍처에 포함됩니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.title": {
       "source": "A Distributed Runtime to Unify Web 2 & 3",
@@ -476,12 +476,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "aluxVsOthers.diagrams.state.supportedLabel": {
-      "source": "long-transaction model",
-      "sourceHash": "2ef60ffc564c23877fdeae5e07c3fd6eac65dcc79f7baebd70d448a3c6ccafe0",
+      "source": "Long Transaction model",
+      "sourceHash": "5e6bbe817b8a9fbd78d9038c0220a1f3545229583cfed74e10187b9c99252bef",
       "text": "장기 트랜잭션 모델",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.diagrams.state.unsupportedLabel": {
       "source": "short, bounded transitions",
@@ -636,12 +636,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "aluxVsOthers.metaDescription": {
-      "source": "How ALUX extends short VM calls into replayable long transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
-      "sourceHash": "22b072a8d6cdab3d91f092b81a43b5879eba6d3779e06ca540b57c3e8275d3d5",
+      "source": "How ALUX extends short VM calls into replayable Long Transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
+      "sourceHash": "e552bca41d7bdf33531a203aebc3f22ac4e1c583e19e898e7df0f77700501489",
       "text": "ALUX가 짧은 VM 호출을 재실행 가능한 장기 트랜잭션으로 확장하는 방식과, 현재 지원하는 EVM 호환 경로 및 로드맵에 포함된 더 폭넓은 런타임 간 조합을 살펴보세요.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.metaTitle": {
       "source": "ALUX VS Others | ALUX Network",
@@ -3252,12 +3252,12 @@
       "reviewerNotes": "Reviewed against the current English homepage source."
     },
     "home.hero.text": {
-      "source": "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it.",
-      "sourceHash": "52262ea8a3e006a4d7c6f3c00dabf38502dd62a82b132244b3d6354c93d57c1c",
-      "text": "퍼블릭 블록체인, 프라이빗 클러스터, 휴대전화와 브라우저 같은 클라이언트 환경까지 어디서나 실행되는 하나의 논리 가상 머신을 상상해 보십시오. 상태, 스레드, 복제, 합의 같은 기반의 차이는 하나의 추상화 아래 감춰집니다. 개발자는 동시성 프로그램 하나만 작성하면 됩니다. 실행 위치는 아키텍처의 제약이 아니라 설정으로 선택합니다. 각 부분은 하나의 원자적 결과로 함께 커밋됩니다. 이것이 가상 머신 추상화이며, ALUX가 구축하고 있는 것입니다.",
+      "source": "Imagine one logical virtual machine that runs everywhere: on public blockchains, private clusters, phones and browsers. You write one concurrent program, and its parts commit together as one atomic result.",
+      "sourceHash": "110d2894de007d8e7a3a6ee4c8a125776fa4bfb77660eae418a93019ae4f11ea",
+      "text": "퍼블릭 블록체인, 프라이빗 클러스터, 휴대전화, 브라우저까지 어디서나 실행되는 하나의 논리 가상 머신을 상상해 보십시오. 동시성 프로그램 하나만 작성하면, 각 부분이 하나의 원자적 결과로 함께 커밋됩니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-12T12:46:29Z",
-      "reviewerNotes": "Native-language review: replaced literal hardware/configuration phrasing with idiomatic Korean."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.hero.title": {
       "source": "Building the global VM",
@@ -4556,12 +4556,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "home.sections.2.combinations.3.technical": {
-      "source": "BlockGit DAG finality and block merge select a coherent result while long transactions remain replayable and verifiable.",
-      "sourceHash": "61550c5093ad930b88f7f6443650c0e0a2db11084ab9e9fa6c77664eda7f6ae1",
+      "source": "BlockGit DAG finality and block merge select a coherent result while Long Transactions remain replayable and verifiable.",
+      "sourceHash": "108bfec290f7d43b82752d906ad485c6caddc257f05f4938d272b952746da6c3",
       "text": "BlockGit DAG 최종성과 블록 병합은 일관된 결과를 선택하면서 장기 트랜잭션을 재실행 및 검증 가능한 상태로 유지합니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.2.combinations.3.title": {
       "source": "More work, bounded conflicts",
@@ -5324,12 +5324,12 @@
       "reviewerNotes": "Reviewed for Frank's homepage revision, technical maturity, and responsive multilingual typography."
     },
     "home.sections.6.items.0.1": {
-      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, even when the workflow runs for about 30 minutes. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
-      "sourceHash": "755f159b851633ea58ab36b0e302056d3fda460086aa70c69341ce85ba15a2b0",
-      "text": "워크플로는 여러 에이전트를 병렬로 시작합니다. 일부는 Claude API를 호출하고, 다른 단계는 사용자 입력을 기다립니다. 워크플로가 약 30분 동안 실행되더라도 메인 에이전트는 모든 분기가 완료된 뒤에만 실행을 이어 갑니다. Claude API와 사용자 입력의 연결은 애플리케이션 계층에서 담당하며, ALUX는 내구성 있는 fork, wait, join, capability 전달과 재현 가능한 실행을 제공합니다.",
+      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, however long the workflow runs. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
+      "sourceHash": "442fcd2107e6f44f7b630846ec8991f54498d729b83715072ccc1fe4dbea7aa6",
+      "text": "워크플로는 여러 에이전트를 병렬로 시작합니다. 일부는 Claude API를 호출하고, 다른 단계는 사용자 입력을 기다립니다. 워크플로가 얼마나 오래 실행되든 메인 에이전트는 모든 분기가 완료된 뒤에만 실행을 이어 갑니다. Claude API와 사용자 입력의 연결은 애플리케이션 계층에서 담당하며, ALUX는 내구성 있는 fork, wait, join, capability 전달과 재현 가능한 실행을 제공합니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-11T14:49:11.059Z",
-      "reviewerNotes": "Reviewed for Frank's homepage revision, technical maturity, and responsive multilingual typography."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.6.items.1.0": {
       "source": "BTC Price Aggregation from Three Exchanges",
@@ -5412,20 +5412,20 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "home.sections.9.items.0.0": {
-      "source": "Is ALUX just another faster L1?",
-      "sourceHash": "799f9ee5cdbb27ed66466bd6b2a870cb3ab16fcbff06e86eb658f43ef0ba9b93",
-      "text": "ALUX는 또 하나의 더 빠른 L1인가요?",
+      "source": "How is ALUX different from a faster L1?",
+      "sourceHash": "12af58320e77ef086dc903b1049c21ec2149287572df07423fa934e349eac580",
+      "text": "ALUX는 더 빠른 L1과 무엇이 다른가요?",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.0.1": {
-      "source": "No. Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
-      "sourceHash": "11adb65fa335cf45d8242c52f7bb560d93a05f7a0f4d63dd3d3386b667980ae3",
-      "text": "아닙니다. 더 빠른 L1은 같은 추상화, 즉 한 블록 안에서 일어나는 일회성 상태 업데이트를 가속합니다. ALUX는 기다리고, 재개하고, 여러 채널을 합치거나, 가장 먼저 준비된 채널을 선택할 수 있는 장기 트랜잭션(Long Transaction)을 위한 탈중앙화 동시성 런타임입니다. 상태 업데이트는 더 이상 블록 경계에 제약되지 않습니다. GLVM 아키텍처인 가상 머신 추상화를 통해 동일한 논리 트랜잭션은 블록 경계를 넘어 샤드와 시스템 경계까지 확장되도록 설계됩니다.",
+      "source": "Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
+      "sourceHash": "b013b31a100009fa3042783c70cc9623c5e801a11055c2c12db3ed21a4b1ea5c",
+      "text": "더 빠른 L1은 같은 추상화, 즉 한 블록 안에서 일어나는 일회성 상태 업데이트를 가속합니다. ALUX는 기다리고, 재개하고, 여러 채널을 합치거나, 가장 먼저 준비된 채널을 선택할 수 있는 장기 트랜잭션(Long Transaction)을 위한 탈중앙화 동시성 런타임입니다. 상태 업데이트는 더 이상 블록 경계에 제약되지 않습니다. GLVM 아키텍처인 가상 머신 추상화를 통해 동일한 논리 트랜잭션은 블록 경계를 넘어 샤드와 시스템 경계까지 확장되도록 설계됩니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-16T02:53:05.677Z",
-      "reviewerNotes": "Reviewed against the current English homepage source."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.1.0": {
       "source": "What becomes possible on ALUX that ordinary smart contracts cannot do?",
@@ -5436,12 +5436,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "home.sections.9.items.1.1": {
-      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for long-running jobs. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
-      "sourceHash": "d413c6111b1227eb5d9b78ea95f26f8dd09a3ce70967550fbd2a13c0d8b1f0e7",
-      "text": "ALUX는 스마트 계약 모델을 장기 실행 작업을 위한 탈중앙화 내구 실행 엔진으로 확장합니다. 워크플로는 동시성 프로세스를 실행하고, 블록을 넘어 중단하며, 외부 도구나 사람을 기다렸다가 재개하고 결과를 join하면서도 절반만 완료된 상태를 노출하지 않습니다. 런타임이 중개하는 외부 채널은 별도의 오라클·릴레이어 조합 없이 지원되는 오프체인 서비스와 상호작용할 수 있습니다. 아키텍처는 같은 원자적 모델을 수평으로 확장해 크로스 샤드 효과가 함께 커밋되거나 중단되도록 설계되어 있으며, 크로스 샤드 실행은 로드맵에 남아 있습니다.",
+      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for Long Transactions. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
+      "sourceHash": "9bf848756a69cf2774b7722ef61e4d8a9119d2a1fe7b978e5cb7934e056e9592",
+      "text": "ALUX는 스마트 계약 모델을 장기 트랜잭션을 위한 탈중앙화 내구 실행 엔진으로 확장합니다. 워크플로는 동시성 프로세스를 실행하고, 블록을 넘어 중단하며, 외부 도구나 사람을 기다렸다가 재개하고 결과를 join하면서도 절반만 완료된 상태를 노출하지 않습니다. 런타임이 중개하는 외부 채널은 별도의 오라클·릴레이어 조합 없이 지원되는 오프체인 서비스와 상호작용할 수 있습니다. 아키텍처는 같은 원자적 모델을 수평으로 확장해 크로스 샤드 효과가 함께 커밋되거나 중단되도록 설계되어 있으며, 크로스 샤드 실행은 로드맵에 남아 있습니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-11T08:47:31.738Z",
-      "reviewerNotes": "Human-reviewed Korean copy aligned with the current English homepage source and ALUX maturity boundaries."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.2.0": {
       "source": "Why is ALUX built for AI agents?",
@@ -5452,12 +5452,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "home.sections.9.items.2.1": {
-      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution.",
-      "sourceHash": "df333f66345d61258048f65cb633e52a05c3b00d8e55af7e07e078de81515eb5",
-      "text": "온체인 에이전트는 본질적으로 장기 트랜잭션입니다. LLM이나 도구를 호출하는 데는 시간이 걸리고, 사람의 응답을 기다리는 데도 시간이 필요합니다. 이 워크플로를 즉시 끝나는 단일 블록 호출에 억지로 맞출 수는 없습니다. ALUX에서는 실행 컨텍스트를 보존하고, 중단한 뒤 입력이 도착하면 재개하며, 여러 에이전트를 동시에 조정하고, 재현 가능한 실행으로 확정할 수 있습니다.",
+      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "60e7a5967a8f4420d574ed99fe25b26da91d6232bad31f47565b092d0bf78dd6",
+      "text": "온체인 에이전트는 본질적으로 장기 트랜잭션입니다. LLM이나 도구를 호출하는 데는 시간이 걸리고, 사람의 응답을 기다리는 데도 시간이 필요합니다. 이 워크플로를 즉시 끝나는 단일 블록 호출에 억지로 맞출 수는 없습니다. ALUX에서는 실행 컨텍스트를 보존하고, 중단한 뒤 입력이 도착하면 재개하며, 여러 에이전트를 동시에 조정하고, 재현 가능한 실행으로 확정할 수 있습니다. ALUX의 프로그램은 에이전트 네이티브 프로그래밍 언어인 Tolang으로 작성됩니다. AI 에이전트가 장시간 실행하는 워크플로를 위해 설계되었으며, 에이전트가 직접 작성하기에도 적합합니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-08-11T08:47:31.738Z",
-      "reviewerNotes": "Human-reviewed Korean copy aligned with the current English homepage source and ALUX maturity boundaries."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.3.0": {
       "source": "What is Object Capability (OCAP)?",
@@ -5500,12 +5500,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "home.sections.9.items.5.1": {
-      "source": "TVM runs EVM bytecode inside isolated sandboxes, so most EVM contracts can be migrated to ALUX with minimal changes. ALUX also presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
-      "sourceHash": "49ae7c5406ea4b32ea374ef2354de314b26f4ec2a9857ee052e1c3560c2b0a99",
-      "text": "TVM은 격리된 샌드박스에서 EVM 바이트코드를 실행하므로 대부분의 EVM 계약을 최소한의 변경으로 ALUX에 마이그레이션할 수 있습니다. ALUX는 일반적으로 사용되는 eth_* JSON-RPC 메서드 집합을 통해 Ethereum 호환 뷰도 제공합니다.",
+      "source": "TVM runs EVM bytecode inside isolated sandboxes, and ALUX presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
+      "sourceHash": "de39c7a7ede8946b787e8b3314876d9786a1c772ae4015be4c8e95a3d971518c",
+      "text": "TVM은 격리된 샌드박스에서 EVM 바이트코드를 실행하며, ALUX는 일반적으로 사용되는 eth_* JSON-RPC 메서드 집합을 통해 Ethereum 호환 뷰를 제공합니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-16T02:53:05.677Z",
-      "reviewerNotes": "Reviewed against the current English homepage source."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.6.0": {
       "source": "Some other chains also claim to support cross-block transactions. How is ALUX different?",
@@ -5516,12 +5516,12 @@
       "reviewerNotes": "Reviewed against the current English homepage source."
     },
     "home.sections.9.items.6.1": {
-      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. Some asynchronous chains, including ICP and Rialo, lean on this model. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is true ACID atomicity across block heights.",
-      "sourceHash": "0b903c35ac399aec4fcbbaef8979f7d72f530e7b6bce101ffb21e39da45b9e96",
-      "text": "<strong>핵심은 원자성입니다.</strong><br><br><strong>보상 / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>각 단계는 로컬에서 커밋되고 중간 상태가 노출되며, 보상 자체도 실패할 수 있고 외부 효과를 항상 되돌릴 수 있는 것은 아닙니다. 이것은 최종 일관성입니다. ICP와 Rialo를 포함한 일부 비동기 체인은 이 모델에 의존합니다. 구현은 더 쉽지만 더 강한 ACID 보장이 필요한 애플리케이션에는 적합하지 않습니다.<br><br><strong>ALUX 전부 아니면 전무:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>전체 트랜잭션이 커밋될 때까지 아무것도 커밋되지 않습니다. 중단되면 커밋되지 않은 효과는 모두 폐기되고 부분 상태는 관찰되지 않습니다. 이것이 블록 높이를 아우르는 진정한 ACID 원자성입니다.",
+      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is atomicity across block heights.",
+      "sourceHash": "69a6fec63973c69e4baa77570d30053b68fb8e2515816d68dd0d3d121f46c3f6",
+      "text": "<strong>핵심은 원자성입니다.</strong><br><br><strong>보상 / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>각 단계는 로컬에서 커밋되고 중간 상태가 노출되며, 보상 자체도 실패할 수 있고 외부 효과를 항상 되돌릴 수 있는 것은 아닙니다. 이것은 최종 일관성입니다. 구현은 더 쉽지만 더 강한 ACID 보장이 필요한 애플리케이션에는 적합하지 않습니다.<br><br><strong>ALUX 전부 아니면 전무:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>전체 트랜잭션이 커밋될 때까지 아무것도 커밋되지 않습니다. 중단되면 커밋되지 않은 효과는 모두 폐기되고 부분 상태는 관찰되지 않습니다. 이것이 블록 높이를 아우르는 원자성입니다.",
       "status": "human-reviewed",
-      "reviewedAt": "2026-07-16T02:53:05.677Z",
-      "reviewerNotes": "Reviewed against the current English homepage source."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.7.0": {
       "source": "Why is OCAP a stronger and composable security model?",
@@ -6252,12 +6252,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "parallelConcurrentComposable.hero.text": {
-      "source": "ALUX supports replayable long transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
-      "sourceHash": "05ee6e0f15d90c62d887620f8feb0cd27431a2e680e4618b34082998d2dc27a6",
+      "source": "ALUX supports replayable Long Transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
+      "sourceHash": "1e76a8cf387b873c50164546206f040730c3e4618cfc4245e96f6919770aae68",
       "text": "ALUX는 재실행 가능한 장기 트랜잭션을 지원합니다. 독립 작업은 함께 실행되고 트랜잭션은 메시지로 조율됩니다. 예약 시나리오는 서로 연관된 시스템 간 결과를 하나의 원자적 결과로 정산하는 목표 모델을 보여 줍니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T15:13:42.143Z",
-      "reviewerNotes": "Native ko review against the current English source and ALUX terminology baseline."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.hero.title": {
       "source": "Runtime Lab",
@@ -6716,12 +6716,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "parallelConcurrentComposable.modes.0.enables": {
-      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.",
-      "sourceHash": "2c87ad99cf37878498062d1242a2bb00dec93c110a9df48deba261d1cd963b6d",
+      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.",
+      "sourceHash": "1eefe36f53511d184e60129be59a487b5f8dd5037375adc017ba6e43f0bca175",
       "text": "같은 시간 안에 더 많은 독립 작업을 끝낼 수 있습니다. 하지만 병렬 실행만으로는 작업끼리 메시지를 주고받거나, 장기 트랜잭션이 기다렸다가 계속 실행되게 할 수 없습니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.0.how": {
       "source": "Parallel execution is native to ALUX's process calculus: transactions share no memory, and any interaction is confined to tuple-space channels. Independent transactions therefore advance in separate TVM lanes, while Block Merge resolves state overlap at commit time.",
@@ -6780,12 +6780,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "parallelConcurrentComposable.modes.1.enables": {
-      "source": "A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
-      "sourceHash": "5327fc1321a85ad865a955553fd59a65216bcc55c2e26cc149f7599c1b7d4140",
+      "source": "A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
+      "sourceHash": "89b2c68754598b56208962749d092b1d3e7e2c519e714c0c65c7386b17ed7045",
       "text": "여행 에이전트는 하나의 장기 트랜잭션을 블록을 넘어 유지할 수 있습니다. 객실 상태, API 응답, 사용자 결정을 기다렸다가 관련 없는 작업을 막지 않고 계속 실행합니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.1.how": {
       "source": "The waiting consume is stored as a resource in tuple space. A produce from another transaction matches it, triggering a COMM event that spawns the continuation and moves the Execution Context from Inactive back to Running. If more than one match is possible, ReplayTrie records the chosen COMM for deterministic replay.",
@@ -6844,12 +6844,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "parallelConcurrentComposable.modes.2.enables": {
-      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.",
-      "sourceHash": "0f580b7881d2756edb08297e6b74ae39e89ffd04b5030ac16fb1bbcdab3d01ff",
-      "text": "목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다.",
+      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.",
+      "sourceHash": "c231c19074560cc39fd3557598992c24d06c14482bdfe2c4d14937059b024c57",
+      "text": "목표는 결제만 되고 객실은 확보되지 않거나, 객실만 확보되고 결제가 끝나지 않는 반쪽짜리 예약을 피하는 것입니다. 결제 서비스 제공업체 같은 외부 시스템에 미친 효과는 롤백되지 않으며, 전부 아니면 전무는 ALUX 상태에만 적용됩니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.2.how": {
       "source": "The current runtime provides tuple-space coordination, scoped OCAP references, cross-block continuation, ReplayTrie, and Block Merge. End-to-end atomic composition across independent external systems remains a design target built from those primitives.",
@@ -7708,12 +7708,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "roadmapStatic.71": {
-      "source": "Implemented a mechanism to execute, wake up, pack, and replay long transactions spanning multiple blocks and finalization fringes (Completed)",
-      "sourceHash": "4cb56fe2ef6fa895ae19e0446443d4dfcd0f8af12e82b4ddbbe82d4da23d54d4",
+      "source": "Implemented a mechanism to execute, wake up, pack, and replay Long Transactions spanning multiple blocks and finalization fringes (Completed)",
+      "sourceHash": "34bf44efff86bd7e1c82ea1bbdcba478a6878016ef120380956b8e4ae4cb65ef",
       "text": "여러 블록과 최종화 경계를 가로지르는 장기 트랜잭션을 실행, 깨우기, 패킹, 리플레이하는 메커니즘 구현 (완료)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "roadmapStatic.72": {
       "source": "Refactored the database module to improve performance and efficiency (In Progress)",
@@ -7988,12 +7988,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "team.sections.0.items.0.bio.1": {
-      "source": "That career left him with one conviction: the synchronous execution model has reached its end. ALUX is his answer. He led the design of its core stack:",
-      "sourceHash": "c95d232c645012573d536bc512a71ff8a901894ce4ef7da84a3a7ec50e5023c1",
-      "text": "그 경력은 그에게 한 가지 확신을 남겼습니다. 동기식 실행 모델은 한계에 이르렀다는 것입니다. ALUX는 그가 내놓은 답이며, 그는 다음 핵심 스택의 설계를 이끌었습니다.",
+      "source": "That career convinced him that the synchronous execution model had reached its limits. At ALUX he led the design of the core stack:",
+      "sourceHash": "35c6ec2dada2665beb64481caf3b12b0078af3c27e656168dc0af41b72cc9d9a",
+      "text": "그 경력을 통해 그는 동기식 실행 모델이 한계에 이르렀다고 확신하게 되었습니다. ALUX에서 그는 다음 핵심 스택의 설계를 이끌었습니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "team.sections.0.items.0.closing.0": {
       "source": "Virtual machine, language, and consensus interlock into one system where concurrent execution and composability finally hold together — a protocol layer built for an open, composable economy of AI agents.",
@@ -8756,12 +8756,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "vs.sections.0.text": {
-      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime.",
-      "sourceHash": "bc5e280e8bd1663d18bae62e370fb1835e73baac7d6e59a3df5e90706c4fc826",
-      "text": "AI 에이전트가 프로덕션에 들어가면 더 이상 단순한 호출이 아닙니다. API와 사람을 기다리고, 다른 에이전트와 조율하며, 범위가 제한된 권한을 지니고, 어떤 일이 있었는지 기록해야 합니다. ALUX는 이런 작업을 위한 탈중앙화 서비스 런타임을 제공합니다.",
+      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "25d10e3e8bf13868e37864218e1d33a29863883f2b23adef674e165e13128a4f",
+      "text": "AI 에이전트가 프로덕션에 들어가면 더 이상 단순한 호출이 아닙니다. API와 사람을 기다리고, 다른 에이전트와 조율하며, 범위가 제한된 권한을 지니고, 어떤 일이 있었는지 기록해야 합니다. ALUX는 이런 작업을 위한 탈중앙화 서비스 런타임을 제공합니다. ALUX의 프로그램은 에이전트 네이티브 프로그래밍 언어인 Tolang으로 작성됩니다. AI 에이전트가 장시간 실행하는 워크플로를 위해 설계되었으며, 에이전트가 직접 작성하기에도 적합합니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.0.title": {
       "source": "<span class=\"title-line\">The Runtime Platform for</span><span class=\"title-line\">Persistent AI Agents</span>",
@@ -9036,12 +9036,12 @@
       "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
     },
     "vs.sections.1.outro": {
-      "source": "ALUX is not just AI on-chain. It is infrastructure for agent permissions, coordination, and traceable accountability.",
-      "sourceHash": "fc3f108ffd2b1e31aaa02c35c04593de8debece6f22f2c682f7be88c8ac360f6",
-      "text": "ALUX는 단순히 AI를 온체인에 올리는 것이 아닙니다. 에이전트 권한, 조율, 추적 가능한 책임성을 위한 인프라입니다.",
+      "source": "ALUX is infrastructure for agent permissions, coordination, and traceable accountability.",
+      "sourceHash": "f37e111985e9275779cf8630228451f63b9d553ddc2554e48da79e15a4c36696",
+      "text": "ALUX는 에이전트 권한, 조율, 추적 가능한 책임성을 위한 인프라입니다.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-07-13T13:37:19.360Z",
-      "reviewerNotes": "Native Korean review aligned to the current English source and ALUX terminology."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.1.text": {
       "source": "Once agent work can actually stay alive, ALUX gives it three platform layers: permissions, coordination, and accountability.",

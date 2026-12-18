@@ -1,5 +1,5 @@
 /* Shared mobile navigation. Page-specific hero and content styles remain untouched. */
-@media (min-width: 961px) {
+@media (min-width: 1181px) {
   body[data-page] .site-nav > .mobile-nav-cta {
     display: none !important;
   }

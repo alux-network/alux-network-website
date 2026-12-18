@@ -76,8 +76,8 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
   <meta name="description" content="以可視化方式介紹 ALUX 目前的平行執行與訊息驅動協作，以及跨系統原子組合的目標模型。">
 <link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
-<link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
-<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-layout-pass">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261218-layout-pass">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALUX Network">
@@ -108,7 +108,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/zh-hant" data-nav="home">首頁</a>
         <a href="/zh-hant/for-ai-agents" data-nav="vs">面向 AI Agent</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+          <button class="nav-dropdown-trigger active-link" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
             <span data-nav="learn">了解</span><span class="nav-caret" aria-hidden="true"></span>
           </button>
           <div class="nav-dropdown-menu" id="learn-menu">
@@ -121,6 +121,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/zh-hant/team" data-nav="team">團隊</a>
         <a href="/zh-hant/roadmap" data-nav="roadmap">路線圖</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">更多</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">區塊鏈瀏覽器</a><a href="/zh-hant/community" data-nav="community">社群</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">博客</a><a href="/zh-hant/media" data-nav="media">媒體</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">聯絡我們</a>
       </nav>
       <div class="header-actions">
         <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>語言</span><span class="lang-current" data-lang-current>繁體中文</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/runtime-lab" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/runtime-lab" hreflang="zh-Hans">简体中文</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/runtime-lab" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/runtime-lab" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/runtime-lab" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/runtime-lab" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/runtime-lab" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/runtime-lab" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/runtime-lab" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/runtime-lab" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/runtime-lab" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/runtime-lab" hreflang="vi">Tiếng Việt</a></div></div>
@@ -183,7 +184,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">房間預訂和支付授權分別來自兩個系統；只有兩邊都準備好後，原子邊界才輸出一份預訂確認結果。</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>可組合</span><strong>只有預訂和付款都成功，訂單才確認</strong></figcaption>
-        <div class="pcc-mode-impact"><span>它能做什麼</span><p>預期結果是避免出現只扣款卻沒有房間，或只鎖房卻沒有完成付款的半成品預訂。</p><strong>目標組合模型讓不同系統得到一個全有或全無的結果；並行負責傳遞共同提交前的訊息。</strong></div>
+        <div class="pcc-mode-impact"><span>它能做什麼</span><p>預期結果是避免出現只扣款卻沒有房間，或只鎖房卻沒有完成付款的半成品預訂。對外部系統的影響（例如支付服務商）不會被回滾；全有或全無只適用於 <span class="technical-token">ALUX</span> 狀態。</p><strong>目標組合模型讓不同系統得到一個全有或全無的結果；並行負責傳遞共同提交前的訊息。</strong></div>
       </figure>
     </div>
           <div class="pcc-mode-copy" aria-live="polite">
@@ -215,7 +216,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>它是什麼意思</dt><dd>組合不是把多項工作簡單打包。這個示例的目標，是讓房間鎖定與付款授權要麼共同提交，要麼都不提交。</dd></div>
           <div><dt><span class="technical-token">ALUX</span> 如何做到</dt><dd>目前執行階段已經提供元組空間協作、限定範圍的 <span class="technical-token">OCAP</span> 引用、跨區塊後續執行、<span class="technical-token">ReplayTrie</span> 與 <span class="technical-token">Block Merge</span>。基於這些原語，在彼此獨立的外部系統之間實作端到端原子組合，仍屬於設計目標。</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>它能做什麼</dt><dd>預期結果是避免出現只扣款卻沒有房間，或只鎖房卻沒有完成付款的半成品預訂。</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>它能做什麼</dt><dd>預期結果是避免出現只扣款卻沒有房間，或只鎖房卻沒有完成付款的半成品預訂。對外部系統的影響（例如支付服務商）不會被回滾；全有或全無只適用於 <span class="technical-token">ALUX</span> 狀態。</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">目標組合模型讓不同系統得到一個全有或全無的結果；並行負責傳遞共同提交前的訊息。</p>
       </article>
@@ -313,7 +314,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">版權所有 © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/zh-hant/parallelConcurrentComposable.js?v=c121d6f3f8f6"></script>
+<script defer src="/i18n/runtime/zh-hant/parallelConcurrentComposable.js?v=454a83ac0833"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

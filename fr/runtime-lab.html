@@ -76,8 +76,8 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
   <meta name="description" content="Un guide visuel de l’exécution parallèle et par messages actuellement proposée par ALUX, ainsi que de son modèle visé de composition atomique entre systèmes.">
 <link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
-<link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
-<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-layout-pass">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261218-layout-pass">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALUX Network">
@@ -108,7 +108,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/fr" data-nav="home">Accueil</a>
         <a href="/fr/for-ai-agents" data-nav="vs">Pour les agents IA</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+          <button class="nav-dropdown-trigger active-link" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
             <span data-nav="learn">Comprendre</span><span class="nav-caret" aria-hidden="true"></span>
           </button>
           <div class="nav-dropdown-menu" id="learn-menu">
@@ -121,6 +121,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/fr/team" data-nav="team">Équipe</a>
         <a href="/fr/roadmap" data-nav="roadmap">Feuille de route</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Plus</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorateur</a><a href="/fr/community" data-nav="community">Communauté</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/fr/media" data-nav="media">Médias</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">Nous contacter</a>
       </nav>
       <div class="header-actions">
         <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>Langue</span><span class="lang-current" data-lang-current>Français</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/runtime-lab" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/runtime-lab" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/runtime-lab" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/runtime-lab" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/runtime-lab" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/runtime-lab" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/runtime-lab" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/runtime-lab" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/runtime-lab" hreflang="de">Deutsch</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/runtime-lab" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/runtime-lab" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/runtime-lab" hreflang="vi">Tiếng Việt</a></div></div>
@@ -183,7 +184,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">Une réservation de chambre et une autorisation de paiement proviennent de systèmes différents. Une confirmation de réservation ne franchit la frontière atomique qu’une fois les deux éléments prêts.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>Composable</span><strong>La réservation n’est confirmée que si la réservation de chambre et le paiement réussissent tous les deux</strong></figcaption>
-        <div class="pcc-mode-impact"><span>Ce que cela permet</span><p>Le résultat recherché est d’éviter une réservation à moitié achevée, par exemple un débit sans chambre ou une chambre bloquée sans paiement.</p><strong>Le modèle de composition visé donne à différents systèmes un résultat tout ou rien unique ; la concurrence transporte les messages qui conduisent à cette validation commune.</strong></div>
+        <div class="pcc-mode-impact"><span>Ce que cela permet</span><p>Le résultat recherché est d’éviter une réservation à moitié achevée, par exemple un débit sans chambre ou une chambre bloquée sans paiement. Les effets sur des systèmes externes, comme un prestataire de paiement, ne sont pas annulés ; le tout ou rien s’applique à l’état d’<span class="technical-token">ALUX</span>.</p><strong>Le modèle de composition visé donne à différents systèmes un résultat tout ou rien unique ; la concurrence transporte les messages qui conduisent à cette validation commune.</strong></div>
       </figure>
     </div>
           <div class="pcc-mode-copy" aria-live="polite">
@@ -215,7 +216,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>Ce que cela signifie</dt><dd>La composition ne consiste pas en un simple regroupement. Dans cet exemple, l’objectif est de valider ensemble le blocage de la chambre et l’autorisation de paiement, ou de ne valider ni l’un ni l’autre.</dd></div>
           <div><dt>Comment <span class="technical-token">ALUX</span> y parvient</dt><dd>L’environnement d’exécution actuel fournit la coordination par espace de tuples, des références <span class="technical-token">OCAP</span> à portée limitée, la continuation d’un bloc à l’autre, <span class="technical-token">ReplayTrie</span> et <span class="technical-token">Block Merge</span>. La composition atomique de bout en bout entre systèmes externes indépendants reste un objectif de conception fondé sur ces primitives.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>Ce que cela permet</dt><dd>Le résultat recherché est d’éviter une réservation à moitié achevée, par exemple un débit sans chambre ou une chambre bloquée sans paiement.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>Ce que cela permet</dt><dd>Le résultat recherché est d’éviter une réservation à moitié achevée, par exemple un débit sans chambre ou une chambre bloquée sans paiement. Les effets sur des systèmes externes, comme un prestataire de paiement, ne sont pas annulés ; le tout ou rien s’applique à l’état d’<span class="technical-token">ALUX</span>.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">Le modèle de composition visé donne à différents systèmes un résultat tout ou rien unique ; la concurrence transporte les messages qui conduisent à cette validation commune.</p>
       </article>
@@ -313,7 +314,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/fr/parallelConcurrentComposable.js?v=8902e685735d"></script>
+<script defer src="/i18n/runtime/fr/parallelConcurrentComposable.js?v=c8db64fd9f49"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

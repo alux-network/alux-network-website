@@ -76,8 +76,8 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
   <meta name="description" content="Hướng dẫn trực quan về thực thi song song và dựa trên thông điệp hiện có của ALUX, cùng mô hình mục tiêu cho việc kết hợp nguyên tử xuyên ranh giới hệ thống.">
 <link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
 <link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
-<link rel="stylesheet" href="/site-frame.css?v=20261212-market-priority">
-<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-layout-pass">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261218-layout-pass">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ALUX Network">
@@ -108,7 +108,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/vi" data-nav="home">Trang chủ</a>
         <a href="/vi/for-ai-agents" data-nav="vs">Dành cho AI Agent</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+          <button class="nav-dropdown-trigger active-link" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
             <span data-nav="learn">Tìm hiểu</span><span class="nav-caret" aria-hidden="true"></span>
           </button>
           <div class="nav-dropdown-menu" id="learn-menu">
@@ -121,6 +121,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <a href="/vi/team" data-nav="team">Đội ngũ</a>
         <a href="/vi/roadmap" data-nav="roadmap">Lộ trình</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Thêm</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Khám phá chuỗi</a><a href="/vi/community" data-nav="community">Cộng đồng</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/vi/media" data-nav="media">Truyền thông</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="mobile-nav-cta">Liên hệ</a>
       </nav>
       <div class="header-actions">
         <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>Ngôn ngữ</span><span class="lang-current" data-lang-current>Tiếng Việt</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/runtime-lab" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/runtime-lab" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/runtime-lab" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/runtime-lab" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/runtime-lab" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/runtime-lab" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/runtime-lab" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/runtime-lab" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/runtime-lab" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/runtime-lab" hreflang="fr">Français</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/runtime-lab" hreflang="uk">Українська</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/runtime-lab" hreflang="vi">Tiếng Việt</a></div></div>
@@ -183,7 +184,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
           <span class="pcc-image-fallback">Yêu cầu giữ phòng và ủy quyền thanh toán đến từ các hệ thống khác nhau. Chỉ sau khi cả hai sẵn sàng, xác nhận đặt phòng mới đi qua ranh giới nguyên tử.</span>
         </div>
         <figcaption class="pcc-mode-cue"><span>Có thể kết hợp</span><strong>Chỉ xác nhận đặt phòng khi cả giữ phòng và thanh toán đều thành công</strong></figcaption>
-        <div class="pcc-mode-impact"><span>Khả năng được mở ra</span><p>Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán.</p><strong>Mô hình kết hợp mục tiêu cho các hệ thống khác nhau một kết quả tất cả-hoặc-không-gì-cả; tính đồng thời vận chuyển các thông điệp dẫn tới lần commit chung đó.</strong></div>
+        <div class="pcc-mode-impact"><span>Khả năng được mở ra</span><p>Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán. Hiệu ứng lên hệ thống bên ngoài, chẳng hạn nhà cung cấp thanh toán, sẽ không được hoàn tác; nguyên tắc tất cả-hoặc-không-gì-cả chỉ áp dụng cho trạng thái <span class="technical-token">ALUX</span>.</p><strong>Mô hình kết hợp mục tiêu cho các hệ thống khác nhau một kết quả tất cả-hoặc-không-gì-cả; tính đồng thời vận chuyển các thông điệp dẫn tới lần commit chung đó.</strong></div>
       </figure>
     </div>
           <div class="pcc-mode-copy" aria-live="polite">
@@ -215,7 +216,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
         <dl class="pcc-mode-facts">
           <div><dt>Ý nghĩa</dt><dd>Khả năng kết hợp không chỉ là gom các thao tác lại. Trong ví dụ này, mục tiêu là commit cả việc giữ phòng lẫn ủy quyền thanh toán, hoặc không commit thao tác nào.</dd></div>
           <div><dt><span class="technical-token">ALUX</span> thực hiện ra sao</dt><dd>Runtime hiện tại cung cấp khả năng phối hợp tuple-space, tham chiếu <span class="technical-token">OCAP</span> có phạm vi, phần tiếp diễn xuyên block, <span class="technical-token">ReplayTrie</span> và <span class="technical-token">Block Merge</span>. Kết hợp nguyên tử đầu-cuối giữa các hệ thống bên ngoài độc lập vẫn là mục tiêu thiết kế được xây dựng từ những thành phần này.</dd></div>
-          <div class="pcc-mode-fact--transfer"><dt>Khả năng được mở ra</dt><dd>Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán.</dd></div>
+          <div class="pcc-mode-fact--transfer"><dt>Khả năng được mở ra</dt><dd>Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán. Hiệu ứng lên hệ thống bên ngoài, chẳng hạn nhà cung cấp thanh toán, sẽ không được hoàn tác; nguyên tắc tất cả-hoặc-không-gì-cả chỉ áp dụng cho trạng thái <span class="technical-token">ALUX</span>.</dd></div>
         </dl>
         <p class="pcc-mode-conclusion pcc-mode-conclusion--transfer">Mô hình kết hợp mục tiêu cho các hệ thống khác nhau một kết quả tất cả-hoặc-không-gì-cả; tính đồng thời vận chuyển các thông điệp dẫn tới lần commit chung đó.</p>
       </article>
@@ -313,7 +314,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Bản quyền © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/vi/parallelConcurrentComposable.js?v=135a804f5454"></script>
+<script defer src="/i18n/runtime/vi/parallelConcurrentComposable.js?v=21ec57118910"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

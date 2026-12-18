@@ -4,12 +4,12 @@
   "updatedAt": "2026-12-11T19:20:03.519Z",
   "entries": {
     "aluxVsOthers.article.closingText": {
-      "source": "In short, ALUX does not force every workflow into a short transaction. It makes long transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
-      "sourceHash": "b6294e9856063ae79639fc4bd92ee21f4da9f8b0af3ec6442be075fecd9e04e4",
+      "source": "In short, ALUX does not force every workflow into a short transaction. It makes Long Transactions that cross blocks and connect to Web 2 replayable today, while cross-shard and broader cross-runtime composition remain part of the architecture and roadmap.",
+      "sourceHash": "36ff5fb3f3061558f3d168bbbb6f8fec4a087cdd8b99646cea5009a492d52e98",
       "text": "Tóm lại, ALUX không buộc mọi quy trình phải gói trong một giao dịch ngắn. Hiện nay, ALUX cho phép phát lại các giao dịch dài đi qua nhiều block và kết nối với Web 2; khả năng kết hợp xuyên shard và rộng hơn giữa các runtime vẫn thuộc kiến trúc và lộ trình phát triển.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.compatibilityTitle": {
       "source": "Composite Transitions and Compatibility",
@@ -28,12 +28,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.figureOneCaption": {
-      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable long transactions.",
-      "sourceHash": "9a89fc1700059ba6436ac52190ff0ac05ce7d280e32a66c588c14db36e57b0aa",
+      "source": "Figure 1. ALUX extends the Web3 execution model from short updates toward replayable Long Transactions.",
+      "sourceHash": "8b0fcc6b2c7c7af321fafea4b08ec75c926af75d0d4320ac1c8f9695b393acc0",
       "text": "Hình 1. ALUX mở rộng mô hình thực thi Web3 từ các lần cập nhật ngắn sang các giao dịch dài có thể phát lại.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.compositeTakeaway": {
       "source": "<strong>Takeaway:</strong> ALUX supports cross-block execution and replayable Web 2 I/O today; cross-shard composition remains planned.",
@@ -44,12 +44,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.figures.stateTakeaway": {
-      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable long transactions.",
-      "sourceHash": "dba6361d031f3ebfc1f8def591ba95d6317754f385654e11a05d1110bcd1d628",
+      "source": "<strong>Takeaway:</strong> many chains center on short state updates; ALUX adds replayable Long Transactions.",
+      "sourceHash": "1f469608f23da5be87be7fea31aed689b7b128ffb4c742924f2787f91aa1bc41",
       "text": "<strong>Điểm chính:</strong> nhiều blockchain tập trung vào các lần cập nhật trạng thái ngắn; ALUX bổ sung các giao dịch dài có thể phát lại.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.figures.typesTakeaway": {
       "source": "<strong>Takeaway:</strong> parallelism advances independent work, concurrency enables wait and resume, and composition defines how related effects should settle together.",
@@ -196,12 +196,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.summary.1.1": {
-      "source": "Replayable long transactions",
-      "sourceHash": "96b05aa1db7bf153b37ec26d663e3ab18ff8074016c4c2ddfad20af8565e03e2",
+      "source": "Replayable Long Transactions",
+      "sourceHash": "89477cd5774efca497fc469477c50c52ee58c40ba4ec5bb331c45a3af9987e22",
       "text": "Giao dịch dài có thể phát lại",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summary.2.0": {
       "source": "Execution",
@@ -228,12 +228,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.summary.3.1": {
-      "source": "ACID-style semantics for long transactions",
-      "sourceHash": "eef3226c4b2b14175b768591541ba21061733b4ed3879d0096771880b3dc39f2",
+      "source": "ACID-style semantics for Long Transactions",
+      "sourceHash": "727f27bb3492f2f2bee5345063316229682b438cf1b96eeb7461d7efd54e3b33",
       "text": "Ngữ nghĩa kiểu ACID cho giao dịch dài",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.summaryAria": {
       "source": "Article summary",
@@ -252,12 +252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.article.text": {
-      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable long transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
-      "sourceHash": "2dc695662013bc9439570e039789d6cc3be5a780e9c7fb8382adb2f2df39d1ec",
+      "source": "Blockchains are essentially state transition machines. ALUX expands the model from short, isolated VM calls into replayable Long Transactions: cross-block execution and verifiable Web 2 I/O today, with cross-runtime and cross-shard composition as the broader architecture.",
+      "sourceHash": "b79ed2fec0c480d9ac483fe9776e9da5c5d3a0fd75c72e248d65aa98aadd702a",
       "text": "Về bản chất, blockchain là các máy chuyển trạng thái. ALUX mở rộng mô hình từ các lệnh gọi VM ngắn, tách biệt thành giao dịch dài có thể phát lại: hiện hỗ trợ thực thi xuyên block và I/O Web 2 có thể xác minh, trong khi khả năng kết hợp xuyên runtime và xuyên shard thuộc kiến trúc rộng hơn.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.article.title": {
       "source": "A Distributed Runtime to Unify Web 2 & 3",
@@ -476,12 +476,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.diagrams.state.supportedLabel": {
-      "source": "long-transaction model",
-      "sourceHash": "2ef60ffc564c23877fdeae5e07c3fd6eac65dcc79f7baebd70d448a3c6ccafe0",
+      "source": "Long Transaction model",
+      "sourceHash": "5e6bbe817b8a9fbd78d9038c0220a1f3545229583cfed74e10187b9c99252bef",
       "text": "mô hình giao dịch dài",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.diagrams.state.unsupportedLabel": {
       "source": "short, bounded transitions",
@@ -636,12 +636,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "aluxVsOthers.metaDescription": {
-      "source": "How ALUX extends short VM calls into replayable long transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
-      "sourceHash": "22b072a8d6cdab3d91f092b81a43b5879eba6d3779e06ca540b57c3e8275d3d5",
+      "source": "How ALUX extends short VM calls into replayable Long Transactions, with EVM compatibility today and broader cross-runtime composition on the roadmap.",
+      "sourceHash": "e552bca41d7bdf33531a203aebc3f22ac4e1c583e19e898e7df0f77700501489",
       "text": "Cách ALUX mở rộng các lệnh gọi VM ngắn thành giao dịch dài có thể phát lại, với khả năng tương thích EVM hiện nay và khả năng kết hợp xuyên runtime rộng hơn trong lộ trình.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "aluxVsOthers.metaTitle": {
       "source": "ALUX VS Others | ALUX Network",
@@ -3252,12 +3252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.hero.text": {
-      "source": "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it.",
-      "sourceHash": "52262ea8a3e006a4d7c6f3c00dabf38502dd62a82b132244b3d6354c93d57c1c",
-      "text": "Hãy hình dung một máy ảo logic duy nhất có thể chạy ở mọi nơi — trên blockchain công khai, cụm máy riêng tư và môi trường người dùng như điện thoại hay trình duyệt — đồng thời trừu tượng hóa trạng thái, luồng, sao chép và đồng thuận bên dưới. Nhà phát triển chỉ viết một chương trình đồng thời; nơi chương trình chạy trở thành lựa chọn cấu hình thay vì ràng buộc kiến trúc. Các phần của chương trình vẫn được commit cùng nhau thành một kết quả nguyên tử. Đó là Trừu tượng hóa máy ảo, và ALUX đang xây dựng mô hình này.",
+      "source": "Imagine one logical virtual machine that runs everywhere: on public blockchains, private clusters, phones and browsers. You write one concurrent program, and its parts commit together as one atomic result.",
+      "sourceHash": "110d2894de007d8e7a3a6ee4c8a125776fa4bfb77660eae418a93019ae4f11ea",
+      "text": "Hãy hình dung một máy ảo logic duy nhất chạy ở mọi nơi: trên blockchain công khai, cụm máy riêng tư, điện thoại và trình duyệt. Bạn chỉ viết một chương trình đồng thời, và các phần của nó được commit cùng nhau thành một kết quả nguyên tử.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.hero.title": {
       "source": "Building the global VM",
@@ -4556,12 +4556,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.2.combinations.3.technical": {
-      "source": "BlockGit DAG finality and block merge select a coherent result while long transactions remain replayable and verifiable.",
-      "sourceHash": "61550c5093ad930b88f7f6443650c0e0a2db11084ab9e9fa6c77664eda7f6ae1",
+      "source": "BlockGit DAG finality and block merge select a coherent result while Long Transactions remain replayable and verifiable.",
+      "sourceHash": "108bfec290f7d43b82752d906ad485c6caddc257f05f4938d272b952746da6c3",
       "text": "Tính chung cuộc của DAG BlockGit và việc hợp nhất block chọn một kết quả nhất quán, trong khi các giao dịch dài vẫn có thể phát lại và xác minh.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.2.combinations.3.title": {
       "source": "More work, bounded conflicts",
@@ -5324,12 +5324,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.6.items.0.1": {
-      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, even when the workflow runs for about 30 minutes. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
-      "sourceHash": "755f159b851633ea58ab36b0e302056d3fda460086aa70c69341ce85ba15a2b0",
-      "text": "Một quy trình khởi chạy nhiều agent song song. Một số agent gọi Claude API, trong khi các bước khác chờ người dùng nhập dữ liệu. Agent chính chỉ tiếp tục sau khi mọi nhánh hoàn tất, kể cả khi quy trình kéo dài khoảng 30 phút. Claude và dữ liệu người dùng nhập được kết nối ở lớp ứng dụng; ALUX cung cấp khả năng tạo nhánh bền vững, chờ, kết hợp, truyền capability và thực thi có thể phát lại.",
+      "source": "A workflow starts several agents in parallel. Some call the Claude API, while other steps wait for user input. The main agent continues only after every branch finishes, however long the workflow runs. Claude and user input connect at the application layer; ALUX provides durable fork, wait, join, capability passing, and replayable execution.",
+      "sourceHash": "442fcd2107e6f44f7b630846ec8991f54498d729b83715072ccc1fe4dbea7aa6",
+      "text": "Một quy trình khởi chạy nhiều agent song song. Một số agent gọi Claude API, trong khi các bước khác chờ người dùng nhập dữ liệu. Agent chính chỉ tiếp tục sau khi mọi nhánh hoàn tất, dù quy trình chạy lâu đến đâu. Claude và dữ liệu người dùng nhập được kết nối ở lớp ứng dụng; ALUX cung cấp khả năng tạo nhánh bền vững, chờ, kết hợp, truyền capability và thực thi có thể phát lại.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.6.items.1.0": {
       "source": "BTC Price Aggregation from Three Exchanges",
@@ -5412,20 +5412,20 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.0.0": {
-      "source": "Is ALUX just another faster L1?",
-      "sourceHash": "799f9ee5cdbb27ed66466bd6b2a870cb3ab16fcbff06e86eb658f43ef0ba9b93",
-      "text": "ALUX chỉ là một L1 nhanh hơn thôi sao?",
+      "source": "How is ALUX different from a faster L1?",
+      "sourceHash": "12af58320e77ef086dc903b1049c21ec2149287572df07423fa934e349eac580",
+      "text": "ALUX khác gì so với một L1 nhanh hơn?",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.0.1": {
-      "source": "No. Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
-      "sourceHash": "11adb65fa335cf45d8242c52f7bb560d93a05f7a0f4d63dd3d3386b667980ae3",
-      "text": "Không. L1 nhanh hơn tăng tốc cùng một mô hình trừu tượng: cập nhật trạng thái chỉ diễn ra một lần trong một block. ALUX là runtime đồng thời phi tập trung dành cho giao dịch dài, có thể chờ, tiếp tục, kết hợp qua nhiều channel hoặc chọn channel sẵn sàng trước; việc cập nhật trạng thái không còn bị giới hạn bởi ranh giới block. Thông qua kiến trúc GLVM — Trừu tượng hóa máy ảo — cùng một giao dịch logic được thiết kế để vượt khỏi ranh giới block, hướng tới ranh giới shard và hệ thống.",
+      "source": "Faster L1s accelerate the same abstraction: one-shot state updates that happen within one block. ALUX is a decentralized concurrent runtime for Long Transactions that can wait, resume, join across multiple channels, or select whichever channel becomes ready first; their state updates are no longer constrained by a block boundary. Through its GLVM architecture—Virtual Machine Abstraction—the same logical transaction is designed to extend beyond block boundaries toward shard and system boundaries.",
+      "sourceHash": "b013b31a100009fa3042783c70cc9623c5e801a11055c2c12db3ed21a4b1ea5c",
+      "text": "L1 nhanh hơn tăng tốc cùng một mô hình trừu tượng: cập nhật trạng thái chỉ diễn ra một lần trong một block. ALUX là runtime đồng thời phi tập trung dành cho giao dịch dài, có thể chờ, tiếp tục, kết hợp qua nhiều channel hoặc chọn channel sẵn sàng trước; việc cập nhật trạng thái không còn bị giới hạn bởi ranh giới block. Thông qua kiến trúc GLVM — Trừu tượng hóa máy ảo — cùng một giao dịch logic được thiết kế để vượt khỏi ranh giới block, hướng tới ranh giới shard và hệ thống.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.1.0": {
       "source": "What becomes possible on ALUX that ordinary smart contracts cannot do?",
@@ -5436,12 +5436,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.1.1": {
-      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for long-running jobs. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
-      "sourceHash": "d413c6111b1227eb5d9b78ea95f26f8dd09a3ce70967550fbd2a13c0d8b1f0e7",
-      "text": "ALUX mở rộng mô hình smart contract thành một engine thực thi bền vững, phi tập trung cho các tác vụ chạy lâu. Quy trình có thể chạy các tiến trình đồng thời, tạm dừng qua nhiều block, chờ công cụ hoặc con người bên ngoài, tiếp tục và kết hợp kết quả mà không để lộ trạng thái hoàn thành một phần. Các channel bên ngoài do runtime trung gian có thể tương tác với dịch vụ off-chain được hỗ trợ mà không cần phối hợp oracle và relayer riêng. Kiến trúc được thiết kế để mở rộng cùng mô hình nguyên tử theo chiều ngang, nhờ đó hiệu ứng xuyên shard được commit hoặc hủy cùng nhau; thực thi xuyên shard vẫn nằm trong lộ trình.",
+      "source": "ALUX extends the smart-contract model into a decentralized durable execution engine for Long Transactions. A workflow can run concurrent processes, suspend across blocks, wait for external tools or people, resume, and join results without exposing half-completed state. Runtime-mediated external channels can interact with supported off-chain services without separate oracle-and-relayer choreography. The architecture is designed to extend the same atomic model horizontally, so cross-shard effects commit or abort together; cross-shard execution remains on the roadmap.",
+      "sourceHash": "9bf848756a69cf2774b7722ef61e4d8a9119d2a1fe7b978e5cb7934e056e9592",
+      "text": "ALUX mở rộng mô hình smart contract thành một engine thực thi bền vững, phi tập trung cho giao dịch dài. Quy trình có thể chạy các tiến trình đồng thời, tạm dừng qua nhiều block, chờ công cụ hoặc con người bên ngoài, tiếp tục và kết hợp kết quả mà không để lộ trạng thái hoàn thành một phần. Các channel bên ngoài do runtime trung gian có thể tương tác với dịch vụ off-chain được hỗ trợ mà không cần phối hợp oracle và relayer riêng. Kiến trúc được thiết kế để mở rộng cùng mô hình nguyên tử theo chiều ngang, nhờ đó hiệu ứng xuyên shard được commit hoặc hủy cùng nhau; thực thi xuyên shard vẫn nằm trong lộ trình.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.2.0": {
       "source": "Why is ALUX built for AI agents?",
@@ -5452,12 +5452,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.2.1": {
-      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution.",
-      "sourceHash": "df333f66345d61258048f65cb633e52a05c3b00d8e55af7e07e078de81515eb5",
-      "text": "Agent trên blockchain vốn phù hợp với giao dịch dài. Gọi LLM hoặc công cụ cần thời gian; chờ người dùng phản hồi cũng vậy. Không thể ép quy trình này thành một lệnh gọi tức thời trong một block. ALUX cho phép giữ ngữ cảnh thực thi, tạm dừng, tiếp tục khi có đầu vào, phối hợp agent đồng thời và hoàn tất thông qua thực thi có thể phát lại.",
+      "source": "An on-chain agent is naturally a Long Transaction. Calling an LLM or a tool takes time; waiting for a human response also takes time. The workflow cannot be forced into an instant, one-block call. ALUX lets it preserve execution context, suspend, resume when inputs arrive, coordinate concurrent agents, and finalize through replayable execution. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "60e7a5967a8f4420d574ed99fe25b26da91d6232bad31f47565b092d0bf78dd6",
+      "text": "Agent trên blockchain vốn phù hợp với giao dịch dài. Gọi LLM hoặc công cụ cần thời gian; chờ người dùng phản hồi cũng vậy. Không thể ép quy trình này thành một lệnh gọi tức thời trong một block. ALUX cho phép giữ ngữ cảnh thực thi, tạm dừng, tiếp tục khi có đầu vào, phối hợp agent đồng thời và hoàn tất thông qua thực thi có thể phát lại. Chương trình trên ALUX được viết bằng Tolang, một ngôn ngữ lập trình gốc dành cho AI Agent: được thiết kế cho các quy trình chạy dài mà AI Agent thực hiện, và rất phù hợp để chính các agent viết ra.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.3.0": {
       "source": "What is Object Capability (OCAP)?",
@@ -5500,12 +5500,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.5.1": {
-      "source": "TVM runs EVM bytecode inside isolated sandboxes, so most EVM contracts can be migrated to ALUX with minimal changes. ALUX also presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
-      "sourceHash": "49ae7c5406ea4b32ea374ef2354de314b26f4ec2a9857ee052e1c3560c2b0a99",
-      "text": "TVM chạy bytecode EVM trong sandbox cô lập, vì vậy phần lớn hợp đồng EVM có thể chuyển sang ALUX với ít thay đổi. ALUX cũng cung cấp giao diện tương thích Ethereum thông qua một số phương thức JSON-RPC eth_* thường dùng.",
+      "source": "TVM runs EVM bytecode inside isolated sandboxes, and ALUX presents an Ethereum-compatible view through a set of commonly used eth_* JSON-RPC methods.",
+      "sourceHash": "de39c7a7ede8946b787e8b3314876d9786a1c772ae4015be4c8e95a3d971518c",
+      "text": "TVM chạy bytecode EVM trong sandbox cô lập, và ALUX cung cấp giao diện tương thích Ethereum thông qua một số phương thức JSON-RPC eth_* thường dùng.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.6.0": {
       "source": "Some other chains also claim to support cross-block transactions. How is ALUX different?",
@@ -5516,12 +5516,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "home.sections.9.items.6.1": {
-      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. Some asynchronous chains, including ICP and Rialo, lean on this model. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is true ACID atomicity across block heights.",
-      "sourceHash": "0b903c35ac399aec4fcbbaef8979f7d72f530e7b6bce101ffb21e39da45b9e96",
-      "text": "<strong>Từ khóa là tính nguyên tử.</strong><br><br><strong>Bù trừ / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Mỗi bước được commit cục bộ, trạng thái trung gian có thể quan sát, thao tác bù trừ cũng có thể thất bại, còn hiệu ứng bên ngoài không phải lúc nào cũng đảo ngược được. Đây là tính nhất quán cuối cùng. Một số blockchain bất đồng bộ, gồm ICP và Rialo, dựa vào mô hình này. Mô hình dễ triển khai hơn nhưng không phù hợp với ứng dụng cần bảo đảm ACID chặt chẽ hơn.<br><br><strong>Tất cả-hoặc-không-gì-cả của ALUX:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Không có gì được commit cho đến khi toàn bộ giao dịch commit. Khi hủy, các hiệu ứng chưa commit bị loại bỏ và không ai có thể quan sát trạng thái một phần. Đó là tính nguyên tử ACID thực sự xuyên nhiều độ cao block.",
+      "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is atomicity across block heights.",
+      "sourceHash": "69a6fec63973c69e4baa77570d30053b68fb8e2515816d68dd0d3d121f46c3f6",
+      "text": "<strong>Từ khóa là tính nguyên tử.</strong><br><br><strong>Bù trừ / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Mỗi bước được commit cục bộ, trạng thái trung gian có thể quan sát, thao tác bù trừ cũng có thể thất bại, còn hiệu ứng bên ngoài không phải lúc nào cũng đảo ngược được. Đây là tính nhất quán cuối cùng. Cách này dễ triển khai hơn nhưng không phù hợp với ứng dụng cần bảo đảm ACID chặt chẽ hơn.<br><br><strong>Tất cả-hoặc-không-gì-cả của ALUX:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Không có gì được commit cho đến khi toàn bộ giao dịch commit. Khi hủy, các hiệu ứng chưa commit bị loại bỏ và không ai có thể quan sát trạng thái một phần. Đó là tính nguyên tử xuyên nhiều độ cao block.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "home.sections.9.items.7.0": {
       "source": "Why is OCAP a stronger and composable security model?",
@@ -6252,12 +6252,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.hero.text": {
-      "source": "ALUX supports replayable long transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
-      "sourceHash": "05ee6e0f15d90c62d887620f8feb0cd27431a2e680e4618b34082998d2dc27a6",
+      "source": "ALUX supports replayable Long Transactions: independent tasks run together and transactions coordinate through messages. The booking scenario illustrates the target model for settling related cross-system effects as one atomic result.",
+      "sourceHash": "1e76a8cf387b873c50164546206f040730c3e4618cfc4245e96f6919770aae68",
       "text": "ALUX hỗ trợ giao dịch dài có thể phát lại: các tác vụ độc lập chạy cùng nhau và các giao dịch phối hợp qua thông điệp. Tình huống đặt phòng minh họa mô hình mục tiêu để quyết toán các hiệu ứng liên quan giữa nhiều hệ thống thành một kết quả nguyên tử.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.hero.title": {
       "source": "Runtime Lab",
@@ -6716,12 +6716,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.0.enables": {
-      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a long transaction wait and continue.",
-      "sourceHash": "2c87ad99cf37878498062d1242a2bb00dec93c110a9df48deba261d1cd963b6d",
+      "source": "More independent work finishes in the same amount of time. But parallelism alone cannot make those jobs exchange messages or let a Long Transaction wait and continue.",
+      "sourceHash": "1eefe36f53511d184e60129be59a487b5f8dd5037375adc017ba6e43f0bca175",
       "text": "Hoàn tất được nhiều công việc độc lập hơn trong cùng khoảng thời gian. Tuy nhiên, chỉ xử lý song song thì không thể giúp các công việc trao đổi thông điệp hoặc để giao dịch dài chờ rồi tiếp tục.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.0.how": {
       "source": "Parallel execution is native to ALUX's process calculus: transactions share no memory, and any interaction is confined to tuple-space channels. Independent transactions therefore advance in separate TVM lanes, while Block Merge resolves state overlap at commit time.",
@@ -6780,12 +6780,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.1.enables": {
-      "source": "A travel agent can keep one long transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
-      "sourceHash": "5327fc1321a85ad865a955553fd59a65216bcc55c2e26cc149f7599c1b7d4140",
+      "source": "A travel agent can keep one Long Transaction alive across blocks: it waits for room availability, an API response, or a user decision, then continues without blocking unrelated work.",
+      "sourceHash": "89b2c68754598b56208962749d092b1d3e7e2c519e714c0c65c7386b17ed7045",
       "text": "Agent du lịch có thể duy trì một giao dịch dài xuyên nhiều block: chờ phòng trống, phản hồi API hoặc quyết định của người dùng, rồi tiếp tục mà không chặn công việc không liên quan.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.1.how": {
       "source": "The waiting consume is stored as a resource in tuple space. A produce from another transaction matches it, triggering a COMM event that spawns the continuation and moves the Execution Context from Inactive back to Running. If more than one match is possible, ReplayTrie records the chosen COMM for deterministic replay.",
@@ -6844,12 +6844,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "parallelConcurrentComposable.modes.2.enables": {
-      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment.",
-      "sourceHash": "0f580b7881d2756edb08297e6b74ae39e89ffd04b5030ac16fb1bbcdab3d01ff",
-      "text": "Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán.",
+      "source": "The intended result is to avoid a half-finished booking such as money charged without a room, or a room held without payment. Effects on external systems, such as a payment provider, are not rolled back; all-or-nothing applies to ALUX state.",
+      "sourceHash": "c231c19074560cc39fd3557598992c24d06c14482bdfe2c4d14937059b024c57",
+      "text": "Mục tiêu là tránh tình trạng đặt phòng dở dang, chẳng hạn đã trừ tiền nhưng không có phòng hoặc đã giữ phòng nhưng chưa thanh toán. Hiệu ứng lên hệ thống bên ngoài, chẳng hạn nhà cung cấp thanh toán, sẽ không được hoàn tác; nguyên tắc tất cả-hoặc-không-gì-cả chỉ áp dụng cho trạng thái ALUX.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "parallelConcurrentComposable.modes.2.how": {
       "source": "The current runtime provides tuple-space coordination, scoped OCAP references, cross-block continuation, ReplayTrie, and Block Merge. End-to-end atomic composition across independent external systems remains a design target built from those primitives.",
@@ -7708,12 +7708,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "roadmapStatic.71": {
-      "source": "Implemented a mechanism to execute, wake up, pack, and replay long transactions spanning multiple blocks and finalization fringes (Completed)",
-      "sourceHash": "4cb56fe2ef6fa895ae19e0446443d4dfcd0f8af12e82b4ddbbe82d4da23d54d4",
+      "source": "Implemented a mechanism to execute, wake up, pack, and replay Long Transactions spanning multiple blocks and finalization fringes (Completed)",
+      "sourceHash": "34bf44efff86bd7e1c82ea1bbdcba478a6878016ef120380956b8e4ae4cb65ef",
       "text": "Triển khai cơ chế thực thi, đánh thức, đóng gói và phát lại giao dịch dài xuyên nhiều block cùng fringe hoàn tất (Đã hoàn thành)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "roadmapStatic.72": {
       "source": "Refactored the database module to improve performance and efficiency (In Progress)",
@@ -7988,12 +7988,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "team.sections.0.items.0.bio.1": {
-      "source": "That career left him with one conviction: the synchronous execution model has reached its end. ALUX is his answer. He led the design of its core stack:",
-      "sourceHash": "c95d232c645012573d536bc512a71ff8a901894ce4ef7da84a3a7ec50e5023c1",
-      "text": "Sự nghiệp đó để lại cho anh một niềm tin: mô hình thực thi đồng bộ đã đi đến hồi kết. ALUX là câu trả lời của anh. Anh dẫn dắt thiết kế stack cốt lõi:",
+      "source": "That career convinced him that the synchronous execution model had reached its limits. At ALUX he led the design of the core stack:",
+      "sourceHash": "35c6ec2dada2665beb64481caf3b12b0078af3c27e656168dc0af41b72cc9d9a",
+      "text": "Sự nghiệp đó giúp anh tin rằng mô hình thực thi đồng bộ đã chạm đến giới hạn. Tại ALUX, anh dẫn dắt thiết kế stack cốt lõi:",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "team.sections.0.items.0.closing.0": {
       "source": "Virtual machine, language, and consensus interlock into one system where concurrent execution and composability finally hold together — a protocol layer built for an open, composable economy of AI agents.",
@@ -8756,12 +8756,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "vs.sections.0.text": {
-      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime.",
-      "sourceHash": "bc5e280e8bd1663d18bae62e370fb1835e73baac7d6e59a3df5e90706c4fc826",
-      "text": "Khi đi vào môi trường sản xuất, AI agent không còn là những lệnh gọi đơn giản. Chúng chờ API và con người, phối hợp với agent khác, mang theo quyền hạn có phạm vi và cần lưu lại những gì đã xảy ra. ALUX cung cấp runtime dịch vụ phi tập trung cho các công việc đó.",
+      "source": "AI agents stop being simple calls once they enter production. They wait for APIs and people, coordinate with other agents, carry scoped authority, and need a record of what happened. ALUX gives that work a decentralized service runtime. Programs on ALUX are written in Tolang, an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "25d10e3e8bf13868e37864218e1d33a29863883f2b23adef674e165e13128a4f",
+      "text": "Khi đi vào môi trường sản xuất, AI agent không còn là những lệnh gọi đơn giản. Chúng chờ API và con người, phối hợp với agent khác, mang theo quyền hạn có phạm vi và cần lưu lại những gì đã xảy ra. ALUX cung cấp runtime dịch vụ phi tập trung cho các công việc đó. Chương trình trên ALUX được viết bằng Tolang, một ngôn ngữ lập trình gốc dành cho AI Agent: được thiết kế cho các quy trình chạy dài mà AI Agent thực hiện, và rất phù hợp để chính các agent viết ra.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.0.title": {
       "source": "<span class=\"title-line\">The Runtime Platform for</span><span class=\"title-line\">Persistent AI Agents</span>",
@@ -9036,12 +9036,12 @@
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
     },
     "vs.sections.1.outro": {
-      "source": "ALUX is not just AI on-chain. It is infrastructure for agent permissions, coordination, and traceable accountability.",
-      "sourceHash": "fc3f108ffd2b1e31aaa02c35c04593de8debece6f22f2c682f7be88c8ac360f6",
-      "text": "ALUX không chỉ đưa AI lên blockchain. Đây là hạ tầng cho quyền của agent, khả năng phối hợp và trách nhiệm giải trình có thể truy vết.",
+      "source": "ALUX is infrastructure for agent permissions, coordination, and traceable accountability.",
+      "sourceHash": "f37e111985e9275779cf8630228451f63b9d553ddc2554e48da79e15a4c36696",
+      "text": "ALUX là hạ tầng cho quyền của agent, khả năng phối hợp và trách nhiệm giải trình có thể truy vết.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 English copy revision."
     },
     "vs.sections.1.text": {
       "source": "Once agent work can actually stay alive, ALUX gives it three platform layers: permissions, coordination, and accountability.",
@@ -9670,10 +9670,10 @@
     "vs.sections.4.systems.0.title": {
       "source": "Robust",
       "sourceHash": "95d3e9d5c35d75d58e7ce3f8f50a0feb922a2dc79babcfb083b3af18a1e9d9cf",
-      "text": "Bền bỉ",
+      "text": "Bền bỉ (Robust)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 RISC initial kept readable with the English word in parentheses."
     },
     "vs.sections.4.systems.1.keywords.0": {
       "source": "LLM loop",
@@ -9734,10 +9734,10 @@
     "vs.sections.4.systems.1.title": {
       "source": "Intelligent",
       "sourceHash": "6e3403770c7528a1d20c9024b20c5bcbb6c9bfb83ca8fa371f98a13f06bd3ce4",
-      "text": "Thông minh",
+      "text": "Thông minh (Intelligent)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 RISC initial kept readable with the English word in parentheses."
     },
     "vs.sections.4.systems.2.keywords.0": {
       "source": "object capability",
@@ -9798,10 +9798,10 @@
     "vs.sections.4.systems.2.title": {
       "source": "Secure",
       "sourceHash": "1bced1d0ce55892e92065ce28610a61efc9b9a4d7b73d8d2beaf7088ad0d6592",
-      "text": "Bảo mật",
+      "text": "Bảo mật (Secure)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 RISC initial kept readable with the English word in parentheses."
     },
     "vs.sections.4.systems.3.keywords.0": {
       "source": "cross-company delegation",
@@ -9854,10 +9854,10 @@
     "vs.sections.4.systems.3.title": {
       "source": "Connected",
       "sourceHash": "22965568d22a14ee17af055d2870b50afcfe9fd94a83eec3196e266932297bb2",
-      "text": "Kết nối",
+      "text": "Kết nối (Connected)",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:14:22.395Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 RISC initial kept readable with the English word in parentheses."
     },
     "vs.sections.4.text": {
       "source": "Production-grade agents need a body, a brain, an immune system, and a social layer. Intelligence is only one part of the machine; the runtime must keep work alive, contain risk, and connect work across organizations.",
