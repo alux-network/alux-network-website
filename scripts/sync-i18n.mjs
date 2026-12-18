@@ -35,7 +35,7 @@ const publishGroups = {
   glvm: ["glvm."],
   team: ["team."],
   roadmap: ["roadmap.", "roadmapStatic."],
-  community: ["community."], media: ["media."],
+  community: ["community."], media: ["media."], devs: ["devs."],
   common: ["ui.", "inlineUiLabels.", "capabilityFlowLabels."]
 };
 
@@ -205,6 +205,7 @@ async function loadEnglishSource() {
     roadmap: exported.pages.roadmap.en,
     community: exported.pages.community.en,
     media: exported.pages.media.en,
+    devs: exported.pages.devs.en,
     roadmapStatic: extractStaticPageText(roadmapHtml),
     homeHeroActions: exported.homeHeroActions.en,
     ui: exported.ui.en,

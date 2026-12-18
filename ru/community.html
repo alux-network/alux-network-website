@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "developers"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -117,6 +117,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
             <a href="/ru/alux-vs-others" data-nav="learnAlux">ALUX и другие системы</a>
           </div>
         </div>
+        <a href="/ru/developers" data-nav="devs">Разработчикам</a>
         <a href="/ru/team" data-nav="team">Команда</a>
         <a href="/ru/roadmap" data-nav="roadmap">План развития</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Ещё</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Обозреватель</a><a href="/ru/community" data-nav="community" class="active-link" aria-current="page">Сообщество</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Блог</a><a href="/ru/media" data-nav="media">Медиа</a></div></div>
@@ -132,7 +133,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Авторские права © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/ru/community.js?v=d53c3b0c3856"></script>
+<script defer src="/i18n/runtime/ru/community.js?v=e995b1fcc950"></script>
 <script defer src="/script.js?v=20261213-community-join"></script>
 </body>
 </html>

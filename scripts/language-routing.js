@@ -10,7 +10,7 @@
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "developers"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);

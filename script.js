@@ -27,6 +27,7 @@ const ui = {
       home: "Home",
       vs: "For AI Agents",
       learn: "Learn",
+      devs: "Devs",
       tools: "Tools",
       more: "More",
       community: "Community",
@@ -58,7 +59,7 @@ const supportedLanguages = new Set(window.ALUX_LOCALES.map(locale => locale.code
 const homeHeroActions = {
   en: [
     { label: "Read the Thesis →", href: "alux-vs-others.html", variant: "primary" },
-    { label: "Start Building →", href: "https://github.com/alux-network", variant: "secondary" }
+    { label: "Start Building →", href: "developers.html", variant: "secondary" }
   ]
 };
 
@@ -85,7 +86,6 @@ const pageData = {
     hero: {
       eyebrow: "ALUX Network",
       title: "Building the global VM",
-      developerDiscordLabel: "Developer Discord",
       loop: "",
       text: "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it."
     },
@@ -1021,8 +1021,38 @@ const mediaPage = {
   hero: { title: "Media" },
   sections: [{ type: "mediaDirectory" }]
 };
+const devsPage = {
+  metaTitle: "Devs | ALUX Network",
+  metaDescription: "Learn Tolang and find ALUX developer resources.",
+  sections: [{
+    type: "devsDirectory",
+    eyebrow: "For developers",
+    introTitle: "Build with Tolang",
+    introText: "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+    guideAction: "Read the guide",
+    discordAction: "Join the developer Discord",
+    codeCaption: "A complete Tolang program: create a channel, send a value, receive it.",
+    featuresTitle: "Built for agent workflows",
+    featureOneTitle: "Orchestrate workflows",
+    featureOneText: "Wait for several inputs to arrive together, or continue with whichever arrives first.",
+    featureTwoTitle: "Capability security",
+    featureTwoText: "Code can use only what it has been explicitly given, and capabilities cannot be forged.",
+    featureThreeTitle: "Waiting is stored as data",
+    featureThreeText: "A suspended program is saved as data, not held in memory, so it can wait as long as it needs.",
+    featureFourTitle: "Resume on another machine",
+    featureFourText: "A suspended program can continue on a different node of the network.",
+    resourcesTitle: "Resources",
+    guideTitle: "ALUX Programming",
+    guideText: "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+    discordTitle: "Developer Discord",
+    discordText: "Ask questions and share what you build. Start in #getting-started.",
+    githubTitle: "GitHub",
+    githubText: "Public repositories, specifications and examples from the ALUX team."
+  }]
+};
 const pages = {
   media: { en: mediaPage },
+  devs: { en: devsPage },
   community: { en: communityPage },
   home: { en: pageData.home },
   vs: {},
@@ -1863,7 +1893,7 @@ function applyGeneratedSiteI18n() {
       "parallelConcurrentComposable",
       "glvm",
       "team",
-      "roadmap", "community", "media"
+      "roadmap", "community", "media", "devs"
     ].forEach((pageKey) => {
       const pageSet = pages[pageKey];
       if (!pageSet || !pageSet.en) return;
@@ -2301,6 +2331,7 @@ function renderHomeHeroText(value = "", lang = "en") {
 function renderHero(hero, lang) {
   if (currentPage === "media") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
   if (currentPage === "community") return `<h1 class="sr-only">${escapeAttribute(hero.title)}</h1>`;
+  if (currentPage === "devs") return "";
   if (!hero || hero.hidden) return "";
   const renderHeroCopy = (value = "") => escapeAttribute(value).split(/\n+/).join("<br>");
   const loop = hero.loop ? `<p class="hero-loop">${renderHeroCopy(hero.loop)}</p>` : "";
@@ -2317,9 +2348,8 @@ function renderHero(hero, lang) {
     const actions = (homeHeroActions[lang] || homeHeroActions.en)
       .map(({ label, href, variant }) => `<a class="button ${variant}" href="${href}" ${href.startsWith("http") ? 'target="_blank" rel="noreferrer"' : ""}>${label}</a>`)
       .join("");
-    const developerDiscord = `<a class="home-hero-developer-link" href="${developerDiscordUrl}" target="_blank" rel="noreferrer">${escapeAttribute(hero.developerDiscordLabel)} <span aria-hidden="true">↗</span></a>`;
 
-    return `<section class="hero hero-home fade-in"><div class="hero-home-unified"><div class="lego-skyline" aria-hidden="true"><div class="sky-orb orb-sun"></div><div class="sky-orb orb-moon"></div><div class="lego-cloud cloud-a"></div><div class="lego-cloud cloud-b"></div><div class="floating-island island-a"><span class="stone-base"></span><span class="brick-tower tower-red"></span><span class="brick-tower tower-blue"></span><span class="brick-bridge bridge-a"></span></div><div class="floating-island island-b"><span class="stone-base"></span><span class="brick-tower tower-yellow"></span><span class="brick-tower tower-green"></span><span class="brick-bridge bridge-b"></span></div><div class="floating-island island-c"><span class="stone-base"></span><span class="brick-tower tower-purple"></span><span class="brick-tower tower-orange"></span></div><div class="loose-brick loose-a"></div><div class="loose-brick loose-b"></div><div class="loose-brick loose-c"></div></div><div class="hero-copy hero-home-copy">${eyebrow}<h1${titleClass}>${title}</h1>${loop}${text}<div class="hero-actions home-hero-actions">${actions}${developerDiscord}</div></div></div></section>`;
+    return `<section class="hero hero-home fade-in"><div class="hero-home-unified"><div class="lego-skyline" aria-hidden="true"><div class="sky-orb orb-sun"></div><div class="sky-orb orb-moon"></div><div class="lego-cloud cloud-a"></div><div class="lego-cloud cloud-b"></div><div class="floating-island island-a"><span class="stone-base"></span><span class="brick-tower tower-red"></span><span class="brick-tower tower-blue"></span><span class="brick-bridge bridge-a"></span></div><div class="floating-island island-b"><span class="stone-base"></span><span class="brick-tower tower-yellow"></span><span class="brick-tower tower-green"></span><span class="brick-bridge bridge-b"></span></div><div class="floating-island island-c"><span class="stone-base"></span><span class="brick-tower tower-purple"></span><span class="brick-tower tower-orange"></span></div><div class="loose-brick loose-a"></div><div class="loose-brick loose-b"></div><div class="loose-brick loose-c"></div></div><div class="hero-copy hero-home-copy">${eyebrow}<h1${titleClass}>${title}</h1>${loop}${text}<div class="hero-actions home-hero-actions">${actions}</div></div></div></section>`;
   }
 
   return `<section class="hero hero-simple fade-in"><div class="hero-copy">${eyebrow}<h1>${title}</h1>${text}</div></section>`;
@@ -2374,14 +2404,26 @@ function sanitizeRenderedExternalProjectNames(root, lang) {
 const LOCALIZED_UNBREAKABLE_PHRASES = /HTTPS GET|Block Merge|JSON-RPC|Tuple-space|ReplayTrie|BlockGit|Web (?:2(?:\.0)?|3)|\d+(?:\u202F)?天|客户虚拟机(?:（Guest VM）)?|受明确权限约束的服务|受权限约束的服务|应用边界之下|执行上下文之外|共同组成|系统边界|应用之下|字节码执行引擎|元组空间虚拟机|并发执行模型|数据本地性|执行载体|运行时模块|物理基础设施|客户端设备|面向开发者|能力检查|协调模型|执行机制|工作负载|AI 智能体|其他系统|指向 Bob 记录|必要的对象能力|身份权限|不可伪造能力引用|其他人员记录|其他资源|不可伪造的引用|不可伪造引用|基于身份的环境权限|采用对象能力后|端到端原子组合|非确定性选择|全局逻辑虚拟机|世界操作系统|系统继续扩展|生产规模部署|生产部署|访问权限|财务档案|模型层防御|控制机制|链下副作用|授权路径|后续执行|保留延续，?|永久领导者|完整系统|执行过程|状态变化|逻辑执行层|多台物理机器|逻辑世界|跨环境|部署范围|去中心化|并发运行时|执行环境|个人设备|确定性重放|显式对象能力|最小授权原则|跨底座产品化|跨分片执行|源码已包含|共同结算|最终状态|执行上下文|局部提交|提前完成最终确认。?|完成最终确认|最终确认|元组空间|区块链|对象能力|字节码|另一位|发动机|虚拟机|显式能力|环境权限|运行时能力|能力引用|架构扩展中|当前基础|不只需要|一个结果|服务原生公链|有边界的权限|原地重启|真正需要的权限|仍可能|复制|机制|具备|约束|之下|用户|人员|密钥|合并|引擎|ALUX|GLVM|TVM|COMM|OCAP|POLA|EVM|TSAC|WASM|CEO|Bob|Alice|Carol|旨在(?=把多个物理环境中的 TVM)|这些(?=执行转化为)|具体机制(?=，并明确标出)/g;
 
 function protectChineseSemanticWords(root, lang) {
-  if (lang !== "zh" || typeof Intl?.Segmenter !== "function") return;
+  if ((lang !== "zh" && lang !== "zh-hant") || typeof Intl?.Segmenter !== "function") return;
 
-  const segmenter = new Intl.Segmenter("zh-CN", { granularity: "word" });
+  const segmenter = new Intl.Segmenter(lang === "zh-hant" ? "zh-Hant" : "zh-CN", { granularity: "word" });
 
   getTextNodes(root).forEach((node) => {
     if (node.parentElement?.closest(".technical-token, .no-break-token")) return;
 
-    const segments = [...segmenter.segment(node.nodeValue || "")];
+    const segments = [...segmenter.segment(node.nodeValue || "")].reduce((merged, part) => {
+      // Keep "一个/一個" with the single character next to it: 另一个, 一个值.
+      const prev = merged[merged.length - 1];
+      const isHan = (value) => /^[\u3400-\u9fff]+$/u.test(value);
+      const isOne = (value) => value === "一个" || value === "一個";
+      if (prev && isHan(prev.segment) && isHan(part.segment) &&
+        ((isOne(part.segment) && [...prev.segment].length === 1) || (isOne(prev.segment) && [...part.segment].length === 1))) {
+        merged[merged.length - 1] = { segment: prev.segment + part.segment, isWordLike: true };
+      } else {
+        merged.push({ segment: part.segment, isWordLike: part.isWordLike });
+      }
+      return merged;
+    }, []);
     const hasMultiCharacterWord = segments.some(({ segment, isWordLike }) =>
       isWordLike &&
       /[\u3400-\u9fff]/u.test(segment) &&
@@ -4159,6 +4201,28 @@ function renderSocialChannelIcon(label) {
 }
 
 function renderSection(section, index = -1) {
+  if (section.type === "devsDirectory") {
+    const e = escapeAttribute;
+    const guideUrl = "https://alux-network.github.io/alux-programming/";
+    const bookIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>`;
+    const resources = [
+      [guideUrl, bookIcon, section.guideTitle, section.guideText],
+      [developerDiscordUrl, renderSocialChannelIcon("Discord"), section.discordTitle, section.discordText],
+      ["https://github.com/alux-network", renderSocialChannelIcon("GitHub"), section.githubTitle, section.githubText]
+    ];
+    const features = [
+      [section.featureOneTitle, section.featureOneText],
+      [section.featureTwoTitle, section.featureTwoText],
+      [section.featureThreeTitle, section.featureThreeText],
+      [section.featureFourTitle, section.featureFourText]
+    ];
+    const code = [
+      `<span class="tk">let</span> x;               <span class="tc">// a channel</span>`,
+      `x <span class="to">!</span> <span class="tn">43434</span>;           <span class="tc">// send a value</span>`,
+      `<span class="to">?</span> (y <span class="to">&lt;-</span> x) y.<span class="tf">log</span>()   <span class="tc">// receive and log it</span>`
+    ].join("\n");
+    return `<div class="devs-page"><section class="devs-hero"><div class="devs-hero-copy"><span class="devs-eyebrow">${e(section.eyebrow)}</span><h1>${e(section.introTitle)}</h1><p>${e(section.introText)}</p><div class="devs-actions"><a class="devs-btn devs-btn--solid" href="${guideUrl}" target="_blank" rel="noreferrer">${e(section.guideAction)}</a><a class="devs-btn devs-btn--ghost" href="${developerDiscordUrl}" target="_blank" rel="noreferrer">${e(section.discordAction)}</a></div></div><figure class="devs-code"><div class="devs-code-bar" dir="ltr"><span class="devs-code-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="devs-code-file">channels.to</span></div><pre dir="ltr" translate="no"><code>${code}</code></pre><figcaption>${e(section.codeCaption)}</figcaption></figure></section><section class="devs-features"><h2>${e(section.featuresTitle)}</h2><div class="devs-feature-grid">${features.map(([title, text], i) => `<article class="devs-feature"><span class="devs-feature-num">0${i + 1}</span><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join("")}</div></section><section class="devs-resources"><h2>${e(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, icon, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><span class="devs-card-icon">${icon}</span><span class="devs-card-copy"><strong><bdi>${e(title)}</bdi></strong><span>${e(text)}</span></span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
+  }
   if (section.type === "mediaDirectory") {
     const channels = pageData.home.sections.find(item => item.type === "links");
     const names = ["X", "YouTube", "WeChat Channels", "Instagram", "Facebook", "LinkedIn"];
@@ -4749,7 +4813,7 @@ function updateActiveNavigation() {
     glvm: "glvm.html",
     team: "team.html",
     roadmap: "roadmap.html",
-    community: "community.html", media: "media.html"
+    community: "community.html", media: "media.html", devs: "developers.html"
   };
   const activeHref = activeHrefByPage[currentPage];
   const learnPages = new Set(["glvm", "aluxVsOthers", "parallelConcurrentComposable"]);
@@ -4887,6 +4951,10 @@ function renderPage(lang, { restoreAnchor = true } = {}) {
 
   sanitizeRenderedExternalProjectNames(pageContent, lang);
   protectLocalizedTechnicalTokens(pageContent, lang);
+  // Developers page: Chinese lines wrap between words, never inside one.
+  if (currentPage === "devs") {
+    pageContent.querySelectorAll(".devs-page :is(h1, h2, h3, p, figcaption, .devs-card-copy span)").forEach((node) => protectChineseSemanticWords(node, lang));
+  }
   isolateArabicTechnicalRuns(pageContent, lang);
   document.querySelectorAll("a[href]").forEach((link) => {
     const targetLanguage = link.dataset.lang || lang;

@@ -9,12 +9,17 @@ const source=await fs.readFile(path.join(root,'script.js'),'utf8');
 const translations=await fs.readFile(path.join(root,'i18n/site.generated.js'),'utf8');
 const routing=localeBootstrap+await fs.readFile(path.join(root,'scripts/language-routing.js'),'utf8');
 const roadmapTemplate=await fs.readFile(path.join(root,'scripts/templates/roadmap.html'),'utf8');
-const files=['index.html','for-ai-agents.html','glvm.html','alux-vs-others.html','runtime-lab.html','team.html','roadmap.html','community.html','media.html'];
+const files=['index.html','for-ai-agents.html','glvm.html','alux-vs-others.html','runtime-lab.html','team.html','roadmap.html','community.html','media.html','developers.html'];
 const checkOnly=process.argv.includes('--check');
 const selectedArg=process.argv.find(arg=>arg.startsWith('--lang='));
 const renderLanguages=selectedArg?selectedArg.slice(7).split(','):languages;
 if(renderLanguages.some(language=>!languages.includes(language)))throw Error('Unknown language filter');
 const media=JSON.parse(await fs.readFile(path.join(root,'scripts/optimized-media.json'),'utf8'));
+// Bump a card here when its image is replaced, so share caches fetch the new one.
+const shareVersions=JSON.parse(await fs.readFile(path.join(root,'scripts/share-card-versions.json'),'utf8'));
+// Team names use Latin Extended letters such as ć. With font-display: optional the
+// subset must be ready at first paint, or Chrome draws c and the accent separately.
+const latinExtFont=(await fs.readFile(path.join(root,'fonts.css'),'utf8')).match(/font-family: 'Inter';[^}]*?url\((\/assets\/fonts\/[^)]+\.woff2)\)[^}]*?unicode-range: U\+0100-02BA/)[1];
 async function emit(target,content){
  const existing=await fs.readFile(target,'utf8').catch(()=>null);
  if(existing!==content){if(checkOnly)stale.push(path.relative(root,target));else{await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,content,'utf8');}}
@@ -100,8 +105,11 @@ for(const file of files){
   html=html.replace(/\s*<a\b[^>]*data-nav="blog"[^>]*>[^<]*<\/a>/g,'');
   const moreMenu='<div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">More</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Explorer</a><a href="/community" data-nav="community">Community</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Blog</a><a href="/media" data-nav="media">Media</a></div></div>';
   html=html.replace(/(<a\b[^>]*data-nav="roadmap"[^>]*>[^<]*<\/a>)/,'$1\n        '+moreMenu);
+  // Devs sits at the top level, after Learn.
+  html=html.replace(/\s*<a\b[^>]*data-nav="devs"[^>]*>[^<]*<\/a>/g,'');
+  html=html.replace(/(\n\s*)(<a\b[^>]*data-nav="team")/,'$1<a href="/developers" data-nav="devs">Devs</a>$1$2');
   html=html.replace(/(<[^>]+data-nav="([^"]+)"[^>]*>)[^<]*/g,(_,open,key)=>open+escape(chrome.nav[key]));
-  const navPages={home:'home',vs:'vs',learnGlvm:'glvm',learnPcc:'parallelConcurrentComposable',learnAlux:'aluxVsOthers',team:'team',roadmap:'roadmap'};
+  const navPages={home:'home',vs:'vs',learnGlvm:'glvm',learnPcc:'parallelConcurrentComposable',learnAlux:'aluxVsOthers',team:'team',roadmap:'roadmap',devs:'devs'};
   html=html.replace(/<a\b[^>]*data-nav="([^"]+)"[^>]*>/g,(tag,key)=>{
    const active=navPages[key]===page || ((key==='community'||key==='media')&&key===page);
    let classes=(tag.match(/\bclass="([^"]*)"/)?.[1]||'').split(/\s+/).filter(c=>c&&c!=='active-link');
@@ -122,7 +130,7 @@ for(const file of files){
   html=html.replace(/(<meta property="og:locale" content=")[^"]*/,'$1'+ogLocale);
   // Share crawlers read the static head without running the language/runtime JS.
   const shareSlug=file==='index.html'?'home':file.replace(/\.html$/,'');
-  const shareImage='https://www.alux.network/assets/social/pages/'+language+'/'+shareSlug+'.jpg?v='+(page==='home'?'20261113':'20261103');
+  const shareImage='https://www.alux.network/assets/social/pages/'+language+'/'+shareSlug+'.jpg?v='+(shareVersions.cards[language+'/'+shareSlug]||(page==='home'?shareVersions.home:shareVersions.default));
   const shareMeta={
    'og:type':'website','og:site_name':'ALUX Network','og:locale':ogLocale,
    'og:url':canonical,'og:title':result.page.metaTitle,'og:description':result.page.metaDescription,
@@ -168,12 +176,18 @@ for(const file of files){
     .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261213-community-discord');
   }
   if(page==='home'){
-   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-developer-discord')
-    .replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261213-developer-discord');
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-developers')
+    .replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261218-developers');
    html=html.replace(/\s*<link rel="preload"[^>]*data-home-media[^>]*>/g,'');
    const preloads=['assets/home/hero/alux-hero-3d-upper-brick.png','assets/home/hero/alux-hero-3d-lower-assembly.png'].map(name=>'<link rel="preload" as="image" type="image/webp" href="/'+media[name]+'" fetchpriority="high"'+' data-home-media>').join('\n');
    html=html.replace(/\s*<\/head>/,'\n'+preloads+'\n</head>');
   }
+  if(page==='devs'){
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-devs-wrap2')
+    .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs-wrap');
+  }
+  html=html.replace(/\s*<link rel="preload"[^>]*data-team-font[^>]*>/g,'');
+  if(page==='team')html=html.replace(/\s*<\/head>/,'\n<link rel="preload" as="font" type="font/woff2" href="'+latinExtFont+'" crossorigin data-team-font>\n</head>');
   if(page==='glvm'){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-execution')
     .replace(/glvm-story\.css\?v=[^"\s]+/g,'glvm-story.css?v=20261213-execution-colors');

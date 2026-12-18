@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { translatedLocales } from './locales.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const shareVersions = JSON.parse(await fs.readFile(path.join(rootDir, "scripts/share-card-versions.json"), "utf8"));
 const activePages = [
   "index.html",
   "for-ai-agents.html",
@@ -11,7 +12,7 @@ const activePages = [
   "alux-vs-others.html",
   "runtime-lab.html",
   "team.html",
-  "roadmap.html", "community.html", "media.html"
+  "roadmap.html", "community.html", "media.html", "developers.html"
 ];
 const compatibilityPage = "parallel-concurrent-composable.html";
 const allPages = [...activePages, ...translatedLocales.flatMap(locale => activePages.map(page => `${locale.code}/${page}`)), compatibilityPage];
@@ -88,7 +89,7 @@ for (const page of allPages) {
     const lang = page.includes('/') ? page.split('/')[0] : 'en';
     const slug = path.basename(page,'.html').replace(/^index$/,'home');
     const relative = `assets/social/pages/${lang}/${slug}.jpg`;
-    const image = `https://www.alux.network/${relative}?v=${slug === 'home' ? '20261113' : '20261103'}`;
+    const image = `https://www.alux.network/${relative}?v=${shareVersions.cards[`${lang}/${slug}`] || (slug === 'home' ? shareVersions.home : shareVersions.default)}`;
     for(const key of ['og:image','og:image:secure_url','twitter:image']) {
       if(meta(key)!==image) errors.push(`${page}: incorrect ${key} language/page mapping`);
     }

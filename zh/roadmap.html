@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "developers"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -118,6 +118,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
             <a href="/zh/alux-vs-others" data-nav="learnAlux">ALUX VS 其它</a>
           </div>
         </div>
+        <a href="/zh/developers" data-nav="devs">开发者</a>
         <a href="/zh/team" data-nav="team">团队</a>
         <a href="/zh/roadmap" data-nav="roadmap" class="active-link" aria-current="page">路线图</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">更多</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">区块链浏览器</a><a href="/zh/community" data-nav="community">社区</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">博客</a><a href="/zh/media" data-nav="media">媒体</a></div></div>
@@ -171,10 +172,10 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
               <div class="roadmap-status-row"><span class="roadmap-status-chip roadmap-status-chip--planned">计划中</span></div>
             </div>
             <ul class="roadmap-bullet-list">
-              <li>实现逻辑时钟和隔离级别强制<span class="technical-token">机制</span><span class="roadmap-item-status">（WIP）</span></li>
-              <li>类 GDB 的 <span class="technical-token">TVM</span> 调试与可观测性工具<span class="roadmap-item-status">（WIP）</span></li>
-              <li>完成成本核算模型<span class="roadmap-item-status">（WIP）</span></li>
-              <li>集成以太坊工具链<span class="roadmap-item-status">（WIP）</span></li>
+              <li>实现逻辑时钟和隔离级别强制<span class="technical-token">机制</span><span class="roadmap-item-status">（开发中）</span></li>
+              <li>类 GDB 的 <span class="technical-token">TVM</span> 调试与可观测性工具<span class="roadmap-item-status">（开发中）</span></li>
+              <li>完成成本核算模型<span class="roadmap-item-status">（开发中）</span></li>
+              <li>集成以太坊工具链<span class="roadmap-item-status">（开发中）</span></li>
               <li>实现并测试权益证明（PoS）合约<span class="roadmap-item-status">（计划中）</span></li>
               <li>实现同步与故障恢复<span class="technical-token">机制</span><span class="roadmap-item-status">（计划中）</span></li>
               <li>实现垃圾回收<span class="roadmap-item-status">（计划中）</span></li>
@@ -417,7 +418,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
       <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Copyright © 2026 Foundation ALUX</p></div>
     </footer>
   </div>
-<script defer src="/i18n/runtime/zh/roadmap.js?v=5ba25f9e2c8d"></script>
+<script defer src="/i18n/runtime/zh/roadmap.js?v=6b7dbdf55bc3"></script>
 <script defer src="/script.js?v=20261212-market-priority"></script>
 </body>
 </html>

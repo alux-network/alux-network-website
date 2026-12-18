@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:32:57.658Z",
+  "generatedAt": "2026-12-17T19:48:48.275Z",
   "source": "script.js:all active English page and shared UI data; scripts/templates/roadmap.html static roadmap text nodes",
   "entries": {
     "aluxVsOthers.article.closingText": {
@@ -493,6 +493,102 @@
     "community.sections.0.languages": {
       "source": "Language communities",
       "sourceHash": "a6e3decadd031b8a6eb21b75759ae14737eace78a59f0ba4645cd78070e6321e"
+    },
+    "devs.metaDescription": {
+      "source": "Learn Tolang and find ALUX developer resources.",
+      "sourceHash": "96c2a1eccb1a0719f84ed404b942444aed02fa5d2564e55d9d54906891498ee2"
+    },
+    "devs.metaTitle": {
+      "source": "Devs | ALUX Network",
+      "sourceHash": "9498fb71e88e3d5b96616c0dbf563dd0bce254e7632b710ef1b62305926d9e4f"
+    },
+    "devs.sections.0.codeCaption": {
+      "source": "A complete Tolang program: create a channel, send a value, receive it.",
+      "sourceHash": "b4aac9cdc424f619667158b2a238e2772f01e6ff67ec088af8fc6ff0e29fe3aa"
+    },
+    "devs.sections.0.discordAction": {
+      "source": "Join the developer Discord",
+      "sourceHash": "d9ea9cd9b2518aa216731b5e72e5e736c81c055a4c7f1f8c07c040047160ea76"
+    },
+    "devs.sections.0.discordText": {
+      "source": "Ask questions and share what you build. Start in #getting-started.",
+      "sourceHash": "2c943d1eb017b7742fdcbd3fbcebb095a79094da7e5fa80b83fb4ec574266be3"
+    },
+    "devs.sections.0.discordTitle": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124"
+    },
+    "devs.sections.0.eyebrow": {
+      "source": "For developers",
+      "sourceHash": "6f79cf5c144a1612ca05475a74076290358df89c198c6fafffdb22e31c0e2870"
+    },
+    "devs.sections.0.featureFourText": {
+      "source": "A suspended program can continue on a different node of the network.",
+      "sourceHash": "b43010639daba6e9b41b32609f9fd409b41614c41791d38e6575dc091636f4b3"
+    },
+    "devs.sections.0.featureFourTitle": {
+      "source": "Resume on another machine",
+      "sourceHash": "4181f662ab6ddcfe7b14add343cd8d68210f0d1ee1c1ecd535b085c04868a1a8"
+    },
+    "devs.sections.0.featureOneText": {
+      "source": "Wait for several inputs to arrive together, or continue with whichever arrives first.",
+      "sourceHash": "62d3a3b5fa479538295a3ac4f8a812757d6d17614d65c4136d70754cefd81b2b"
+    },
+    "devs.sections.0.featureOneTitle": {
+      "source": "Orchestrate workflows",
+      "sourceHash": "8f38b861b82357a85ac3156c294b80462fb1b4385a91d46bf08fff8c4104dffe"
+    },
+    "devs.sections.0.featuresTitle": {
+      "source": "Built for agent workflows",
+      "sourceHash": "99c7fff04114721d5e54f2911c922481a15642aea3ef1df32cf0bab3ace4b90a"
+    },
+    "devs.sections.0.featureThreeText": {
+      "source": "A suspended program is saved as data, not held in memory, so it can wait as long as it needs.",
+      "sourceHash": "201183af5c9c0cbd78eac4d1bdae03bc635057fd155507959e46e4f4e4de244e"
+    },
+    "devs.sections.0.featureThreeTitle": {
+      "source": "Waiting is stored as data",
+      "sourceHash": "a96b8b5526f0a59760dacb2fee6e178a6d13b8ebf112884e74bc5e9b09114c3b"
+    },
+    "devs.sections.0.featureTwoText": {
+      "source": "Code can use only what it has been explicitly given, and capabilities cannot be forged.",
+      "sourceHash": "7428f989bc77330a26b7463e0f353ab83de2c880005a22972062f93aaa15f1e2"
+    },
+    "devs.sections.0.featureTwoTitle": {
+      "source": "Capability security",
+      "sourceHash": "632ed03f4f750ca97ff9c052c241c615b6505cd7be4cd27378351f856d2faa1f"
+    },
+    "devs.sections.0.githubText": {
+      "source": "Public repositories, specifications and examples from the ALUX team.",
+      "sourceHash": "25b85186d7f778fd18838d69f9b5a80448cd14c6b7a0f4f7fa3fc82f463af5a9"
+    },
+    "devs.sections.0.githubTitle": {
+      "source": "GitHub",
+      "sourceHash": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb"
+    },
+    "devs.sections.0.guideAction": {
+      "source": "Read the guide",
+      "sourceHash": "83b3b277abbf82ba7b69a28ff551233716ba12660654e5889d4a48d495425af1"
+    },
+    "devs.sections.0.guideText": {
+      "source": "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+      "sourceHash": "a9eba64026eb9faf73cf12e0ff5f58fbf18be99c34fc193014319bc9dcdb194f"
+    },
+    "devs.sections.0.guideTitle": {
+      "source": "ALUX Programming",
+      "sourceHash": "9ce4a7a1cebeedf814e6ac8170030f03636c010dafe72ff6c8f0d0fee5215ab5"
+    },
+    "devs.sections.0.introText": {
+      "source": "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "5c24dfa2cbf4aa5835dc540f790cf47dd5feb4e1382d98157fe3ddba6ae4d52c"
+    },
+    "devs.sections.0.introTitle": {
+      "source": "Build with Tolang",
+      "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de"
+    },
+    "devs.sections.0.resourcesTitle": {
+      "source": "Resources",
+      "sourceHash": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735"
     },
     "glvm.architecture.eyebrow": {
       "source": "Three-layer architecture",
@@ -1525,10 +1621,6 @@
     "glvm.status.title": {
       "source": "The core runtime is taking shape as GLVM expands across environments",
       "sourceHash": "2d5d543bc0b7f78bd7468608b6639e4fb3439b6388af22437db2ecbfbb365d5b"
-    },
-    "home.hero.developerDiscordLabel": {
-      "source": "Developer Discord",
-      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124"
     },
     "home.hero.eyebrow": {
       "source": "ALUX Network",
@@ -4121,6 +4213,10 @@
     "ui.nav.cta": {
       "source": "Contact Us",
       "sourceHash": "98b67063cf8e584d75e53b88472ee85473e01e0ea16f29ece9cc98f4a2710494"
+    },
+    "ui.nav.devs": {
+      "source": "Devs",
+      "sourceHash": "b168fc2babd96aa258ce72ee524846cad44e1a635574e8ecb1dc80437d0e54ea"
     },
     "ui.nav.explorer": {
       "source": "Explorer",

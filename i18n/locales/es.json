@@ -981,6 +981,198 @@
       "reviewedAt": "2026-12-12T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized community navigation and directory terminology."
     },
+    "devs.metaTitle": {
+      "source": "Devs | ALUX Network",
+      "sourceHash": "9498fb71e88e3d5b96616c0dbf563dd0bce254e7632b710ef1b62305926d9e4f",
+      "text": "Desarrolladores | ALUX Network",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.metaDescription": {
+      "source": "Learn Tolang and find ALUX developer resources.",
+      "sourceHash": "96c2a1eccb1a0719f84ed404b942444aed02fa5d2564e55d9d54906891498ee2",
+      "text": "Conoce Tolang y encuentra recursos para desarrolladores de ALUX.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.eyebrow": {
+      "source": "For developers",
+      "sourceHash": "6f79cf5c144a1612ca05475a74076290358df89c198c6fafffdb22e31c0e2870",
+      "text": "Para desarrolladores",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.introTitle": {
+      "source": "Build with Tolang",
+      "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de",
+      "text": "Construye con Tolang",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.introText": {
+      "source": "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+      "sourceHash": "5c24dfa2cbf4aa5835dc540f790cf47dd5feb4e1382d98157fe3ddba6ae4d52c",
+      "text": "Tolang es un lenguaje de programación nativo para agentes: diseñado para los flujos de trabajo de larga duración que ejecutan los agentes de IA y muy adecuado para que lo escriban los propios agentes.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideAction": {
+      "source": "Read the guide",
+      "sourceHash": "83b3b277abbf82ba7b69a28ff551233716ba12660654e5889d4a48d495425af1",
+      "text": "Leer la guía",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.discordAction": {
+      "source": "Join the developer Discord",
+      "sourceHash": "d9ea9cd9b2518aa216731b5e72e5e736c81c055a4c7f1f8c07c040047160ea76",
+      "text": "Únete al Discord para desarrolladores",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.codeCaption": {
+      "source": "A complete Tolang program: create a channel, send a value, receive it.",
+      "sourceHash": "b4aac9cdc424f619667158b2a238e2772f01e6ff67ec088af8fc6ff0e29fe3aa",
+      "text": "Un programa completo en Tolang: crea un canal, envía un valor y recíbelo.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featuresTitle": {
+      "source": "Built for agent workflows",
+      "sourceHash": "99c7fff04114721d5e54f2911c922481a15642aea3ef1df32cf0bab3ace4b90a",
+      "text": "Diseñado para flujos de trabajo de agentes",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureOneTitle": {
+      "source": "Orchestrate workflows",
+      "sourceHash": "8f38b861b82357a85ac3156c294b80462fb1b4385a91d46bf08fff8c4104dffe",
+      "text": "Orquesta flujos de trabajo",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureOneText": {
+      "source": "Wait for several inputs to arrive together, or continue with whichever arrives first.",
+      "sourceHash": "62d3a3b5fa479538295a3ac4f8a812757d6d17614d65c4136d70754cefd81b2b",
+      "text": "Espera a que lleguen varias entradas juntas o continúa con la que llegue primero.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureTwoTitle": {
+      "source": "Capability security",
+      "sourceHash": "632ed03f4f750ca97ff9c052c241c615b6505cd7be4cd27378351f856d2faa1f",
+      "text": "Seguridad basada en capacidades",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureTwoText": {
+      "source": "Code can use only what it has been explicitly given, and capabilities cannot be forged.",
+      "sourceHash": "7428f989bc77330a26b7463e0f353ab83de2c880005a22972062f93aaa15f1e2",
+      "text": "El código solo puede usar lo que se le ha dado explícitamente, y las capacidades no se pueden falsificar.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureThreeTitle": {
+      "source": "Waiting is stored as data",
+      "sourceHash": "a96b8b5526f0a59760dacb2fee6e178a6d13b8ebf112884e74bc5e9b09114c3b",
+      "text": "La espera se guarda como datos",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureThreeText": {
+      "source": "A suspended program is saved as data, not held in memory, so it can wait as long as it needs.",
+      "sourceHash": "201183af5c9c0cbd78eac4d1bdae03bc635057fd155507959e46e4f4e4de244e",
+      "text": "Un programa suspendido se guarda como datos en lugar de ocupar memoria, así que puede esperar todo lo que necesite.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureFourTitle": {
+      "source": "Resume on another machine",
+      "sourceHash": "4181f662ab6ddcfe7b14add343cd8d68210f0d1ee1c1ecd535b085c04868a1a8",
+      "text": "Reanuda en otra máquina",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureFourText": {
+      "source": "A suspended program can continue on a different node of the network.",
+      "sourceHash": "b43010639daba6e9b41b32609f9fd409b41614c41791d38e6575dc091636f4b3",
+      "text": "Un programa suspendido puede continuar en otro nodo de la red.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.resourcesTitle": {
+      "source": "Resources",
+      "sourceHash": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735",
+      "text": "Recursos",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideTitle": {
+      "source": "ALUX Programming",
+      "sourceHash": "9ce4a7a1cebeedf814e6ac8170030f03636c010dafe72ff6c8f0d0fee5215ab5",
+      "text": "ALUX Programming",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideText": {
+      "source": "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+      "sourceHash": "a9eba64026eb9faf73cf12e0ff5f58fbf18be99c34fc193014319bc9dcdb194f",
+      "text": "Cómo se diseña el código de ALUX: primero se define qué significa un programa y después cómo se ejecuta.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordTitle": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
+      "text": "Discord para desarrolladores",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordText": {
+      "source": "Ask questions and share what you build. Start in #getting-started.",
+      "sourceHash": "2c943d1eb017b7742fdcbd3fbcebb095a79094da7e5fa80b83fb4ec574266be3",
+      "text": "Haz preguntas y comparte lo que construyes. Empieza en #getting-started.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubTitle": {
+      "source": "GitHub",
+      "sourceHash": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb",
+      "text": "GitHub",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubText": {
+      "source": "Public repositories, specifications and examples from the ALUX team.",
+      "sourceHash": "25b85186d7f778fd18838d69f9b5a80448cd14c6b7a0f4f7fa3fc82f463af5a9",
+      "text": "Repositorios públicos, especificaciones y ejemplos del equipo de ALUX.",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
     "glvm.architecture.eyebrow": {
       "source": "Three-layer architecture",
       "sourceHash": "1feb888e6b627770ff3869c9697e3a5a5f12070d9e08b99e1e6eb5370e5692cb",
@@ -3044,12 +3236,6 @@
       "status": "ai-reviewed",
       "reviewedAt": "2026-10-22T17:06:47.123Z",
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
-    },
-    "home.hero.developerDiscordLabel": {
-      "source": "Developer Discord",
-      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
-      "text": "Discord para desarrolladores",
-      "status": "ai-reviewed"
     },
     "home.hero.eyebrow": {
       "source": "ALUX Network",
@@ -5326,10 +5512,10 @@
     "home.sections.9.items.6.1": {
       "source": "<strong>The keyword is atomicity.</strong><br><br><strong>Compensation / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Each step commits locally, intermediate states are visible, compensation can also fail, and external effects cannot always be reversed. This is eventual consistency. Some asynchronous chains, including ICP and Rialo, lean on this model. It is easier to implement, but unsuitable for applications that require stronger ACID guarantees.<br><br><strong>ALUX all-or-nothing:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nothing commits until the whole transaction commits. On abort, uncommitted effects are discarded and no partial state becomes observable. That is true ACID atomicity across block heights.",
       "sourceHash": "0b903c35ac399aec4fcbbaef8979f7d72f530e7b6bce101ffb21e39da45b9e96",
-      "text": "<strong>La clave es la atomicidad.</strong><br><br><strong>Compensación / Saga:</strong> <code>commit → commit → ✗ fail → run compensating undo</code><br>Cada paso se confirma localmente, los estados intermedios son visibles, la compensación también puede fallar y los efectos externos no siempre se pueden revertir. Esto es consistencia eventual. Algunas cadenas asíncronas, incluidas ICP y Rialo, se basan en este modelo. Es más fácil de implementar, pero no sirve para aplicaciones que requieren garantías ACID más sólidas.<br><br><strong>ALUX todo o nada:</strong> <code>stage → stage → ✗ fail → discard everything</code><br>Nada se confirma hasta que se confirma la transacción completa. Si se aborta, se descartan los efectos no confirmados y ningún estado parcial llega a ser observable. Eso es verdadera atomicidad ACID entre alturas de bloque.",
+      "text": "<strong>La clave es la atomicidad.</strong><br><br><strong>Compensación / Saga:</strong> <code>commit → commit → ✗ fallo → ejecutar deshacer compensatorio</code><br>Cada paso se confirma localmente, los estados intermedios son visibles, la compensación también puede fallar y los efectos externos no siempre se pueden revertir. Esto es consistencia eventual. Algunas cadenas asíncronas, incluidas ICP y Rialo, se basan en este modelo. Es más fácil de implementar, pero no sirve para aplicaciones que requieren garantías ACID más sólidas.<br><br><strong>ALUX todo o nada:</strong> <code>stage → stage → ✗ fallo → descartar todo</code><br>Nada se confirma hasta que se confirma la transacción completa. Si se aborta, se descartan los efectos no confirmados y ningún estado parcial llega a ser observable. Eso es verdadera atomicidad ACID entre alturas de bloque.",
       "status": "ai-reviewed",
-      "reviewedAt": "2026-10-22T17:06:47.123Z",
-      "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "2026-12-18 correction: terminology, consistency and grammar fixes from the site-wide translation review."
     },
     "home.sections.9.items.7.0": {
       "source": "Why is OCAP a stronger and composable security model?",
@@ -8234,6 +8420,14 @@
       "status": "ai-reviewed",
       "reviewedAt": "2026-10-22T17:06:47.123Z",
       "reviewerNotes": "AI translation and second-pass source review; HTML, code and protected terminology checked."
+    },
+    "ui.nav.devs": {
+      "source": "Devs",
+      "sourceHash": "b168fc2babd96aa258ce72ee524846cad44e1a635574e8ecb1dc80437d0e54ea",
+      "text": "Desarrolladores",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
     },
     "ui.nav.explorer": {
       "source": "Explorer",
