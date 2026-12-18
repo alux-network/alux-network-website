@@ -3237,12 +3237,6 @@
       "reviewedAt": "2026-11-03T08:28:03.607Z",
       "reviewerNotes": "Full English-source comparison and independent AI adjudication; bounded semantic/grammar correction. No human-native review claimed."
     },
-    "home.hero.developerDiscordLabel": {
-      "source": "Developer Discord",
-      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
-      "text": "开发者 Discord",
-      "status": "ai-reviewed"
-    },
     "home.hero.eyebrow": {
       "source": "ALUX Network",
       "sourceHash": "5e3100ea2c1cd77ed74f2927a8c5225a3d0c9f7bf89622ef6345166f2238f18f",

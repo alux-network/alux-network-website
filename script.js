@@ -86,7 +86,6 @@ const pageData = {
     hero: {
       eyebrow: "ALUX Network",
       title: "Building the global VM",
-      developerDiscordLabel: "Developer Discord",
       loop: "",
       text: "Imagine one logical virtual machine that runs everywhere—across public blockchains, private clusters, and client environments such as phones and browsers—while abstracting the underlying state, threads, replication, and consensus. Developers write one concurrent program; where it runs becomes a configuration choice rather than an architectural constraint. Its parts still commit together as one atomic result. That is Virtual Machine Abstraction, and ALUX is building it."
     },
@@ -2349,9 +2348,8 @@ function renderHero(hero, lang) {
     const actions = (homeHeroActions[lang] || homeHeroActions.en)
       .map(({ label, href, variant }) => `<a class="button ${variant}" href="${href}" ${href.startsWith("http") ? 'target="_blank" rel="noreferrer"' : ""}>${label}</a>`)
       .join("");
-    const developerDiscord = `<a class="home-hero-developer-link" href="${developerDiscordUrl}" target="_blank" rel="noreferrer">${escapeAttribute(hero.developerDiscordLabel)} <span aria-hidden="true">↗</span></a>`;
 
-    return `<section class="hero hero-home fade-in"><div class="hero-home-unified"><div class="lego-skyline" aria-hidden="true"><div class="sky-orb orb-sun"></div><div class="sky-orb orb-moon"></div><div class="lego-cloud cloud-a"></div><div class="lego-cloud cloud-b"></div><div class="floating-island island-a"><span class="stone-base"></span><span class="brick-tower tower-red"></span><span class="brick-tower tower-blue"></span><span class="brick-bridge bridge-a"></span></div><div class="floating-island island-b"><span class="stone-base"></span><span class="brick-tower tower-yellow"></span><span class="brick-tower tower-green"></span><span class="brick-bridge bridge-b"></span></div><div class="floating-island island-c"><span class="stone-base"></span><span class="brick-tower tower-purple"></span><span class="brick-tower tower-orange"></span></div><div class="loose-brick loose-a"></div><div class="loose-brick loose-b"></div><div class="loose-brick loose-c"></div></div><div class="hero-copy hero-home-copy">${eyebrow}<h1${titleClass}>${title}</h1>${loop}${text}<div class="hero-actions home-hero-actions">${actions}${developerDiscord}</div></div></div></section>`;
+    return `<section class="hero hero-home fade-in"><div class="hero-home-unified"><div class="lego-skyline" aria-hidden="true"><div class="sky-orb orb-sun"></div><div class="sky-orb orb-moon"></div><div class="lego-cloud cloud-a"></div><div class="lego-cloud cloud-b"></div><div class="floating-island island-a"><span class="stone-base"></span><span class="brick-tower tower-red"></span><span class="brick-tower tower-blue"></span><span class="brick-bridge bridge-a"></span></div><div class="floating-island island-b"><span class="stone-base"></span><span class="brick-tower tower-yellow"></span><span class="brick-tower tower-green"></span><span class="brick-bridge bridge-b"></span></div><div class="floating-island island-c"><span class="stone-base"></span><span class="brick-tower tower-purple"></span><span class="brick-tower tower-orange"></span></div><div class="loose-brick loose-a"></div><div class="loose-brick loose-b"></div><div class="loose-brick loose-c"></div></div><div class="hero-copy hero-home-copy">${eyebrow}<h1${titleClass}>${title}</h1>${loop}${text}<div class="hero-actions home-hero-actions">${actions}</div></div></div></section>`;
   }
 
   return `<section class="hero hero-simple fade-in"><div class="hero-copy">${eyebrow}<h1>${title}</h1>${text}</div></section>`;
