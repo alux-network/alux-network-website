@@ -635,92 +635,127 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   .telegram-grid { grid-auto-flow: column; grid-template-rows: repeat(5, auto); }
 }
 
-/* Devs: hero with a code sample, four features, resource cards. */
+/* Devs: warm hero card with a code sample, four features, resource cards. Colours follow the home and AI agents pages. */
 .devs-page {
   max-width: 1120px;
   margin-inline: auto;
-  padding: clamp(28px,4vw,56px) 0 64px;
+  padding: clamp(28px,4vw,56px) 0 8px;
   display: grid;
   gap: clamp(48px,6vw,80px);
   color: #213245;
 }
 .devs-hero {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(0,1.05fr);
   align-items: center;
   gap: clamp(28px,4vw,56px);
+  padding: clamp(28px,4vw,56px);
+  border: 1px solid rgba(186,160,126,.32);
+  border-radius: 34px;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(236,178,96,.16), transparent 34%),
+    radial-gradient(circle at 8% 92%, rgba(138,169,129,.14), transparent 36%),
+    linear-gradient(180deg, #fffaf1 0%, #fbf3e6 100%);
+  box-shadow: 0 24px 60px rgba(104,77,50,.08);
 }
 .devs-hero-copy { display: grid; gap: 18px; justify-items: start; min-width: 0; }
-.devs-eyebrow {
-  padding: 6px 12px;
-  border: 1px solid #dccab4;
-  border-radius: 999px;
-  background: #fbf3e8;
-  color: #8e6843;
-  font-size: .8rem;
-  font-weight: 600;
-  letter-spacing: .04em;
-}
-.devs-hero-copy h1 { margin: 0; font-size: clamp(2.3rem,4.4vw,3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
-.devs-hero-copy p { margin: 0; max-width: 34em; color: #4d5b68; font-size: clamp(1.02rem,1.35vw,1.14rem); line-height: 1.7; }
+.devs-eyebrow { color: #8a6a4c; font-size: .74rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.devs-eyebrow .technical-token { color: inherit; }
+.devs-hero-copy h1 { margin: 0; color: #4b3525; font-size: clamp(2.3rem,4.4vw,3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
+.devs-hero-copy p { margin: 0; max-width: 34em; color: #5d5145; font-size: clamp(1.02rem,1.35vw,1.14rem); line-height: 1.7; }
 .devs-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
 .devs-btn {
   display: inline-flex;
   align-items: center;
-  min-height: 46px;
-  padding: 0 22px;
-  border-radius: 999px;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 16px;
   font-size: .95rem;
-  font-weight: 600;
+  font-weight: 650;
   text-decoration: none;
-  transition: background .18s, border-color .18s, color .18s, transform .18s;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
 }
-.devs-btn--solid { background: #213245; color: #fff; border: 1px solid #213245; }
-.devs-btn--solid:hover { background: #2d4560; transform: translateY(-1px); }
-.devs-btn--ghost { background: transparent; color: #213245; border: 1px solid #c9b59c; }
-.devs-btn--ghost:hover { border-color: #8e6843; color: #8e6843; transform: translateY(-1px); }
+/* Same brick button as the home hero. */
+.devs-btn--solid {
+  color: #fff;
+  border: 1px solid rgba(116,68,34,.18);
+  background: linear-gradient(180deg, #d0965f 0%, #bc804b 64%, #ad6f3e 100%);
+  box-shadow: inset 0 1px 0 rgba(255,242,219,.38), 0 5px 0 rgba(104,62,34,.46), 0 13px 24px rgba(112,79,47,.11);
+}
+.devs-btn--solid:hover { filter: brightness(1.03); transform: translateY(-2px); }
+.devs-btn--ghost { color: #6e4a2c; border: 1.5px solid #c9a37c; background: rgba(255,250,241,.7); box-shadow: 0 5px 0 rgba(201,163,124,.35); }
+.devs-btn--ghost:hover { border-color: #b98a5c; transform: translateY(-2px); }
+/* Dark brown code window, the colour of the logo. */
 .devs-code {
   margin: 0;
   min-width: 0;
+  border: 1px solid #4a3627;
   border-radius: 20px;
-  background: #1d2b3b;
-  box-shadow: 0 24px 60px rgba(33,50,69,.22), 0 2px 0 rgba(255,255,255,.04) inset;
+  background: linear-gradient(180deg, #3b2a1e, #2f2218);
+  box-shadow: 0 22px 48px rgba(59,42,30,.28);
   overflow: hidden;
 }
-.devs-code-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.devs-code-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid rgba(255,236,210,.08); }
 .devs-code-dots { display: inline-flex; gap: 7px; }
-.devs-code-dots i { width: 10px; height: 10px; border-radius: 50%; background: #3a4b5e; }
-.devs-code-dots i:first-child { background: #c99a63; }
-.devs-code-dots i:nth-child(2) { background: #8fae8f; }
-.devs-code-file { color: #93a3b4; font: 500 .82rem/1 "IBM Plex Mono", monospace; }
+.devs-code-dots i { width: 10px; height: 10px; border-radius: 50%; background: #5a4433; }
+.devs-code-dots i:first-child { background: #d0965f; }
+.devs-code-dots i:nth-child(2) { background: #8aa981; }
+.devs-code-file { color: #c9ad8c; font: 500 .82rem/1 "IBM Plex Mono", monospace; }
 .devs-code pre {
   margin: 0;
   padding: 26px 24px 22px;
   overflow-x: auto;
-  color: #e6ecf2;
+  color: #f3e6d4;
   font: 400 clamp(.8rem,1.05vw,.92rem)/1.9 "IBM Plex Mono", monospace;
   text-align: left;
 }
-.devs-code .tk { color: #e3b07a; }
-.devs-code .to { color: #9fc3d9; }
-.devs-code .tn { color: #b5d1a8; }
-.devs-code .tf { color: #c7bdf0; }
-.devs-code .tc { color: #73859a; }
-.devs-code figcaption { padding: 14px 24px 18px; border-top: 1px solid rgba(255,255,255,.07); color: #a8b6c4; font-size: .88rem; line-height: 1.55; }
+.devs-code .tk { color: #f0b37a; }
+.devs-code .to { color: #a9cbe0; }
+.devs-code .tn { color: #b9d6a6; }
+.devs-code .tf { color: #e5c3f0; }
+.devs-code .tc { color: #9c8572; }
+.devs-code figcaption { padding: 14px 24px 18px; border-top: 1px solid rgba(255,236,210,.08); color: #cbb59b; font-size: .88rem; line-height: 1.55; }
 .devs-features, .devs-resources { display: grid; gap: 20px; }
-.devs-features h2, .devs-resources h2 { margin: 0; font-size: clamp(1.45rem,2.2vw,1.85rem); font-weight: 650; }
+.devs-features h2, .devs-resources h2 { margin: 0; color: #4b3525; font-size: clamp(1.45rem,2.2vw,1.85rem); font-weight: 650; }
+/* Feature panel with the gradient top rule used on the AI agents page. */
+.devs-features {
+  position: relative;
+  padding: clamp(24px,3vw,36px);
+  border: 1px solid rgba(186,160,126,.3);
+  border-radius: 28px;
+  background: linear-gradient(180deg, #fffdf8, #fbf6ec);
+  overflow: hidden;
+}
+.devs-features::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, #d0965f, #8aa981 55%, #7f9bb6);
+}
 .devs-feature-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
 .devs-feature {
   display: grid;
   align-content: start;
   gap: 10px;
   padding: 24px 22px 26px;
-  border: 1px solid #e6dccf;
+  border: 1px solid rgba(186,160,126,.26);
   border-radius: 18px;
-  background: #fffcf7;
+  background: #fffdf9;
+  box-shadow: 0 8px 22px rgba(104,77,50,.05);
 }
-.devs-feature-num { color: #a68660; font: 600 .8rem/1 "IBM Plex Mono", monospace; }
-.devs-feature h3 { margin: 0; font-size: 1.06rem; font-weight: 650; line-height: 1.35; }
+.devs-feature-num {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(138,169,129,.16);
+  color: #4e7159;
+  font: 700 .72rem/1 "IBM Plex Mono", monospace;
+}
+.devs-feature h3 { margin: 0; color: #3d3027; font-size: 1.06rem; font-weight: 650; line-height: 1.35; }
 .devs-feature p { margin: 0; color: #5b6874; font-size: .93rem; line-height: 1.6; }
 .devs-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
 .devs-card {
@@ -744,14 +779,14 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: #f1e6d7;
-  color: #6f4f31;
+  background: rgba(208,150,95,.14);
+  color: #9a6a3f;
 }
 .devs-card-icon svg { width: 22px; height: 22px; }
 .devs-card-copy { display: grid; gap: 6px; min-width: 0; }
 .devs-card-copy strong { font-size: 1.06rem; font-weight: 600; line-height: 1.35; }
 .devs-card-copy span { color: #6b7883; font-size: .9rem; line-height: 1.55; }
-.devs-card-arrow { position: absolute; inset-block-start: 18px; inset-inline-end: 18px; color: #a68660; font-size: .9rem; }
+.devs-card-arrow { position: absolute; inset-block-start: 18px; inset-inline-end: 18px; color: #b98a5c; font-size: .9rem; }
 .devs-card:hover { background: #fffdf8; border-color: #c4a481; transform: translateY(-2px); }
 .devs-card:focus-visible, .devs-btn:focus-visible { outline-offset: 3px; }
 @media (max-width: 1000px) {
@@ -760,8 +795,9 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   .devs-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
+  .devs-hero { padding: 24px 18px; border-radius: 26px; }
   .devs-feature-grid { grid-template-columns: 1fr; }
-  .devs-code pre { padding: 22px 18px 18px; font-size: .76rem; }
+  .devs-code pre { padding: 22px 16px 18px; font-size: .74rem; }
   .devs-code figcaption { padding-inline: 18px; }
   .devs-actions { width: 100%; }
   .devs-btn { flex: 1 1 100%; justify-content: center; }
