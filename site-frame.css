@@ -635,42 +635,134 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   .telegram-grid { grid-auto-flow: column; grid-template-rows: repeat(5, auto); }
 }
 
-/* Devs: intro, then equal resource cards. */
-.devs-directory {
-  max-width: 1040px;
+/* Devs: hero with a code sample, four features, resource cards. */
+.devs-page {
+  max-width: 1120px;
   margin-inline: auto;
-  padding: clamp(30px,4.5vw,56px) 0 48px;
+  padding: clamp(28px,4vw,56px) 0 64px;
   display: grid;
-  gap: 28px;
-}
-.devs-intro { display: grid; gap: 12px; max-width: 760px; }
-.devs-intro h1 {
-  margin: 0;
+  gap: clamp(48px,6vw,80px);
   color: #213245;
-  font-size: clamp(2rem,3.6vw,2.8rem);
-  font-weight: 650;
-  line-height: 1.15;
 }
-.devs-intro p { margin: 0; color: #4d5b68; font-size: clamp(1.02rem,1.4vw,1.15rem); line-height: 1.65; }
-.devs-resources { display: grid; gap: 16px; }
-.devs-resources h2 { margin: 0; color: #213245; font-size: clamp(1.35rem,2vw,1.6rem); font-weight: 650; }
-.devs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
-.devs-card {
-  position: relative;
+.devs-hero {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.05fr);
+  align-items: center;
+  gap: clamp(28px,4vw,56px);
+}
+.devs-hero-copy { display: grid; gap: 18px; justify-items: start; min-width: 0; }
+.devs-eyebrow {
+  padding: 6px 12px;
+  border: 1px solid #dccab4;
+  border-radius: 999px;
+  background: #fbf3e8;
+  color: #8e6843;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.devs-hero-copy h1 { margin: 0; font-size: clamp(2.3rem,4.4vw,3.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
+.devs-hero-copy p { margin: 0; max-width: 34em; color: #4d5b68; font-size: clamp(1.02rem,1.35vw,1.14rem); line-height: 1.7; }
+.devs-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.devs-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: .95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .18s, border-color .18s, color .18s, transform .18s;
+}
+.devs-btn--solid { background: #213245; color: #fff; border: 1px solid #213245; }
+.devs-btn--solid:hover { background: #2d4560; transform: translateY(-1px); }
+.devs-btn--ghost { background: transparent; color: #213245; border: 1px solid #c9b59c; }
+.devs-btn--ghost:hover { border-color: #8e6843; color: #8e6843; transform: translateY(-1px); }
+.devs-code {
+  margin: 0;
+  min-width: 0;
+  border-radius: 20px;
+  background: #1d2b3b;
+  box-shadow: 0 24px 60px rgba(33,50,69,.22), 0 2px 0 rgba(255,255,255,.04) inset;
+  overflow: hidden;
+}
+.devs-code-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.devs-code-dots { display: inline-flex; gap: 7px; }
+.devs-code-dots i { width: 10px; height: 10px; border-radius: 50%; background: #3a4b5e; }
+.devs-code-dots i:first-child { background: #c99a63; }
+.devs-code-dots i:nth-child(2) { background: #8fae8f; }
+.devs-code-file { color: #93a3b4; font: 500 .82rem/1 "IBM Plex Mono", monospace; }
+.devs-code pre {
+  margin: 0;
+  padding: 26px 24px 22px;
+  overflow-x: auto;
+  color: #e6ecf2;
+  font: 400 clamp(.8rem,1.05vw,.92rem)/1.9 "IBM Plex Mono", monospace;
+  text-align: left;
+}
+.devs-code .tk { color: #e3b07a; }
+.devs-code .to { color: #9fc3d9; }
+.devs-code .tn { color: #b5d1a8; }
+.devs-code .tf { color: #c7bdf0; }
+.devs-code .tc { color: #73859a; }
+.devs-code figcaption { padding: 14px 24px 18px; border-top: 1px solid rgba(255,255,255,.07); color: #a8b6c4; font-size: .88rem; line-height: 1.55; }
+.devs-features, .devs-resources { display: grid; gap: 20px; }
+.devs-features h2, .devs-resources h2 { margin: 0; font-size: clamp(1.45rem,2.2vw,1.85rem); font-weight: 650; }
+.devs-feature-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.devs-feature {
   display: grid;
   align-content: start;
-  gap: 8px;
+  gap: 10px;
+  padding: 24px 22px 26px;
+  border: 1px solid #e6dccf;
+  border-radius: 18px;
+  background: #fffcf7;
+}
+.devs-feature-num { color: #a68660; font: 600 .8rem/1 "IBM Plex Mono", monospace; }
+.devs-feature h3 { margin: 0; font-size: 1.06rem; font-weight: 650; line-height: 1.35; }
+.devs-feature p { margin: 0; color: #5b6874; font-size: .93rem; line-height: 1.6; }
+.devs-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.devs-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
   min-width: 0;
-  padding: 20px 40px 22px 20px;
+  padding: 22px 44px 24px 22px;
   border: 1px solid #e1d8cc;
-  border-radius: 16px;
+  border-radius: 18px;
   background: #fcfaf5;
   color: #243247;
   text-decoration: none;
   transition: background .18s, border-color .18s, transform .18s;
 }
-.devs-card strong { font-size: 1.08rem; font-weight: 600; line-height: 1.35; }
-.devs-card > span:not(.devs-card-arrow) { color: #6b7883; font-size: .9rem; line-height: 1.55; }
-.devs-card-arrow { position: absolute; inset-block-start: 16px; inset-inline-end: 16px; color: #a68660; font-size: .9rem; }
+.devs-card-icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #f1e6d7;
+  color: #6f4f31;
+}
+.devs-card-icon svg { width: 22px; height: 22px; }
+.devs-card-copy { display: grid; gap: 6px; min-width: 0; }
+.devs-card-copy strong { font-size: 1.06rem; font-weight: 600; line-height: 1.35; }
+.devs-card-copy span { color: #6b7883; font-size: .9rem; line-height: 1.55; }
+.devs-card-arrow { position: absolute; inset-block-start: 18px; inset-inline-end: 18px; color: #a68660; font-size: .9rem; }
 .devs-card:hover { background: #fffdf8; border-color: #c4a481; transform: translateY(-2px); }
-.devs-card:focus-visible { outline-offset: 3px; }
+.devs-card:focus-visible, .devs-btn:focus-visible { outline-offset: 3px; }
+@media (max-width: 1000px) {
+  .devs-hero { grid-template-columns: 1fr; }
+  .devs-feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .devs-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .devs-feature-grid { grid-template-columns: 1fr; }
+  .devs-code pre { padding: 22px 18px 18px; font-size: .76rem; }
+  .devs-code figcaption { padding-inline: 18px; }
+  .devs-actions { width: 100%; }
+  .devs-btn { flex: 1 1 100%; justify-content: center; }
+}

@@ -981,14 +981,6 @@
       "reviewedAt": "2026-12-12T00:00:00Z",
       "reviewerNotes": "Reviewed for localized phrasing and consistency with corresponding heading or navigation."
     },
-    "devs.metaDescription": {
-      "source": "Learn Tolang and find ALUX developer resources.",
-      "sourceHash": "96c2a1eccb1a0719f84ed404b942444aed02fa5d2564e55d9d54906891498ee2",
-      "text": "了解 Tolang，查找 ALUX 开发者资源。",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
     "devs.metaTitle": {
       "source": "Devs | ALUX Network",
       "sourceHash": "9498fb71e88e3d5b96616c0dbf563dd0bce254e7632b710ef1b62305926d9e4f",
@@ -997,50 +989,26 @@
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
     },
-    "devs.sections.0.discordText": {
-      "source": "Ask questions and share what you build. Start in #getting-started.",
-      "sourceHash": "2c943d1eb017b7742fdcbd3fbcebb095a79094da7e5fa80b83fb4ec574266be3",
-      "text": "提问，分享你的作品。从 #getting-started 频道开始。",
+    "devs.metaDescription": {
+      "source": "Learn Tolang and find ALUX developer resources.",
+      "sourceHash": "96c2a1eccb1a0719f84ed404b942444aed02fa5d2564e55d9d54906891498ee2",
+      "text": "了解 Tolang，查找 ALUX 开发者资源。",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
     },
-    "devs.sections.0.discordTitle": {
-      "source": "Developer Discord",
-      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
-      "text": "开发者 Discord",
+    "devs.sections.0.eyebrow": {
+      "source": "For developers",
+      "sourceHash": "6f79cf5c144a1612ca05475a74076290358df89c198c6fafffdb22e31c0e2870",
+      "text": "面向开发者",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+      "reviewerNotes": "Translated with the Devs page redesign."
     },
-    "devs.sections.0.githubText": {
-      "source": "Public repositories, specifications and examples from the ALUX team.",
-      "sourceHash": "25b85186d7f778fd18838d69f9b5a80448cd14c6b7a0f4f7fa3fc82f463af5a9",
-      "text": "ALUX 团队公开的代码仓库、规范与示例。",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.githubTitle": {
-      "source": "GitHub",
-      "sourceHash": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb",
-      "text": "GitHub",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.guideText": {
-      "source": "How the ALUX codebase is designed: define what a program means first, then how it runs.",
-      "sourceHash": "a9eba64026eb9faf73cf12e0ff5f58fbf18be99c34fc193014319bc9dcdb194f",
-      "text": "ALUX 代码库的设计方法：先定义程序的含义，再决定它如何运行。",
-      "status": "ai-reviewed",
-      "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
-    },
-    "devs.sections.0.guideTitle": {
-      "source": "ALUX Programming",
-      "sourceHash": "9ce4a7a1cebeedf814e6ac8170030f03636c010dafe72ff6c8f0d0fee5215ab5",
-      "text": "ALUX Programming",
+    "devs.sections.0.introTitle": {
+      "source": "Build with Tolang",
+      "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de",
+      "text": "用 Tolang 构建",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
@@ -1053,18 +1021,154 @@
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
     },
-    "devs.sections.0.introTitle": {
-      "source": "Build with Tolang",
-      "sourceHash": "8ca1dcf65f7f373d18aa9d5cce971d3d9a045bea687f73cf301b55d3b5fa42de",
-      "text": "用 Tolang 构建",
+    "devs.sections.0.guideAction": {
+      "source": "Read the guide",
+      "sourceHash": "83b3b277abbf82ba7b69a28ff551233716ba12660654e5889d4a48d495425af1",
+      "text": "阅读指南",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
-      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.discordAction": {
+      "source": "Join the developer Discord",
+      "sourceHash": "d9ea9cd9b2518aa216731b5e72e5e736c81c055a4c7f1f8c07c040047160ea76",
+      "text": "加入开发者 Discord",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.codeCaption": {
+      "source": "A complete Tolang program: create a channel, send a value, receive it.",
+      "sourceHash": "b4aac9cdc424f619667158b2a238e2772f01e6ff67ec088af8fc6ff0e29fe3aa",
+      "text": "一个完整的 Tolang 程序：创建通道、发送一个值、再接收它。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featuresTitle": {
+      "source": "Built for agent workflows",
+      "sourceHash": "99c7fff04114721d5e54f2911c922481a15642aea3ef1df32cf0bab3ace4b90a",
+      "text": "专为智能体工作流设计",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureOneTitle": {
+      "source": "Orchestrate workflows",
+      "sourceHash": "8f38b861b82357a85ac3156c294b80462fb1b4385a91d46bf08fff8c4104dffe",
+      "text": "编排工作流",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureOneText": {
+      "source": "Wait for several inputs to arrive together, or continue with whichever arrives first.",
+      "sourceHash": "62d3a3b5fa479538295a3ac4f8a812757d6d17614d65c4136d70754cefd81b2b",
+      "text": "等几路输入都到齐再继续，或者谁先到就先处理谁。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureTwoTitle": {
+      "source": "Capability security",
+      "sourceHash": "632ed03f4f750ca97ff9c052c241c615b6505cd7be4cd27378351f856d2faa1f",
+      "text": "能力安全",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureTwoText": {
+      "source": "Code can use only what it has been explicitly given, and capabilities cannot be forged.",
+      "sourceHash": "7428f989bc77330a26b7463e0f353ab83de2c880005a22972062f93aaa15f1e2",
+      "text": "代码只能使用明确交给它的东西，能力无法伪造。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureThreeTitle": {
+      "source": "Waiting is stored as data",
+      "sourceHash": "a96b8b5526f0a59760dacb2fee6e178a6d13b8ebf112884e74bc5e9b09114c3b",
+      "text": "等待存为数据",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureThreeText": {
+      "source": "A suspended program is saved as data, not held in memory, so it can wait as long as it needs.",
+      "sourceHash": "201183af5c9c0cbd78eac4d1bdae03bc635057fd155507959e46e4f4e4de244e",
+      "text": "挂起的程序以数据形式保存，不占内存，想等多久都可以。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureFourTitle": {
+      "source": "Resume on another machine",
+      "sourceHash": "4181f662ab6ddcfe7b14add343cd8d68210f0d1ee1c1ecd535b085c04868a1a8",
+      "text": "换台机器接着跑",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
+    },
+    "devs.sections.0.featureFourText": {
+      "source": "A suspended program can continue on a different node of the network.",
+      "sourceHash": "b43010639daba6e9b41b32609f9fd409b41614c41791d38e6575dc091636f4b3",
+      "text": "挂起的程序可以在网络中的另一个节点上继续运行。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Translated with the Devs page redesign."
     },
     "devs.sections.0.resourcesTitle": {
       "source": "Resources",
       "sourceHash": "e89b30aa1dc30a6ad8c34610689bede83b3ef645a24c3a84a0990826687fb735",
       "text": "资源",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideTitle": {
+      "source": "ALUX Programming",
+      "sourceHash": "9ce4a7a1cebeedf814e6ac8170030f03636c010dafe72ff6c8f0d0fee5215ab5",
+      "text": "ALUX Programming",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.guideText": {
+      "source": "How the ALUX codebase is designed: define what a program means first, then how it runs.",
+      "sourceHash": "a9eba64026eb9faf73cf12e0ff5f58fbf18be99c34fc193014319bc9dcdb194f",
+      "text": "ALUX 代码库的设计方法：先定义程序的含义，再决定它如何运行。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordTitle": {
+      "source": "Developer Discord",
+      "sourceHash": "d705196ab9cf7049af4993ee2cfb4d556e12cc126fec1208fc7ad92971f81124",
+      "text": "开发者 Discord",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.discordText": {
+      "source": "Ask questions and share what you build. Start in #getting-started.",
+      "sourceHash": "2c943d1eb017b7742fdcbd3fbcebb095a79094da7e5fa80b83fb4ec574266be3",
+      "text": "提问，分享你的作品。从 #getting-started 频道开始。",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubTitle": {
+      "source": "GitHub",
+      "sourceHash": "f911e414cf6bdfc595532ab166b5ba0f63d73c021452fcdacbda363dda6ad8fb",
+      "text": "GitHub",
+      "status": "ai-reviewed",
+      "reviewedAt": "2026-12-18T00:00:00Z",
+      "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."
+    },
+    "devs.sections.0.githubText": {
+      "source": "Public repositories, specifications and examples from the ALUX team.",
+      "sourceHash": "25b85186d7f778fd18838d69f9b5a80448cd14c6b7a0f4f7fa3fc82f463af5a9",
+      "text": "ALUX 团队公开的代码仓库、规范与示例。",
       "status": "ai-reviewed",
       "reviewedAt": "2026-12-18T00:00:00Z",
       "reviewerNotes": "Reviewed for natural localized developer navigation and resource-directory copy."

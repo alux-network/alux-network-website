@@ -16,7 +16,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
     }
     return languages.includes(normalized) ? normalized : normalized.split("-")[0];
   }
-  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "devs"];
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "developers"];
   const current = new URL(window.location.href);
   function languageUrl(value, language) {
     const url = new URL(value, current);
@@ -118,7 +118,7 @@ window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简�
             <a href="/zh-hant/alux-vs-others" data-nav="learnAlux">ALUX 與其他方案比較</a>
           </div>
         </div>
-        <a href="/zh-hant/devs" data-nav="devs">開發者</a>
+        <a href="/zh-hant/developers" data-nav="devs">開發者</a>
         <a href="/zh-hant/team" data-nav="team">團隊</a>
         <a href="/zh-hant/roadmap" data-nav="roadmap" class="active-link" aria-current="page">路線圖</a>
         <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">更多</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">區塊鏈瀏覽器</a><a href="/zh-hant/community" data-nav="community">社群</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">博客</a><a href="/zh-hant/media" data-nav="media">媒體</a></div></div>

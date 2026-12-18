@@ -9,7 +9,7 @@ const source=await fs.readFile(path.join(root,'script.js'),'utf8');
 const translations=await fs.readFile(path.join(root,'i18n/site.generated.js'),'utf8');
 const routing=localeBootstrap+await fs.readFile(path.join(root,'scripts/language-routing.js'),'utf8');
 const roadmapTemplate=await fs.readFile(path.join(root,'scripts/templates/roadmap.html'),'utf8');
-const files=['index.html','for-ai-agents.html','glvm.html','alux-vs-others.html','runtime-lab.html','team.html','roadmap.html','community.html','media.html','devs.html'];
+const files=['index.html','for-ai-agents.html','glvm.html','alux-vs-others.html','runtime-lab.html','team.html','roadmap.html','community.html','media.html','developers.html'];
 const checkOnly=process.argv.includes('--check');
 const selectedArg=process.argv.find(arg=>arg.startsWith('--lang='));
 const renderLanguages=selectedArg?selectedArg.slice(7).split(','):languages;
@@ -107,7 +107,7 @@ for(const file of files){
   html=html.replace(/(<a\b[^>]*data-nav="roadmap"[^>]*>[^<]*<\/a>)/,'$1\n        '+moreMenu);
   // Devs sits at the top level, after Learn.
   html=html.replace(/\s*<a\b[^>]*data-nav="devs"[^>]*>[^<]*<\/a>/g,'');
-  html=html.replace(/(\n\s*)(<a\b[^>]*data-nav="team")/,'$1<a href="/devs" data-nav="devs">Devs</a>$1$2');
+  html=html.replace(/(\n\s*)(<a\b[^>]*data-nav="team")/,'$1<a href="/developers" data-nav="devs">Devs</a>$1$2');
   html=html.replace(/(<[^>]+data-nav="([^"]+)"[^>]*>)[^<]*/g,(_,open,key)=>open+escape(chrome.nav[key]));
   const navPages={home:'home',vs:'vs',learnGlvm:'glvm',learnPcc:'parallelConcurrentComposable',learnAlux:'aluxVsOthers',team:'team',roadmap:'roadmap',devs:'devs'};
   html=html.replace(/<a\b[^>]*data-nav="([^"]+)"[^>]*>/g,(tag,key)=>{

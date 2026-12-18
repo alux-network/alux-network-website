@@ -1027,8 +1027,21 @@ const devsPage = {
   metaDescription: "Learn Tolang and find ALUX developer resources.",
   sections: [{
     type: "devsDirectory",
+    eyebrow: "For developers",
     introTitle: "Build with Tolang",
     introText: "Tolang is an agent-native programming language: built for the long-running workflows AI agents run, and well suited to being written by agents.",
+    guideAction: "Read the guide",
+    discordAction: "Join the developer Discord",
+    codeCaption: "A complete Tolang program: create a channel, send a value, receive it.",
+    featuresTitle: "Built for agent workflows",
+    featureOneTitle: "Orchestrate workflows",
+    featureOneText: "Wait for several inputs to arrive together, or continue with whichever arrives first.",
+    featureTwoTitle: "Capability security",
+    featureTwoText: "Code can use only what it has been explicitly given, and capabilities cannot be forged.",
+    featureThreeTitle: "Waiting is stored as data",
+    featureThreeText: "A suspended program is saved as data, not held in memory, so it can wait as long as it needs.",
+    featureFourTitle: "Resume on another machine",
+    featureFourText: "A suspended program can continue on a different node of the network.",
     resourcesTitle: "Resources",
     guideTitle: "ALUX Programming",
     guideText: "How the ALUX codebase is designed: define what a program means first, then how it runs.",
@@ -4179,12 +4192,26 @@ function renderSocialChannelIcon(label) {
 
 function renderSection(section, index = -1) {
   if (section.type === "devsDirectory") {
+    const e = escapeAttribute;
+    const guideUrl = "https://alux-network.github.io/alux-programming/";
+    const bookIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>`;
     const resources = [
-      ["https://alux-network.github.io/alux-programming/", section.guideTitle, section.guideText],
-      [developerDiscordUrl, section.discordTitle, section.discordText],
-      ["https://github.com/alux-network", section.githubTitle, section.githubText]
+      [guideUrl, bookIcon, section.guideTitle, section.guideText],
+      [developerDiscordUrl, renderSocialChannelIcon("Discord"), section.discordTitle, section.discordText],
+      ["https://github.com/alux-network", renderSocialChannelIcon("GitHub"), section.githubTitle, section.githubText]
     ];
-    return `<div class="devs-directory"><header class="devs-intro"><h1>${escapeAttribute(section.introTitle)}</h1><p>${escapeAttribute(section.introText)}</p></header><section class="devs-resources"><h2>${escapeAttribute(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><strong>${escapeAttribute(title)}</strong><span>${escapeAttribute(text)}</span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
+    const features = [
+      [section.featureOneTitle, section.featureOneText],
+      [section.featureTwoTitle, section.featureTwoText],
+      [section.featureThreeTitle, section.featureThreeText],
+      [section.featureFourTitle, section.featureFourText]
+    ];
+    const code = [
+      `<span class="tk">let</span> x;               <span class="tc">// a channel</span>`,
+      `x <span class="to">!</span> <span class="tn">43434</span>;           <span class="tc">// send a value</span>`,
+      `<span class="to">?</span> (y <span class="to">&lt;-</span> x) y.<span class="tf">log</span>()   <span class="tc">// receive and log it</span>`
+    ].join("\n");
+    return `<div class="devs-page"><section class="devs-hero"><div class="devs-hero-copy"><span class="devs-eyebrow">${e(section.eyebrow)}</span><h1>${e(section.introTitle)}</h1><p>${e(section.introText)}</p><div class="devs-actions"><a class="devs-btn devs-btn--solid" href="${guideUrl}" target="_blank" rel="noreferrer">${e(section.guideAction)}</a><a class="devs-btn devs-btn--ghost" href="${developerDiscordUrl}" target="_blank" rel="noreferrer">${e(section.discordAction)}</a></div></div><figure class="devs-code"><div class="devs-code-bar" dir="ltr"><span class="devs-code-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="devs-code-file">channels.to</span></div><pre dir="ltr" translate="no"><code>${code}</code></pre><figcaption>${e(section.codeCaption)}</figcaption></figure></section><section class="devs-features"><h2>${e(section.featuresTitle)}</h2><div class="devs-feature-grid">${features.map(([title, text], i) => `<article class="devs-feature"><span class="devs-feature-num">0${i + 1}</span><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join("")}</div></section><section class="devs-resources"><h2>${e(section.resourcesTitle)}</h2><div class="devs-grid">${resources.map(([href, icon, title, text]) => `<a class="devs-card" href="${href}" target="_blank" rel="noreferrer"><span class="devs-card-icon">${icon}</span><span class="devs-card-copy"><strong><bdi>${e(title)}</bdi></strong><span>${e(text)}</span></span><span class="devs-card-arrow" aria-hidden="true">↗</span></a>`).join("")}</div></section></div>`;
   }
   if (section.type === "mediaDirectory") {
     const channels = pageData.home.sections.find(item => item.type === "links");
@@ -4776,7 +4803,7 @@ function updateActiveNavigation() {
     glvm: "glvm.html",
     team: "team.html",
     roadmap: "roadmap.html",
-    community: "community.html", media: "media.html", devs: "devs.html"
+    community: "community.html", media: "media.html", devs: "developers.html"
   };
   const activeHref = activeHrefByPage[currentPage];
   const learnPages = new Set(["glvm", "aluxVsOthers", "parallelConcurrentComposable"]);

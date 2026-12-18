@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+<script data-language-routing>
+window.ALUX_LOCALES = [{"code":"en","name":"English"},{"code":"zh","name":"简体中文"},{"code":"zh-hant","name":"繁體中文"},{"code":"ko","name":"한국어"},{"code":"ja","name":"日本語"},{"code":"es","name":"Español"},{"code":"ar","name":"العربية"},{"code":"ru","name":"Русский"},{"code":"de","name":"Deutsch"},{"code":"fr","name":"Français"},{"code":"uk","name":"Українська"},{"code":"vi","name":"Tiếng Việt"}];
+// Inlined at the start of each generated head; no runtime download is needed.
+(function () {
+  const languages = window.ALUX_LOCALES.map(locale => locale.code);
+  function browserLanguage(value) {
+    const normalized = String(value).toLowerCase().replace(/_/g, "-");
+    if (/^zh(?:-|$)/.test(normalized)) {
+      if (/-hans(?:-|$)/.test(normalized)) return "zh";
+      if (/-hant(?:-|$)|-(?:tw|hk|mo)(?:-|$)/.test(normalized)) return "zh-hant";
+      return "zh";
+    }
+    return languages.includes(normalized) ? normalized : normalized.split("-")[0];
+  }
+  const slugs = ["", "for-ai-agents", "glvm", "alux-vs-others", "runtime-lab", "team", "roadmap", "community", "media", "developers"];
+  const current = new URL(window.location.href);
+  function languageUrl(value, language) {
+    const url = new URL(value, current);
+    if (url.origin !== current.origin) return url.href;
+    const parts = url.pathname.replace(/\.html$/, "").split("/").filter(Boolean);
+    if (languages.includes(parts[0])) parts.shift();
+    const slug = parts.join("/") === "index" ? "" : parts.join("/");
+    if (!slugs.includes(slug)) return url.href;
+    url.pathname = (language === "en" ? "" : "/" + language) + (slug ? "/" + slug : language === "en" ? "/" : "");
+    url.searchParams.delete("lang");
+    return url.href;
+  }
+  const prefix = current.pathname.split("/")[1];
+  const queryLanguage = current.searchParams.get("lang");
+  const explicit = languages.includes(queryLanguage) ? queryLanguage : languages.includes(prefix) ? prefix : null;
+  let language = explicit || "en";
+  const homeEntry = current.pathname === "/" || current.pathname === "/index" || current.pathname === "/index.html";
+  if (!explicit && homeEntry) {
+    let saved;
+    try { saved = localStorage.getItem("alux-lang"); } catch {}
+    if (!languages.includes(saved)) {
+      try { saved = sessionStorage.getItem("alux-lang"); } catch {}
+      if (languages.includes(saved)) {
+        try { localStorage.setItem("alux-lang", saved); } catch {}
+      }
+    }
+    const preferred = (navigator.languages || [navigator.language || "en"])
+      .map(browserLanguage).find(value => languages.includes(value));
+    language = languages.includes(saved) ? saved : preferred || "en";
+  }
+  window.ALUX_LANGUAGE = { language, urlFor: languageUrl };
+  const destination = languageUrl(current.href, language);
+  if ((homeEntry || explicit) && destination !== current.href) {
+    // Keep the wrong-language document from painting during entry negotiation.
+    document.documentElement.style.visibility = "hidden";
+    window.location.replace(destination);
+  }
+})();
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Розробникам | ALUX Network</title>
+<link rel="canonical" href="https://www.alux.network/uk/developers">
+<link rel="alternate" hreflang="en" href="https://www.alux.network/developers">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.alux.network/zh/developers">
+<link rel="alternate" hreflang="zh-Hant" href="https://www.alux.network/zh-hant/developers">
+<link rel="alternate" hreflang="ko" href="https://www.alux.network/ko/developers">
+<link rel="alternate" hreflang="ja" href="https://www.alux.network/ja/developers">
+<link rel="alternate" hreflang="es" href="https://www.alux.network/es/developers">
+<link rel="alternate" hreflang="ar" href="https://www.alux.network/ar/developers">
+<link rel="alternate" hreflang="ru" href="https://www.alux.network/ru/developers">
+<link rel="alternate" hreflang="de" href="https://www.alux.network/de/developers">
+<link rel="alternate" hreflang="fr" href="https://www.alux.network/fr/developers">
+<link rel="alternate" hreflang="uk" href="https://www.alux.network/uk/developers">
+<link rel="alternate" hreflang="vi" href="https://www.alux.network/vi/developers">
+<link rel="alternate" hreflang="x-default" href="https://www.alux.network/developers">
+  <link rel="icon" href="/assets/alux-favicon.png?v=20260714-logo4" type="image/png" sizes="512x512">
+  <meta name="description" content="Познайомтеся з Tolang і знайдіть ресурси для розробників ALUX.">
+<link rel="stylesheet" href="/fonts.css?v=20261014-local-fonts">
+<link rel="stylesheet" href="/styles.css?v=20261103-locale-flow">
+<link rel="stylesheet" href="/site-frame.css?v=20261218-devs">
+<link rel="stylesheet" href="/home-mobile-nav.css?v=20261113-menu-toggle">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALUX Network">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://www.alux.network/uk/developers">
+<meta property="og:title" content="Розробникам | ALUX Network">
+<meta property="og:description" content="Познайомтеся з Tolang і знайдіть ресурси для розробників ALUX.">
+<meta property="og:image" content="https://www.alux.network/assets/social/pages/uk/developers.jpg?v=20261103">
+<meta property="og:image:secure_url" content="https://www.alux.network/assets/social/pages/uk/developers.jpg?v=20261103">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Розробникам | ALUX Network">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Розробникам | ALUX Network">
+<meta name="twitter:description" content="Познайомтеся з Tolang і знайдіть ресурси для розробників ALUX.">
+<meta name="twitter:image" content="https://www.alux.network/assets/social/pages/uk/developers.jpg?v=20261103">
+<meta name="twitter:image:alt" content="Розробникам | ALUX Network">
+</head>
+<body data-page="devs">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-one" aria-hidden="true"></div>
+  <div class="bg-glow glow-two" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="/uk" aria-label="ALUX Network home"><img class="brand-logo" src="/assets/optimized/alux-logo.0ddab7cca545.webp" alt="ALUX logo"></a>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <a href="/uk" data-nav="home">Головна</a>
+        <a href="/uk/for-ai-agents" data-nav="vs">Для ШІ-агентів</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="learn-menu">
+            <span data-nav="learn">Вивчення</span><span class="nav-caret" aria-hidden="true"></span>
+          </button>
+          <div class="nav-dropdown-menu" id="learn-menu">
+            <a href="/uk/glvm" data-nav="learnGlvm">GLVM</a>
+            <a href="/uk/runtime-lab" data-nav="learnPcc">Лабораторія виконання</a>
+            <a href="/uk/alux-vs-others" data-nav="learnAlux">ALUX та інші системи</a>
+          </div>
+        </div>
+        <a href="/uk/developers" data-nav="devs" class="active-link" aria-current="page">Розробникам</a>
+        <a href="/uk/team" data-nav="team">Команда</a>
+        <a href="/uk/roadmap" data-nav="roadmap">План розвитку</a>
+        <div class="nav-dropdown" data-nav-group="more"><button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="more-menu"><span data-nav="more">Більше</span><span class="nav-caret" aria-hidden="true"></span></button><div class="nav-dropdown-menu" id="more-menu"><a href="https://explorer.alux.network/" data-nav="explorer" target="_blank" rel="noreferrer">Оглядач</a><a href="/uk/community" data-nav="community">Спільнота</a><a href="https://x.com/alux_network/articles" data-nav="blog" target="_blank" rel="noreferrer">Блог</a><a href="/uk/media" data-nav="media">Медіа</a></div></div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-dropdown"><button class="lang-switch" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="lang-menu"><span class="lang-label" data-lang-label>Мова</span><span class="lang-current" data-lang-current>Українська</span><span class="nav-caret" aria-hidden="true"></span></button><div class="lang-menu" id="lang-menu" role="menu"><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en" dir="ltr" href="https://www.alux.network/developers" hreflang="en">English</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh" lang="zh-Hans" dir="ltr" href="https://www.alux.network/zh/developers" hreflang="zh-Hans">简体中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="zh-hant" lang="zh-Hant" dir="ltr" href="https://www.alux.network/zh-hant/developers" hreflang="zh-Hant">繁體中文</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ko" lang="ko" dir="ltr" href="https://www.alux.network/ko/developers" hreflang="ko">한국어</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ja" lang="ja" dir="ltr" href="https://www.alux.network/ja/developers" hreflang="ja">日本語</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="es" lang="es" dir="ltr" href="https://www.alux.network/es/developers" hreflang="es">Español</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ar" lang="ar" dir="rtl" href="https://www.alux.network/ar/developers" hreflang="ar">العربية</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru" dir="ltr" href="https://www.alux.network/ru/developers" hreflang="ru">Русский</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="de" lang="de" dir="ltr" href="https://www.alux.network/de/developers" hreflang="de">Deutsch</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr" dir="ltr" href="https://www.alux.network/fr/developers" hreflang="fr">Français</a><a class="lang-button active" role="menuitemradio" aria-checked="true" data-lang="uk" lang="uk" dir="ltr" href="https://www.alux.network/uk/developers" hreflang="uk">Українська</a><a class="lang-button" role="menuitemradio" aria-checked="false" data-lang="vi" lang="vi" dir="ltr" href="https://www.alux.network/vi/developers" hreflang="vi">Tiếng Việt</a></div></div>
+        <a href="mailto:info@alux.network" data-nav="cta" class="button ghost desktop-only">Зв’язатися з нами</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Відкрити або закрити меню навігації"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+    <main id="page-content" data-prerendered="uk"><div class="devs-page"><section class="devs-hero"><div class="devs-hero-copy"><span class="devs-eyebrow">Для розробників</span><h1>Розробляйте на Tolang</h1><p>Tolang — агентно-нативна мова програмування: її створено для тривалих робочих процесів, які виконують ШІ-агенти, і вона добре підходить для того, щоб її писали самі агенти.</p><div class="devs-actions"><a class="devs-btn devs-btn--solid" href="https://alux-network.github.io/alux-programming/" target="_blank" rel="noreferrer">Читати посібник</a><a class="devs-btn devs-btn--ghost" href="https://discord.gg/6RRUKmfBCm" target="_blank" rel="noreferrer">Приєднатися до Discord для розробників</a></div></div><figure class="devs-code"><div class="devs-code-bar" dir="ltr"><span class="devs-code-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="devs-code-file">channels.to</span></div><pre dir="ltr" translate="no"><code><span class="tk">let</span> x;               <span class="tc">// a channel</span>
+x <span class="to">!</span> <span class="tn">43434</span>;           <span class="tc">// send a value</span>
+<span class="to">?</span> (y <span class="to">&lt;-</span> x) y.<span class="tf">log</span>()   <span class="tc">// receive and log it</span></code></pre><figcaption>Повна програма на Tolang: створити канал, надіслати значення й отримати його.</figcaption></figure></section><section class="devs-features"><h2>Створено для робочих процесів агентів</h2><div class="devs-feature-grid"><article class="devs-feature"><span class="devs-feature-num">01</span><h3>Оркестрація робочих процесів</h3><p>Можна дочекатися, поки надійдуть одразу кілька вхідних даних, або продовжити з тим, що надійде першим.</p></article><article class="devs-feature"><span class="devs-feature-num">02</span><h3>Безпека на основі повноважень</h3><p>Код може використовувати лише те, що йому явно передали, а повноваження неможливо підробити.</p></article><article class="devs-feature"><span class="devs-feature-num">03</span><h3>Очікування зберігається як дані</h3><p>Призупинена програма зберігається як дані, а не тримається в пам’яті, тож може чекати скільки завгодно.</p></article><article class="devs-feature"><span class="devs-feature-num">04</span><h3>Продовження на іншій машині</h3><p>Призупинена програма може продовжити роботу на іншому вузлі мережі.</p></article></div></section><section class="devs-resources"><h2>Ресурси</h2><div class="devs-grid"><a class="devs-card" href="https://alux-network.github.io/alux-programming/" target="_blank" rel="noreferrer"><span class="devs-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg></span><span class="devs-card-copy"><strong><bdi>ALUX Programming</bdi></strong><span>Як побудовано кодову базу <span class="technical-token">ALUX</span>: спершу визначити, що означає програма, а потім — як вона виконується.</span></span><span class="devs-card-arrow" aria-hidden="true">↗</span></a><a class="devs-card" href="https://discord.gg/6RRUKmfBCm" target="_blank" rel="noreferrer"><span class="devs-card-icon"><svg aria-hidden="true" width="64" height="48" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M40.9051 0C40.2863 1.09866 39.7306 2.2352 39.2255 3.397C34.4268 2.67719 29.5396 2.67719 24.7283 3.397C24.2358 2.2352 23.6675 1.09866 23.0487 0C18.5404 0.770324 14.1458 2.12155 9.97847 4.02841C1.71959 16.2652 -0.51561 28.1863 0.595677 39.9432C5.4323 43.517 10.8498 46.2447 16.6209 47.9874C17.9216 46.2447 19.0708 44.3883 20.0558 42.4562C18.1868 41.7616 16.381 40.8903 14.6509 39.88C15.1055 39.5517 15.5475 39.2107 15.9769 38.8824C26.1174 43.6559 37.8617 43.6559 48.0148 38.8824C48.4441 39.236 48.8861 39.577 49.3407 39.88C47.6107 40.9029 45.8048 41.7616 43.9232 42.4688C44.9082 44.4009 46.0574 46.2573 47.3581 48C53.1292 46.2573 58.5467 43.5422 63.3834 39.9684C64.6967 26.3299 61.1355 14.5099 53.9753 4.04104C49.8206 2.13418 45.426 0.782952 40.9177 0.0252565L40.9051 0ZM21.4702 32.7072C18.351 32.7072 15.7622 29.8785 15.7622 26.3804C15.7622 22.8824 18.25 20.041 21.4576 20.041C24.6651 20.041 27.216 22.895 27.1655 26.3804C27.115 29.8658 24.6525 32.7072 21.4702 32.7072ZM42.5089 32.7072C39.3771 32.7072 36.8135 29.8785 36.8135 26.3804C36.8135 22.8824 39.3013 20.041 42.5089 20.041C45.7164 20.041 48.2547 22.895 48.2042 26.3804C48.1537 29.8658 45.6912 32.7072 42.5089 32.7072Z" fill="black"/></svg></span><span class="devs-card-copy"><strong><bdi>Discord для розробників</bdi></strong><span>Ставте запитання й діліться тим, що створюєте. Почніть із #getting-started.</span></span><span class="devs-card-arrow" aria-hidden="true">↗</span></a><a class="devs-card" href="https://github.com/alux-network" target="_blank" rel="noreferrer"><span class="devs-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.3 11.3 0 0 0-3.57 22c.57.1.78-.25.78-.55V20c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.54-.29-5.22-1.27-5.22-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.11 1.17a10.8 10.8 0 0 1 5.67 0c2.16-1.48 3.11-1.17 3.11-1.17.62 1.58.23 2.74.11 3.03.74.8 1.18 1.82 1.18 3.07 0 4.4-2.68 5.36-5.23 5.65.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.3 11.3 0 0 0 12 .7Z"/></svg></span><span class="devs-card-copy"><strong><bdi>GitHub</bdi></strong><span>Публічні репозиторії, специфікації та приклади від команди <span class="technical-token">ALUX</span>.</span></span><span class="devs-card-arrow" aria-hidden="true">↗</span></a></div></section></div></main>
+    <footer class="site-footer">
+      <div class="footer-meta"><a href="mailto:info@alux.network">info@alux.network</a><p data-footer="copyright">Авторські права © 2026 Foundation ALUX</p></div>
+    </footer>
+  </div>
+<script defer src="/i18n/runtime/uk/devs.js?v=d31da7963546"></script>
+<script defer src="/script.js?v=20261218-devs"></script>
+</body>
+</html>
