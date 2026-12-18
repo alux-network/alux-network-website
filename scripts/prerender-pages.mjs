@@ -184,7 +184,7 @@ for(const file of files){
   }
   if(page==='devs'){
    html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-devs')
-    .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs-warm');
+    .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs-warm2');
   }
   html=html.replace(/\s*<link rel="preload"[^>]*data-team-font[^>]*>/g,'');
   if(page==='team')html=html.replace(/\s*<\/head>/,'\n<link rel="preload" as="font" type="font/woff2" href="'+latinExtFont+'" crossorigin data-team-font>\n</head>');

@@ -655,7 +655,6 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   border-radius: 34px;
   background:
     radial-gradient(circle at 88% 12%, rgba(236,178,96,.16), transparent 34%),
-    radial-gradient(circle at 8% 92%, rgba(138,169,129,.14), transparent 36%),
     linear-gradient(180deg, #fffaf1 0%, #fbf3e6 100%);
   box-shadow: 0 24px 60px rgba(104,77,50,.08);
 }
