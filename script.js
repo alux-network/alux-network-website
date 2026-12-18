@@ -59,7 +59,7 @@ const supportedLanguages = new Set(window.ALUX_LOCALES.map(locale => locale.code
 const homeHeroActions = {
   en: [
     { label: "Read the Thesis →", href: "alux-vs-others.html", variant: "primary" },
-    { label: "Start Building →", href: "https://github.com/alux-network", variant: "secondary" }
+    { label: "Start Building →", href: "developers.html", variant: "secondary" }
   ]
 };
 
