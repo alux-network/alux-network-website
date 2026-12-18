@@ -176,15 +176,15 @@ for(const file of files){
     .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261213-community-discord');
   }
   if(page==='home'){
-   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261213-developer-discord')
-    .replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261213-developer-discord');
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-developers')
+    .replace(/home-hero-3d\.css\?v=[^"\s]+/g,'home-hero-3d.css?v=20261218-developers');
    html=html.replace(/\s*<link rel="preload"[^>]*data-home-media[^>]*>/g,'');
    const preloads=['assets/home/hero/alux-hero-3d-upper-brick.png','assets/home/hero/alux-hero-3d-lower-assembly.png'].map(name=>'<link rel="preload" as="image" type="image/webp" href="/'+media[name]+'" fetchpriority="high"'+' data-home-media>').join('\n');
    html=html.replace(/\s*<\/head>/,'\n'+preloads+'\n</head>');
   }
   if(page==='devs'){
-   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-devs')
-    .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs-warm2');
+   html=html.replace(/script\.js\?v=[^"\s]+/g,'script.js?v=20261218-devs-wrap2')
+    .replace(/site-frame\.css\?v=[^"\s]+/g,'site-frame.css?v=20261218-devs-wrap');
   }
   html=html.replace(/\s*<link rel="preload"[^>]*data-team-font[^>]*>/g,'');
   if(page==='team')html=html.replace(/\s*<\/head>/,'\n<link rel="preload" as="font" type="font/woff2" href="'+latinExtFont+'" crossorigin data-team-font>\n</head>');

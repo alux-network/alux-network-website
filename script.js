@@ -2404,14 +2404,26 @@ function sanitizeRenderedExternalProjectNames(root, lang) {
 const LOCALIZED_UNBREAKABLE_PHRASES = /HTTPS GET|Block Merge|JSON-RPC|Tuple-space|ReplayTrie|BlockGit|Web (?:2(?:\.0)?|3)|\d+(?:\u202F)?天|客户虚拟机(?:（Guest VM）)?|受明确权限约束的服务|受权限约束的服务|应用边界之下|执行上下文之外|共同组成|系统边界|应用之下|字节码执行引擎|元组空间虚拟机|并发执行模型|数据本地性|执行载体|运行时模块|物理基础设施|客户端设备|面向开发者|能力检查|协调模型|执行机制|工作负载|AI 智能体|其他系统|指向 Bob 记录|必要的对象能力|身份权限|不可伪造能力引用|其他人员记录|其他资源|不可伪造的引用|不可伪造引用|基于身份的环境权限|采用对象能力后|端到端原子组合|非确定性选择|全局逻辑虚拟机|世界操作系统|系统继续扩展|生产规模部署|生产部署|访问权限|财务档案|模型层防御|控制机制|链下副作用|授权路径|后续执行|保留延续，?|永久领导者|完整系统|执行过程|状态变化|逻辑执行层|多台物理机器|逻辑世界|跨环境|部署范围|去中心化|并发运行时|执行环境|个人设备|确定性重放|显式对象能力|最小授权原则|跨底座产品化|跨分片执行|源码已包含|共同结算|最终状态|执行上下文|局部提交|提前完成最终确认。?|完成最终确认|最终确认|元组空间|区块链|对象能力|字节码|另一位|发动机|虚拟机|显式能力|环境权限|运行时能力|能力引用|架构扩展中|当前基础|不只需要|一个结果|服务原生公链|有边界的权限|原地重启|真正需要的权限|仍可能|复制|机制|具备|约束|之下|用户|人员|密钥|合并|引擎|ALUX|GLVM|TVM|COMM|OCAP|POLA|EVM|TSAC|WASM|CEO|Bob|Alice|Carol|旨在(?=把多个物理环境中的 TVM)|这些(?=执行转化为)|具体机制(?=，并明确标出)/g;
 
 function protectChineseSemanticWords(root, lang) {
-  if (lang !== "zh" || typeof Intl?.Segmenter !== "function") return;
+  if ((lang !== "zh" && lang !== "zh-hant") || typeof Intl?.Segmenter !== "function") return;
 
-  const segmenter = new Intl.Segmenter("zh-CN", { granularity: "word" });
+  const segmenter = new Intl.Segmenter(lang === "zh-hant" ? "zh-Hant" : "zh-CN", { granularity: "word" });
 
   getTextNodes(root).forEach((node) => {
     if (node.parentElement?.closest(".technical-token, .no-break-token")) return;
 
-    const segments = [...segmenter.segment(node.nodeValue || "")];
+    const segments = [...segmenter.segment(node.nodeValue || "")].reduce((merged, part) => {
+      // Keep "一个/一個" with the single character next to it: 另一个, 一个值.
+      const prev = merged[merged.length - 1];
+      const isHan = (value) => /^[\u3400-\u9fff]+$/u.test(value);
+      const isOne = (value) => value === "一个" || value === "一個";
+      if (prev && isHan(prev.segment) && isHan(part.segment) &&
+        ((isOne(part.segment) && [...prev.segment].length === 1) || (isOne(prev.segment) && [...part.segment].length === 1))) {
+        merged[merged.length - 1] = { segment: prev.segment + part.segment, isWordLike: true };
+      } else {
+        merged.push({ segment: part.segment, isWordLike: part.isWordLike });
+      }
+      return merged;
+    }, []);
     const hasMultiCharacterWord = segments.some(({ segment, isWordLike }) =>
       isWordLike &&
       /[\u3400-\u9fff]/u.test(segment) &&
@@ -4939,6 +4951,10 @@ function renderPage(lang, { restoreAnchor = true } = {}) {
 
   sanitizeRenderedExternalProjectNames(pageContent, lang);
   protectLocalizedTechnicalTokens(pageContent, lang);
+  // Developers page: Chinese lines wrap between words, never inside one.
+  if (currentPage === "devs") {
+    pageContent.querySelectorAll(".devs-page :is(h1, h2, h3, p, figcaption, .devs-card-copy span)").forEach((node) => protectChineseSemanticWords(node, lang));
+  }
   isolateArabicTechnicalRuns(pageContent, lang);
   document.querySelectorAll("a[href]").forEach((link) => {
     const targetLanguage = link.dataset.lang || lang;

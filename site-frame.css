@@ -700,15 +700,17 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
 .devs-code-dots i { width: 10px; height: 10px; border-radius: 50%; background: #5a4433; }
 .devs-code-dots i:first-child { background: #d0965f; }
 .devs-code-dots i:nth-child(2) { background: #8aa981; }
-.devs-code-file { color: #c9ad8c; font: 500 .82rem/1 "IBM Plex Mono", monospace; }
+.devs-code-file { color: #c9ad8c; font: 500 .82rem/1 "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace; }
 .devs-code pre {
   margin: 0;
   padding: 26px 24px 22px;
   overflow-x: auto;
   color: #f3e6d4;
-  font: 400 clamp(.8rem,1.05vw,.92rem)/1.9 "IBM Plex Mono", monospace;
+  font: 400 clamp(.8rem,1.05vw,.92rem)/1.9 "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
   text-align: left;
 }
+/* <code> would otherwise fall back to the browser's own monospace (NSimSun on Chinese Windows). */
+.devs-code code { font: inherit; }
 .devs-code .tk { color: #f0b37a; }
 .devs-code .to { color: #a9cbe0; }
 .devs-code .tn { color: #b9d6a6; }
@@ -752,7 +754,7 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
   border-radius: 50%;
   background: rgba(138,169,129,.16);
   color: #4e7159;
-  font: 700 .72rem/1 "IBM Plex Mono", monospace;
+  font: 700 .72rem/1 "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
 }
 .devs-feature h3 { margin: 0; color: #3d3027; font-size: 1.06rem; font-weight: 650; line-height: 1.35; }
 .devs-feature p { margin: 0; color: #5b6874; font-size: .93rem; line-height: 1.6; }
@@ -788,6 +790,12 @@ html:is([lang="ja"],[lang="ru"]) body[data-page="home"] .hero-home-title-line { 
 .devs-card-arrow { position: absolute; inset-block-start: 18px; inset-inline-end: 18px; color: #b98a5c; font-size: .9rem; }
 .devs-card:hover { background: #fffdf8; border-color: #c4a481; transform: translateY(-2px); }
 .devs-card:focus-visible, .devs-btn:focus-visible { outline-offset: 3px; }
+/* Korean: wrap at spaces, not inside a word; break anywhere only if a word cannot fit.
+   Chinese gets the same result from word spans added by protectChineseSemanticWords. */
+html[lang="ko"] .devs-page :is(h1, h2, h3, p, figcaption, .devs-card-copy span) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 @media (max-width: 1000px) {
   .devs-hero { grid-template-columns: 1fr; }
   .devs-feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
