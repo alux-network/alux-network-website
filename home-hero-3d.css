@@ -150,34 +150,12 @@ body[data-page="home"] .home-hero-actions > .button.secondary {
     filter 180ms ease;
 }
 
-/* Primary is a solid dark fill, secondary an outline: clear hierarchy, both above 4.5:1. */
 body[data-page="home"] .home-hero-actions > .button.primary {
-  color: #ffffff;
-  border-color: #213245;
-  background: #213245;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.14),
-    0 4px 0 #0f1a26,
-    0 12px 22px rgba(33, 50, 69, 0.18);
+  background: linear-gradient(180deg, #d0965f 0%, #bc804b 64%, #ad6f3e 100%);
 }
 
 body[data-page="home"] .home-hero-actions > .button.secondary {
-  color: #213245;
-  /* 2.2px: the page runs at zoom 0.95, so 2px would snap down to one device pixel. */
-  border: 2.2px solid #213245;
-  background: transparent;
-  box-shadow: none;
-}
-
-body[data-page="home"] .home-hero-actions > .button.secondary:hover {
-  background: rgba(33, 50, 69, 0.06);
-}
-
-body[data-page="home"] .home-hero-actions > .button.primary::before,
-body[data-page="home"] .home-hero-actions > .button.primary::after,
-body[data-page="home"] .home-hero-actions > .button.secondary::before,
-body[data-page="home"] .home-hero-actions > .button.secondary::after {
-  content: none;
+  background: linear-gradient(180deg, #dcaa72 0%, #c8955d 64%, #b9824d 100%);
 }
 
 body[data-page="home"] .home-hero-actions > .button.primary::before,
@@ -211,14 +189,14 @@ body[data-page="home"] .home-hero-actions > .button.secondary:hover {
   filter: brightness(1.025);
 }
 
-body[data-page="home"] .home-hero-actions > .button.primary:active {
-  transform: translateY(3px);
-  box-shadow: 0 1px 0 #0f1a26;
-}
-
+body[data-page="home"] .home-hero-actions > .button.primary:active,
 body[data-page="home"] .home-hero-actions > .button.secondary:active {
-  transform: translateY(2px);
-  box-shadow: none;
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 242, 219, 0.48),
+    inset 0 -4px 6px rgba(100, 56, 27, 0.12),
+    0 3px 0 rgba(104, 62, 34, 0.68),
+    0 8px 12px rgba(112, 79, 47, 0.11);
 }
 
 body[data-page="home"] .home-hero-actions > .button:focus-visible {
