@@ -4908,8 +4908,9 @@ function renderPage(lang, { restoreAnchor = true } = {}) {
     node.textContent = visibleLanguageNames[lang] || visibleLanguageNames.en;
   });
 
+  // The stored year is the static fallback; it only ever moves forward.
   document.querySelectorAll("[data-footer='copyright']").forEach((node) => {
-    node.textContent = chrome.footer.copyright;
+    node.textContent = chrome.footer.copyright.replace(/\d{4}/, (year) => Math.max(year, new Date().getFullYear()));
   });
 
   document.querySelectorAll("[data-cookie='title']").forEach((node) => {
